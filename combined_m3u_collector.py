@@ -1107,6 +1107,8 @@ def channel_key(channel):
 
 def stream_dedupe_key(channel):
     url = clean_text(channel.get("stream_url"))
+    if channel.get("source") == "AntLive":
+        return ("AntLive", url, clean_text(channel.get("name")), str(channel_event_datetime(channel) or ""))
     if channel.get("source") == "VSC9":
         return ("VSC9", tokenless_stream_key(url), clean_text(channel.get("name")), str(channel_event_datetime(channel) or ""))
     if channel.get("source") == "XoiLacZ":
@@ -2401,32 +2403,60 @@ def parse_antlive_streams(payload):
 def antlive_scheduled_streams(payload, now=None):
     now = now or datetime.now(TZ_VN)
     data = payload.get("data", {})
-    rooms = {str(room.get("houseId")): room for room in data.get("ongoingLivestreams", []) if isinstance(room, dict)}
+    rooms = {str(room.get("houseId")): room for room in data.get("anchorLivestreams", []) + data.get("ongoingLivestreams", []) if isinstance(room, dict)}
     rows, seen = [], set()
     matches = sorted(data.get("matchLivestreams", []), key=lambda item: item.get("matchTime") or 0)
     for item in matches:
         kickoff = parse_epoch_to_ict_datetime(item.get("matchTime"))
         if not kickoff or not now <= kickoff <= now + timedelta(hours=24):
             continue
-        match = (item.get("result") or {}).get("match") or {}
-        home = clean_text((match.get("homeTeam") or {}).get("name"))
-        away = clean_text((match.get("awayTeam") or {}).get("name"))
+        match = (item.get("result") or {}).get("match") or item
+        if str(match.get("matchStatus", item.get("matchStatus", ""))) in {"3", "4"}:
+            continue
+        home = clean_text((match.get("homeTeam") or {}).get("name") or (match.get("homeTeam") or {}).get("teamName"))
+        away = clean_text((match.get("awayTeam") or {}).get("name") or (match.get("awayTeam") or {}).get("teamName"))
         if not home or not away:
             continue
-        for anchor in item.get("reservedAnchors") or []:
+        anchors = list(item.get("reservedAnchors") or item.get("anchorAppointmentVoList") or [])
+        if is_hls_url(match.get("videoUrl", "")) or is_flv_url(match.get("videoUrl", "")):
+            anchors.append({"playStreamAddress": match["videoUrl"], "nickName": "AntLive"})
+        for anchor in anchors:
             room = rooms.get(str(anchor.get("houseId")), {})
             for field in ("playStreamAddress", "playStreamAddress2", "playStreamAddress3"):
                 url = clean_text(anchor.get(field) or room.get(field))
-                if not (is_flv_url(url) or is_hls_url(url)) or url in seen:
+                key = (kickoff.isoformat(), home, away, url)
+                if not (is_flv_url(url) or is_hls_url(url)) or key in seen:
                     continue
-                # One room can cover several fixtures; show its next assigned match.
-                seen.add(url)
+                seen.add(key)
                 kind = "FLV" if is_flv_url(url) else "HLS"
                 rows.append(dict(source="AntLive", group="AntLive", stream_url=url,
                                  name=f"{kickoff:%H:%M %d/%m} {home} vs {away} ({clean_text(anchor.get('nickName'))}) [{kind}] [Cho phat]",
                                  event_datetime=kickoff, event_date=kickoff.date(),
                                  logo=anchor.get("userImage", ""), referer="", user_agent=""))
     return rows
+
+
+def fetch_antlive_schedule(api, now):
+    records, seen = [], set()
+    for page in range(1, 101):
+        query = urlencode(dict(lang="vie", **{"from": int(now.timestamp()),
+                          "to": int((now + timedelta(hours=24)).timestamp()),
+                          "pageNum": page, "pageSize": 100}))
+        payload = fetch_json_no_cache(api + "/api/c7/business/match/list?" + query, timeout=20)
+        if not isinstance(payload, dict) or not payload.get("success"):
+            raise ValueError(f"AntLive schedule page {page} failed")
+        data = payload.get("data") or {}
+        batch = data.get("records") or []
+        if not batch:
+            return records
+        fresh = [item for item in batch if item.get("matchId") not in seen]
+        if not fresh:
+            raise ValueError("AntLive pagination repeated a page")
+        records.extend(fresh)
+        seen.update(item.get("matchId") for item in fresh)
+        if data.get("total") is not None and len(records) >= int(data["total"]):
+            return records
+    raise ValueError("AntLive schedule exceeded pagination limit")
 
 
 def recent_antlive_cache():
@@ -2439,7 +2469,19 @@ def recent_antlive_cache():
             return []
     except (OSError, ValueError, KeyError, TypeError):
         return []
-    return load_source_cache(path, "AntLive", "AntLive", allow_flv=True)
+    now = datetime.now(TZ_VN)
+    rows = []
+    for row in load_source_cache(path, "AntLive", "AntLive", allow_flv=True):
+        try:
+            kickoff = datetime.fromisoformat(row.get("event_datetime", ""))
+            if kickoff.tzinfo is None:
+                kickoff = kickoff.replace(tzinfo=TZ_VN)
+        except (ValueError, TypeError):
+            continue
+        if now <= kickoff <= now + timedelta(hours=24):
+            row["event_datetime"] = kickoff
+            rows.append(row)
+    return rows
 
 
 def collect_antlive():
@@ -2452,36 +2494,16 @@ def collect_antlive():
         payload = fetch_json_no_cache(api + "/api/c5/business/livehouse/index?lang=vie", timeout=15)
         if not isinstance(payload, dict) or not payload.get("success"):
             raise ValueError("AntLive schedule request failed")
-        candidates = parse_antlive_streams(payload)
-        def playable(row):
-            try:
-                with requests.get(row["stream_url"], stream=True, timeout=(5, 5)) as response:
-                    if response.status_code != 200:
-                        return False
-                    if is_flv_url(row["stream_url"]):
-                        return response.raw.read(3) == b"FLV"
-                    text = response.raw.read(65536, decode_content=True).decode("utf-8-sig", errors="replace")
-                    return text.lstrip().startswith("#EXTM3U") and any(
-                        line.strip() and not line.lstrip().startswith("#") for line in text.splitlines())
-            except requests.RequestException:
-                return False
-        # CDN reachability on the runner is not a reliable channel availability test.
-        rows = candidates
-        if os.environ.get("ANTLIVE_VERIFY_STREAMS") == "1":
-            with ThreadPoolExecutor(max_workers=6) as pool:
-                valid_count = sum(pool.map(playable, candidates))
-            log(f"[AntLive] Optional probe: {valid_count}/{len(candidates)} reachable from this machine")
-        scheduled = antlive_scheduled_streams(payload)
-        active_urls = {row["stream_url"] for row in rows}
-        scheduled = [row for row in scheduled if row["stream_url"] not in active_urls]
-        live_count = len(rows)
-        rows.extend(scheduled)
+        now = datetime.now(TZ_VN)
+        records = fetch_antlive_schedule(api, now)
+        payload["data"]["matchLivestreams"] = records
+        rows = antlive_scheduled_streams(payload, now)
         if not rows:
             cached = recent_antlive_cache()
             log(f"[AntLive] Empty verification result; retaining {len(cached)} cached links (maximum age 3h)")
             return cached
         save_source_cache(BASE_DIR / "antlive_cache.json", rows, base, allow_flv=True, refresh_timestamp=True)
-        log(f"[AntLive] {live_count} API live links; {len(scheduled)} scheduled links in next 24h")
+        log(f"[AntLive] {len(records)} scheduled matches scanned; {len(rows)} published links in next 24h")
         return rows
     except Exception as exc:
         log(f"[AntLive] Unable to refresh: {exc}")
