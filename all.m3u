@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-11-30 21:21 ICT
-# Total   : 526
+# Updated : 2026-11-30 23:08 ICT
+# Total   : 525
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nfkmvAY.png" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
@@ -1157,12 +1157,6 @@ https://cdnhls.xbdbotv.live/live/MTk3NDY1NDI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm9
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/goztepe-3897" group-title="BiaomTV",23:00 30/11 [ - ] Göztepe vs Trabzonspor [VĐQG Thổ Nhĩ Kỳ] [HLS]
 https://cdnhls.xbdbotv.live/live/MTk3NDY1NDI6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOm82NzZnODE1a3BwdjVwdHA0MXJ6am1jNA/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/O2htOWDa-SOY3p1Si.png" group-title="Ném Biên TV",00:30 30/11 Celta Vigo vs Villarreal [BLV Vision]
-https://ivsplay.saigon999.live/live/live07.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/Yiq1eU9r-WrjrBuU2.png" group-title="Ném Biên TV",01:30 30/11 Dortmund vs Bayer Leverkusen [BLV Thor]
-https://play.saigon8386.live/live_c99f3f5e06548727/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 1 - Chuỗi Thể thao và Giải trí
 http://tv.close.vn:8122/udp/225.1.1.2:30120
 
@@ -2265,3 +2259,6 @@ https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-11-26/cp_special_video_ban_q
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-11-26/cp_special_video_ban_quyen_khac-1795704970-u17vietnam_mali1.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/6PxIDuxS-xS55LjqJ.png" group-title="Ném Biên TV",23:30 30/11 Fakel Voronezh vs Spartak Moscow [BLV Thor]
+https://play.saigon8386.live/live_c99f3f5e06548727/index.m3u8
