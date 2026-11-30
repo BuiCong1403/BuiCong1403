@@ -2525,6 +2525,28 @@ def nembien_page_stream(page):
     return value[1:-1].replace("\\/", "/")
 
 
+def nembien_stream_urls(data):
+    """Read published playback fields, never ingest URLs or waiting videos."""
+    found = []
+    def visit(value, path=""):
+        if re.search(r"backup|push|publish|ingest|rtmp|avatar|logo|image", path, re.I):
+            return
+        if isinstance(value, dict):
+            for key, child in value.items():
+                visit(child, path + "." + key)
+        elif isinstance(value, list):
+            for child in value:
+                visit(child, path)
+        elif isinstance(value, str) and re.search(r"stream|hls|flv|source|play", path, re.I):
+            url = clean_text(value)
+            if (is_hls_url(url) or is_flv_url(url)) and not any(
+                    token in url.lower() for token in ("_wait_hls", "_reconnect_", "no-signal")):
+                if url not in found:
+                    found.append(url)
+    visit(data)
+    return found
+
+
 def collect_nembientv():
     base = os.environ.get("NEMBIENTV_URL", "https://nembientv.com").rstrip("/")
     cache = BASE_DIR / "nembientv_cache.json"
@@ -2535,7 +2557,7 @@ def collect_nembientv():
             raise ValueError("NemBienTV schedule missing response array")
     except Exception as exc:
         log(f"[NemBienTV] Schedule unavailable: {exc}")
-        return filter_current_and_future_events(load_source_cache(cache, "NemBienTV", "Ném Biên TV"))
+        return filter_current_and_future_events(load_source_cache(cache, "NemBienTV", "Ném Biên TV", allow_flv=True))
 
     def resolve(match):
         kickoff = parse_epoch_to_ict_datetime(match.get("timestamp"))
@@ -2548,12 +2570,12 @@ def collect_nembientv():
                 data = fetch_json_no_cache(page + "?kd_source=1", timeout=8)
             except Exception:
                 data = {}
-            url = clean_text(data.get("streamUrl")) if isinstance(data, dict) else ""
-            if not (is_hls_url(url) or is_flv_url(url)):
-                url = nembien_page_stream(page)
-            if not (is_hls_url(url) or is_flv_url(url)):
-                return []
-            if any(token in url.lower() for token in ("_wait_hls", "_reconnect_", "no-signal")):
+            urls = nembien_stream_urls(data) + nembien_stream_urls(match)
+            if not urls:
+                urls = nembien_stream_urls({"streamUrl": nembien_page_stream(page)})
+            urls = list(dict.fromkeys(urls))
+            if not urls:
+                log(f'[NemBienTV] {match["matchId"]}: no published playback URL yet')
                 return []
             commentators = list(dict.fromkeys(
                 clean_text(item.get("name")) for item in (match.get("commentators") or [])
@@ -2563,7 +2585,7 @@ def collect_nembientv():
                          name=f'{kickoff:%H:%M %d/%m} {clean_text(match.get("home"))} vs {clean_text(match.get("away"))}' + suffix,
                          stream_url=url, logo=match.get("homeLogo", ""),
                          sport=match.get("sport", ""), event_datetime=kickoff,
-                         event_date=kickoff.date(), referer="", user_agent="")]
+                         event_date=kickoff.date(), referer="", user_agent="") for url in urls]
         except Exception as exc:
             log(f'[NemBienTV] Match {match.get("matchId")}: {exc}')
             return []
@@ -2573,7 +2595,7 @@ def collect_nembientv():
         channels = [row for batch in batches for row in batch]
     channels = filter_current_and_future_events(channels)
     channels.sort(key=lambda row: (row["event_datetime"], row["name"], row["stream_url"]))
-    save_source_cache(cache, channels, base)
+    save_source_cache(cache, channels, base, allow_flv=True, refresh_timestamp=True)
     log(f"[NemBienTV] {len(matches)} scheduled matches; {len(channels)} current HLS/FLV links")
     return channels
 

@@ -5,6 +5,14 @@ import combined_m3u_collector as c
 
 
 class NemBienTests(unittest.TestCase):
+    def test_nested_playback_variants_exclude_ingest_and_waiting(self):
+        rows = c.nembien_stream_urls({'streams': [
+            {'hls': 'https://example.com/a.m3u8', 'flv': 'https://example.com/a.flv'},
+            {'hls': 'https://example.com/a.m3u8'},
+            {'hls': 'https://example.com/nembien_tv_wait_hls/index.m3u8'}],
+            'backupStream': 'https://example.com/ingest.m3u8'})
+        self.assertEqual(rows, ['https://example.com/a.m3u8', 'https://example.com/a.flv'])
+
     def collect(self, url):
         match = dict(matchId='sample', timestamp=int((datetime.now(c.TZ_VN) + timedelta(minutes=5)).timestamp()),
                      home='Home', away='Away', sport='volleyball', hasLiveSource=False,
