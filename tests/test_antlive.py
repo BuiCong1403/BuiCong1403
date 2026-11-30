@@ -8,6 +8,28 @@ import combined_m3u_collector as c
 
 
 class AntLiveTests(unittest.TestCase):
+    def test_api_links_survive_runner_cdn_failure(self):
+        payload = {'success': True, 'data': {'ongoingLivestreams': [
+            {'houseId': '1', 'houseName': 'A vs B',
+             'playStreamAddress': 'https://example.com/a.flv',
+             'playStreamAddress2': 'https://example.com/a.m3u8'}]}}
+        with tempfile.TemporaryDirectory() as folder, patch.object(c, 'BASE_DIR', Path(folder)), \
+             patch.object(c, 'fetch_json_no_cache', side_effect=[{'same-origin': True}, payload]), \
+             patch.object(c.requests, 'get', side_effect=c.requests.ConnectionError('CDN unavailable')):
+            rows = c.collect_antlive()
+            self.assertEqual(len(rows), 2)
+            self.assertEqual(len(c.recent_antlive_cache()), 2)
+
+    def test_success_refreshes_unchanged_cache_timestamp(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'cache.json'
+            rows = [dict(name='Test', stream_url='https://example.com/live.m3u8')]
+            with patch.object(c, 'now_ict', return_value='2026-11-29 10:00 ICT'):
+                c.save_source_cache(path, rows, 'api')
+            with patch.object(c, 'now_ict', return_value='2026-11-30 10:00 ICT'):
+                c.save_source_cache(path, rows, 'api', refresh_timestamp=True)
+            self.assertEqual(json.loads(path.read_text())['updated'], '2026-11-30 10:00 ICT')
+
     def test_schedule_uses_published_room_url_and_24h_window(self):
         now = c.datetime.now(c.TZ_VN)
         def match(hours, room):

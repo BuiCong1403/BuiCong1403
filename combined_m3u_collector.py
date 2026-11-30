@@ -2465,19 +2465,23 @@ def collect_antlive():
                         line.strip() and not line.lstrip().startswith("#") for line in text.splitlines())
             except requests.RequestException:
                 return False
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            rows = [row for row, valid in zip(candidates, pool.map(playable, candidates)) if valid]
+        # CDN reachability on the runner is not a reliable channel availability test.
+        rows = candidates
+        if os.environ.get("ANTLIVE_VERIFY_STREAMS") == "1":
+            with ThreadPoolExecutor(max_workers=6) as pool:
+                valid_count = sum(pool.map(playable, candidates))
+            log(f"[AntLive] Optional probe: {valid_count}/{len(candidates)} reachable from this machine")
         scheduled = antlive_scheduled_streams(payload)
         active_urls = {row["stream_url"] for row in rows}
         scheduled = [row for row in scheduled if row["stream_url"] not in active_urls]
-        verified_count = len(rows)
+        live_count = len(rows)
         rows.extend(scheduled)
         if not rows:
             cached = recent_antlive_cache()
             log(f"[AntLive] Empty verification result; retaining {len(cached)} cached links (maximum age 3h)")
             return cached
-        save_source_cache(BASE_DIR / "antlive_cache.json", rows, base, allow_flv=True)
-        log(f"[AntLive] {verified_count} verified live links; {len(scheduled)} scheduled links in next 24h")
+        save_source_cache(BASE_DIR / "antlive_cache.json", rows, base, allow_flv=True, refresh_timestamp=True)
+        log(f"[AntLive] {live_count} API live links; {len(scheduled)} scheduled links in next 24h")
         return rows
     except Exception as exc:
         log(f"[AntLive] Unable to refresh: {exc}")
@@ -2581,7 +2585,7 @@ def load_source_cache(path, source, group, allow_flv=False):
     return channels
 
 
-def save_source_cache(path, channels, source_url, allow_flv=False):
+def save_source_cache(path, channels, source_url, allow_flv=False, refresh_timestamp=False):
     rows = []
     seen = set()
     for channel in channels:
@@ -2600,7 +2604,7 @@ def save_source_cache(path, channels, source_url, allow_flv=False):
     payload = {"source": source_url, "updated": now_ict(), "channels": rows}
     try:
         current = json.loads(path.read_text(encoding="utf-8"))
-        if isinstance(current, dict) and current.get("channels") == rows:
+        if not refresh_timestamp and isinstance(current, dict) and current.get("channels") == rows:
             return False
     except Exception:
         pass
