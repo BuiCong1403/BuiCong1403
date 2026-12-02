@@ -1107,8 +1107,6 @@ def channel_key(channel):
 
 def stream_dedupe_key(channel):
     url = clean_text(channel.get("stream_url"))
-    if channel.get("source") == "AntLive":
-        return ("AntLive", url, clean_text(channel.get("name")), str(channel_event_datetime(channel) or ""))
     if channel.get("source") == "VSC9":
         return ("VSC9", tokenless_stream_key(url), clean_text(channel.get("name")), str(channel_event_datetime(channel) or ""))
     if channel.get("source") == "XoiLacZ":
@@ -1719,7 +1717,7 @@ def normalize_channel_group(channel):
     return channel
 
 
-REMOVED_CHANNEL_MARKERS = ()
+REMOVED_CHANNEL_MARKERS = ("antlive", "nembien", "tradatv")
 
 
 def is_removed_channel(channel):
@@ -2173,8 +2171,6 @@ def write_ott_m3u(path, channels):
 
 
 def ott_output_group(channel):
-    if channel.get("source") == "AntLive" or output_group(channel) == "AntLive":
-        return "AntLive"
     if output_group(channel) == "XL-FLV":
         return "XL-FLV"
     if not is_flv_url(channel.get("stream_url")):
@@ -2325,279 +2321,6 @@ def in_next_24_hours(kickoff, now=None):
     return bool(kickoff and now - timedelta(hours=3) <= kickoff <= now + timedelta(hours=24))
 
 
-def parse_tradatv_matches(matches):
-    channels = []
-    for match in matches:
-        if not isinstance(match, dict) or match.get("status") in {"finished", "cancelled", "postponed"}:
-            continue
-        kickoff = parse_iso_to_ict_datetime(match.get("startTime"))
-        if not in_next_24_hours(kickoff):
-            continue
-        home, away = match.get("home") or {}, match.get("away") or {}
-        title = clean_text(match.get("title")) or f'{home.get("name", "")} vs {away.get("name", "")}'
-        seen = set()
-        for stream in match.get("streams") or []:
-            if not isinstance(stream, dict):
-                continue
-            url = clean_text(stream.get("url"))
-            if not (is_hls_url(url) or is_flv_url(url)) or url in seen:
-                continue
-            seen.add(url)
-            label = clean_text(stream.get("label"))
-            channels.append(dict(
-                source="TraDaTV", group="Trà Đá TV",
-                name=f'{kickoff:%H:%M %d/%m} {title}' + (f' ({label})' if label else ''),
-                stream_url=url, logo=home.get("logoUrl", ""), sport=match.get("sport", ""),
-                event_datetime=kickoff, event_date=kickoff.date(), referer="", user_agent=""))
-    return filter_current_and_future_events(channels)
-
-
-def collect_tradatv():
-    api = os.environ.get("TRADATV_API_URL", "https://htdk.httdtvnb.xyz").rstrip("/")
-    cache = BASE_DIR / "tradatv_cache.json"
-    try:
-        matches = fetch_json_no_cache(api + "/matches", timeout=20)
-        if not isinstance(matches, list):
-            raise ValueError("TraDaTV schedule must be a match array")
-        def refresh_match(match):
-            if not isinstance(match, dict) or match.get("streams") or not match.get("slug"):
-                return match
-            if not in_next_24_hours(parse_iso_to_ict_datetime(match.get("startTime"))):
-                return match
-            try:
-                detail = fetch_json_no_cache(api + "/matches/by-slug/" + quote(match["slug"], safe=""), timeout=8)
-                return detail if isinstance(detail, dict) and detail.get("id") == match.get("id") else match
-            except Exception:
-                return match
-        with ThreadPoolExecutor(max_workers=4) as executor:
-            matches = list(executor.map(refresh_match, matches))
-        channels = parse_tradatv_matches(matches)
-        save_source_cache(cache, channels, api)
-        log(f"[TraDaTV] {len(matches)} scheduled matches; {len(channels)} current HLS/FLV links")
-        return channels
-    except Exception as exc:
-        log(f"[TraDaTV] Request failed: {exc}; using unexpired cache only")
-        return filter_current_and_future_events(load_source_cache(cache, "TraDaTV", "Trà Đá TV"))
-
-
-def parse_antlive_streams(payload):
-    data = payload.get("data", {}) if isinstance(payload, dict) else {}
-    rooms = data.get("ongoingLivestreams", []) if isinstance(data, dict) else []
-    result, seen = [], set()
-    for room in rooms:
-        if not isinstance(room, dict):
-            continue
-        for field in ("playStreamAddress", "playStreamAddress2", "playStreamAddress3"):
-            url = clean_text(room.get(field))
-            if not (is_flv_url(url) or is_hls_url(url)) or url in seen:
-                continue
-            seen.add(url)
-            title = clean_text(room.get("houseName") or room.get("houseNameEn"))
-            blv = clean_text(room.get("nickName"))
-            kind = "FLV" if is_flv_url(url) else "HLS"
-            result.append(dict(source="AntLive", group="AntLive", name=f"{title or 'AntLive'} ({blv or room.get('houseId', '')}) [{kind}]",
-                               stream_url=url, logo=room.get("houseImage", ""), referer="", user_agent=""))
-    return result
-
-
-def antlive_scheduled_streams(payload, now=None):
-    now = now or datetime.now(TZ_VN)
-    data = payload.get("data", {})
-    rooms = {str(room.get("houseId")): room for room in data.get("anchorLivestreams", []) + data.get("ongoingLivestreams", []) if isinstance(room, dict)}
-    rows, seen = [], set()
-    matches = sorted(data.get("matchLivestreams", []), key=lambda item: item.get("matchTime") or 0)
-    for item in matches:
-        kickoff = parse_epoch_to_ict_datetime(item.get("matchTime"))
-        if not kickoff or not now <= kickoff <= now + timedelta(hours=24):
-            continue
-        match = (item.get("result") or {}).get("match") or item
-        if str(match.get("matchStatus", item.get("matchStatus", ""))) in {"3", "4"}:
-            continue
-        home = clean_text((match.get("homeTeam") or {}).get("name") or (match.get("homeTeam") or {}).get("teamName"))
-        away = clean_text((match.get("awayTeam") or {}).get("name") or (match.get("awayTeam") or {}).get("teamName"))
-        if not home or not away:
-            continue
-        anchors = list(item.get("reservedAnchors") or item.get("anchorAppointmentVoList") or [])
-        if is_hls_url(match.get("videoUrl", "")) or is_flv_url(match.get("videoUrl", "")):
-            anchors.append({"playStreamAddress": match["videoUrl"], "nickName": "AntLive"})
-        for anchor in anchors:
-            room = rooms.get(str(anchor.get("houseId")), {})
-            for field in ("playStreamAddress", "playStreamAddress2", "playStreamAddress3"):
-                url = clean_text(anchor.get(field) or room.get(field))
-                key = (kickoff.isoformat(), home, away, url)
-                if not (is_flv_url(url) or is_hls_url(url)) or key in seen:
-                    continue
-                seen.add(key)
-                kind = "FLV" if is_flv_url(url) else "HLS"
-                rows.append(dict(source="AntLive", group="AntLive", stream_url=url,
-                                 name=f"{kickoff:%H:%M %d/%m} {home} vs {away} ({clean_text(anchor.get('nickName'))}) [{kind}] [Cho phat]",
-                                 event_datetime=kickoff, event_date=kickoff.date(),
-                                 logo=anchor.get("userImage", ""), referer="", user_agent=""))
-    return rows
-
-
-def fetch_antlive_schedule(api, now):
-    records, seen = [], set()
-    for page in range(1, 101):
-        query = urlencode(dict(lang="vie", **{"from": int(now.timestamp()),
-                          "to": int((now + timedelta(hours=24)).timestamp()),
-                          "pageNum": page, "pageSize": 100}))
-        payload = fetch_json_no_cache(api + "/api/c7/business/match/list?" + query, timeout=20)
-        if not isinstance(payload, dict) or not payload.get("success"):
-            raise ValueError(f"AntLive schedule page {page} failed")
-        data = payload.get("data") or {}
-        batch = data.get("records") or []
-        if not batch:
-            return records
-        fresh = [item for item in batch if item.get("matchId") not in seen]
-        if not fresh:
-            raise ValueError("AntLive pagination repeated a page")
-        records.extend(fresh)
-        seen.update(item.get("matchId") for item in fresh)
-        if data.get("total") is not None and len(records) >= int(data["total"]):
-            return records
-    raise ValueError("AntLive schedule exceeded pagination limit")
-
-
-def recent_antlive_cache():
-    path = BASE_DIR / "antlive_cache.json"
-    try:
-        payload = json.loads(path.read_text(encoding="utf-8"))
-        updated = datetime.strptime(payload["updated"], "%Y-%m-%d %H:%M ICT").replace(tzinfo=TZ_VN)
-        age = datetime.now(TZ_VN) - updated
-        if not timedelta(0) <= age <= timedelta(hours=3):
-            return []
-    except (OSError, ValueError, KeyError, TypeError):
-        return []
-    now = datetime.now(TZ_VN)
-    rows = []
-    for row in load_source_cache(path, "AntLive", "AntLive", allow_flv=True):
-        try:
-            kickoff = datetime.fromisoformat(row.get("event_datetime", ""))
-            if kickoff.tzinfo is None:
-                kickoff = kickoff.replace(tzinfo=TZ_VN)
-        except (ValueError, TypeError):
-            continue
-        if now <= kickoff <= now + timedelta(hours=24):
-            row["event_datetime"] = kickoff
-            rows.append(row)
-    return rows
-
-
-def collect_antlive():
-    base = os.environ.get("ANTLIVE_URL", "https://www.antlive116.com").rstrip("/")
-    try:
-        config = fetch_json_no_cache(base + "/config.json", timeout=10)
-        api = base if config.get("same-origin") else clean_text(config.get("api-endpoint")).rstrip("/")
-        if urlparse(api).scheme != "https" or not urlparse(api).hostname:
-            raise ValueError("Invalid AntLive API endpoint")
-        payload = fetch_json_no_cache(api + "/api/c5/business/livehouse/index?lang=vie", timeout=15)
-        if not isinstance(payload, dict) or not payload.get("success"):
-            raise ValueError("AntLive schedule request failed")
-        now = datetime.now(TZ_VN)
-        records = fetch_antlive_schedule(api, now)
-        payload["data"]["matchLivestreams"] = records
-        rows = antlive_scheduled_streams(payload, now)
-        if not rows:
-            cached = recent_antlive_cache()
-            log(f"[AntLive] Empty verification result; retaining {len(cached)} cached links (maximum age 3h)")
-            return cached
-        save_source_cache(BASE_DIR / "antlive_cache.json", rows, base, allow_flv=True, refresh_timestamp=True)
-        log(f"[AntLive] {len(records)} scheduled matches scanned; {len(rows)} published links in next 24h")
-        return rows
-    except Exception as exc:
-        log(f"[AntLive] Unable to refresh: {exc}")
-        return recent_antlive_cache()
-
-
-def nembien_page_stream(page):
-    # GetOut's NemBien module uses the page's actual player assignment.
-    text = fetch_text(page, headers={"Referer": page, "User-Agent": UA}, timeout=8)
-    match = re.search(r'''\b(?:const|let|var)\s+hlsStreamUrl\s*=\s*("(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')''', text)
-    if not match:
-        return ""
-    value = match.group(1)
-    if value.startswith('"'):
-        try:
-            return json.loads(value)
-        except ValueError:
-            return ""
-    return value[1:-1].replace("\\/", "/")
-
-
-def nembien_stream_urls(data):
-    """Read published playback fields, never ingest URLs or waiting videos."""
-    found = []
-    def visit(value, path=""):
-        if re.search(r"backup|push|publish|ingest|rtmp|avatar|logo|image", path, re.I):
-            return
-        if isinstance(value, dict):
-            for key, child in value.items():
-                visit(child, path + "." + key)
-        elif isinstance(value, list):
-            for child in value:
-                visit(child, path)
-        elif isinstance(value, str) and re.search(r"stream|hls|flv|source|play", path, re.I):
-            url = clean_text(value)
-            if (is_hls_url(url) or is_flv_url(url)) and not any(
-                    token in url.lower() for token in ("_wait_hls", "_reconnect_", "no-signal")):
-                if url not in found:
-                    found.append(url)
-    visit(data)
-    return found
-
-
-def collect_nembientv():
-    base = os.environ.get("NEMBIENTV_URL", "https://nembientv.com").rstrip("/")
-    cache = BASE_DIR / "nembientv_cache.json"
-    try:
-        payload = fetch_json_no_cache(base + "/cms-schedule.json", timeout=20)
-        matches = payload.get("response") if isinstance(payload, dict) else None
-        if not isinstance(matches, list):
-            raise ValueError("NemBienTV schedule missing response array")
-    except Exception as exc:
-        log(f"[NemBienTV] Schedule unavailable: {exc}")
-        return filter_current_and_future_events(load_source_cache(cache, "NemBienTV", "Ném Biên TV", allow_flv=True))
-
-    def resolve(match):
-        kickoff = parse_epoch_to_ict_datetime(match.get("timestamp"))
-        if not in_next_24_hours(kickoff) or not match.get("matchId"):
-            return []
-        page = base + "/truc-tiep/" + quote(str(match["matchId"]), safe="")
-        try:
-            # hasLiveSource in the schedule can be false while this endpoint is live.
-            try:
-                data = fetch_json_no_cache(page + "?kd_source=1", timeout=8)
-            except Exception:
-                data = {}
-            urls = nembien_stream_urls(data) + nembien_stream_urls(match)
-            if not urls:
-                urls = nembien_stream_urls({"streamUrl": nembien_page_stream(page)})
-            urls = list(dict.fromkeys(urls))
-            if not urls:
-                log(f'[NemBienTV] {match["matchId"]}: no published playback URL yet')
-                return []
-            commentators = list(dict.fromkeys(
-                clean_text(item.get("name")) for item in (match.get("commentators") or [])
-                if isinstance(item, dict) and clean_text(item.get("name"))))
-            suffix = " [" + ", ".join(commentators) + "]" if commentators else ""
-            return [dict(source="NemBienTV", group="Ném Biên TV",
-                         name=f'{kickoff:%H:%M %d/%m} {clean_text(match.get("home"))} vs {clean_text(match.get("away"))}' + suffix,
-                         stream_url=url, logo=match.get("homeLogo", ""),
-                         sport=match.get("sport", ""), event_datetime=kickoff,
-                         event_date=kickoff.date(), referer="", user_agent="") for url in urls]
-        except Exception as exc:
-            log(f'[NemBienTV] Match {match.get("matchId")}: {exc}')
-            return []
-
-    with ThreadPoolExecutor(max_workers=4) as executor:
-        batches = executor.map(resolve, [m for m in matches if isinstance(m, dict)])
-        channels = [row for batch in batches for row in batch]
-    channels = filter_current_and_future_events(channels)
-    channels.sort(key=lambda row: (row["event_datetime"], row["name"], row["stream_url"]))
-    save_source_cache(cache, channels, base, allow_flv=True, refresh_timestamp=True)
-    log(f"[NemBienTV] {len(matches)} scheduled matches; {len(channels)} current HLS/FLV links")
-    return channels
 
 
 SOURCE_CACHE_FIELDS = (
@@ -3182,11 +2905,13 @@ def giovang_item_datetime(item):
 
 
 def collect_giovang_api():
+    from source_registry import domain
     source = "GioVang"
+    referer = os.environ.get("GIOVANG_REFERER") or domain("giovang", GIOVANG_REFERER)
     headers = {
         "Accept": "application/json, */*",
-        "Origin": GIOVANG_REFERER.rstrip("/"),
-        "Referer": GIOVANG_REFERER,
+        "Origin": referer.rstrip("/"),
+        "Referer": referer,
     }
     log(f"[{source}] Fetch API")
     api_sets = [
@@ -3194,6 +2919,11 @@ def collect_giovang_api():
         (GIOVANG_OLD_API_LIVE, GIOVANG_OLD_API_ALL, GIOVANG_OLD_API_FIXTURES),
     ]
     seen_fixtures = {}
+    candidate = domain("giovang-api", "")
+    if candidate and not os.environ.get("GIOVANG_API_LIVE"):
+        extra = (candidate + "/storage/livestream/live.json", candidate + "/storage/livestream/all.json", candidate + "/api/fixtures/")
+        if extra not in api_sets:
+            api_sets.insert(0, extra)
     fixture_api_by_id = {}
     for live_url, all_url, fixtures_url in api_sets:
         live_data = fetch_json_no_cache(live_url, headers=headers, timeout=30)
@@ -10259,11 +9989,13 @@ def collect_tieulamwc():
 
 
 def collect_phalang():
+    from source_registry import domain
     source = "PhaLangTV"
+    site = os.environ.get("PHALANG_SITE_URL") or domain("phalang", PHALANG_SITE_URL)
     headers = {
         "Accept": "application/json, */*",
-        "Origin": PHALANG_SITE_URL.rstrip("/"),
-        "Referer": PHALANG_SITE_URL,
+        "Origin": site.rstrip("/"),
+        "Referer": site,
         "User-Agent": UA,
     }
     items = []
@@ -10917,8 +10649,6 @@ def merge_slow_source_playlists(channels, previous=()):
         return
     sources = {ch.get("source") for ch in channels}
     groups = {group_key(group) for source, group, _ in SLOW_SOURCE_COLLECTORS if source in sources}
-    groups.update(group_key(ch.get("group", "")) for ch in channels
-                  if ch.get("source") in {"TraDaTV", "NemBienTV", "AntLive"})
     if "XoiLacZ" in sources:
         groups.update({group_key("XL-FLV"), group_key("XL-Sports")})
     urls = {ch.get("stream_url") for ch in list(previous) + list(channels)
@@ -11454,9 +11184,6 @@ def main():
         ("TLCabExtras", collect_tlcab_extras),
         ("CloudOKPremierLeague", collect_cloudok_premier_league),
         ("SaoKeTV", collect_saoketv),
-        ("TraDaTV", collect_tradatv),
-        ("NemBienTV", collect_nembientv),
-        ("AntLive", collect_antlive),
         ("S8TV", collect_s8tv),
         ("GaVang", collect_gavang),
         ("VSC9", collect_vsc9),
