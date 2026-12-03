@@ -8,7 +8,6 @@ on:
     paths:
       - "combined_m3u_collector.py"
       - "footonsat_collector.py"
-      - "fancode_m3u_export.py"
       - ".github/workflows/update.yml"
       - "scripts/publish_playlists.py"
   schedule:
@@ -51,7 +50,6 @@ jobs:
         run: |
           RUN_MODE=live python combined_m3u_collector.py
           python footonsat_collector.py
-          python fancode_m3u_export.py
           rm -f sport.m3u
           rm -f tinhlagi.m3u thethaocoban.m3u
           rm -f export_reference_m3u.bat
@@ -64,16 +62,14 @@ jobs:
           test -f footonsat.m3u
           test -s footonsat.m3u
           rm -f tinhlagi_app.m3u
-          test -f fancode.m3u
-          test -s fancode.m3u
           test -f slow_sources.m3u
           test -s slow_sources.m3u
           test -f slow_sources_archive.json
           test -s slow_sources_archive.json
-          ls -lh all.m3u ott.m3u highlight.m3u fancode.m3u footonsat.m3u slow_sources.m3u slow_sources_archive.json
+          ls -lh all.m3u ott.m3u highlight.m3u footonsat.m3u slow_sources.m3u slow_sources_archive.json
 
       - name: Publish generated files
-        run: python scripts/publish_playlists.py --message "Refresh update playlists" all.m3u ott.m3u highlight.m3u footonsat.m3u fancode.m3u slow_sources.m3u slow_sources_archive.json dasfootball_order.json "*_cache.json"
+        run: python scripts/publish_playlists.py --message "Refresh update playlists" all.m3u ott.m3u highlight.m3u footonsat.m3u slow_sources.m3u slow_sources_archive.json dasfootball_order.json "*_cache.json"
 
       - name: Preserve results on failure
         if: failure()
