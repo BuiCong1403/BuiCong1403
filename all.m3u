@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-03 07:18 ICT
-# Total   : 426
+# Updated : 2026-12-03 08:02 ICT
+# Total   : 428
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nfkmvAY.png" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
@@ -1670,6 +1670,16 @@ https://pull.digitalcdn.net/live/24ca17a459ca419089776641804e976d/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2gh4elvm0ve/image/small" group-title="Phá Làng TV",23:00 03/12 Tây Ban Nha U17 vs Ireland U17 (LÝ LONG) [geo]
 https://pull.digitalcdn.net/live/f8347a30518e4a6f87928c3c297fac26/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://dasfootball.com/wp-content/uploads/2025/01/Dasfootball-Social.webp" group-title="Highlight",FC Barcelona vs Atlético Madrid
+#EXTVLCOPT:http-referrer=https://dasfootball.com/match/fc-barcelona-vs-atletico-madrid-2026-12-02-215745/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://s3.us-east-1.wasabisys.com/media.sportits.com/users/BWJxboqNegwO/3ghFNdlWCuEZVnj_1796253716.mp4
+
+#EXTINF:-1 tvg-logo="https://dasfootball.com/wp-content/uploads/2025/01/Dasfootball-Social.webp" group-title="Highlight",Real Sociedad vs Real Madrid
+#EXTVLCOPT:http-referrer=https://dasfootball.com/match/real-sociedad-vs-real-madrid-2026-12-02-215748/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://s3.us-east-1.wasabisys.com/media.sportits.com/users/BWJxboqNegwO/SzYi9Lo1GTUCnoJ_1796244909.mp4
 
 #EXTINF:-1 tvg-logo="https://dasfootball.com/wp-content/uploads/2025/01/Dasfootball-Social.webp" group-title="Highlight",Cagliari vs AC Milan
 #EXTVLCOPT:http-referrer=https://dasfootball.com/match/cagliari-vs-ac-milan-2026-11-30-210178/
