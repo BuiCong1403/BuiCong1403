@@ -110,7 +110,7 @@ TIEULAMWC_REFERERS = [
     for item in os.environ.get("TIEULAMWC_REFERERS", "https://sv2.tieulam2.xyz/,https://sv2.tieulamwc.com/").split(",")
     if item.strip()
 ]
-GIOVANG_REFERER = os.environ.get("GIOVANG_REFERER", "https://giovang.city/")
+GIOVANG_REFERER = os.environ.get("GIOVANG_REFERER", "https://giovang.baby/")
 GIOVANG_API_LIVE = os.environ.get(
     "GIOVANG_API_LIVE",
     "https://live-api.keonhacaitp.one/storage/livestream/live.json",
@@ -2995,7 +2995,7 @@ def collect_giovang_api():
             ]
             for quality, stream_url in streams:
                 stream_url = clean_text(stream_url)
-                seen_key = source_stream_seen_key(source, stream_url, fixture_id, blv_name, quality, event_datetime)
+                seen_key = (fixture_id, blv_name, stream_url)
                 if not is_valid_stream_url(stream_url) or seen_key in seen_urls:
                     continue
                 seen_urls.add(seen_key)
@@ -3006,7 +3006,7 @@ def collect_giovang_api():
                         "group": "Giờ Vàng TV",
                         "logo": logo,
                         "stream_url": stream_url,
-                        "referer": GIOVANG_REFERER,
+                        "referer": referer.rstrip("/") + "/",
                         "user_agent": UA,
                         "event_date": event_date,
                         "event_datetime": event_datetime,
