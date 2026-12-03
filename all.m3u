@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-03 15:45 ICT
-# Total   : 387
+# Updated : 2026-12-03 16:11 ICT
+# Total   : 380
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nfkmvAY.png" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
@@ -1236,30 +1236,25 @@ http://tv.close.vn:8122/udp/225.1.1.32:30120
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 9
 http://tv.close.vn:8122/udp/225.1.1.33:30120
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",15:00 03/12 Adelaide Lightning W vs Southside W vào | BLV 428392
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/adelaide-lightning-w-vs-southside-w-03-12-2026/?blv=428392
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1796290990-0-0-2d1cf52231ffdc5e57c3d07af3998c68
-
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",16:00 03/12 Brisbane Bullets vs Perth vào | BLV 356042
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/brisbane-bullets-vs-perth-03-12-2026/?blv=356042
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1796291050-0-0-cf0cca439f0abf78879881e0f2d2cd90
-
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",16:00 03/12 ISPE FC vs Shan United vào | BLV 485739
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/ispe-fc-vs-shan-united-03-12-2026/?blv=485739
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-485739_lhd.m3u8?auth_key=1796290990-0-0-360bd153bae47c08dc78505241097a48
+https://pull.niues.live/live/stream-485739_lhd.m3u8?auth_key=1796292610-0-0-a9def5a7e73bcac4ac52b01b7bc8f172
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",16:00 03/12 Sumsel United vs PSMS Medan vào | BLV 372746
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/sumsel-united-vs-psms-medan-03-12-2026/?blv=372746
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",16:00 03/12 PSBS Biak Numfor vs Kendal Tornado FC vào | BLV 511367
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/psbs-biak-numfor-vs-kendal-tornado-fc-03-12-2026/?blv=511367
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=df46b34c362d2c8ae19ce149b739e874&txTime=6b117ffe
+https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1796292610-0-0-8f3c46d8d41c96098ec62ce17532339b
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Adelaide United vs BG Pathum United vào | BLV 291277
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/adelaide-united-vs-bg-pathum-united-03-12-2026/?blv=291277
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",16:00 03/12 Sumsel United vs PSMS Medan vào | BLV 491873
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/sumsel-united-vs-psms-medan-03-12-2026/?blv=491873
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1796278934-0-0-ec2a9ec0ec89eabd0673ef12a75a6035
+https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=e79ff02b84f48215a1d0daf5e2de89fe&txTime=6b118652
+
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Adelaide United vs BG Pathum United vào | BLV 344370
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/adelaide-united-vs-bg-pathum-united-03-12-2026/?blv=344370
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-291277_lhd.m3u8?auth_key=1796250505-0-0-f1334c724d518b4c84f21d3465510b80
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Adelaide United vs BG Pathum United vào | BLV 380460
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/adelaide-united-vs-bg-pathum-united-03-12-2026/?blv=380460
@@ -1271,10 +1266,10 @@ https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796274303-0-0-1718
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.niues.live/live/stream-627318_lhd.m3u8?auth_key=1796268859-0-0-6c14706a9fc5dff10e8c7c9427b7c967
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Machida Zelvia vs Tampines Rovers FC vào | BLV 602153
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/machida-zelvia-vs-tampines-rovers-fc-03-12-2026/?blv=602153
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Machida Zelvia vs Tampines Rovers FC vào | BLV 603255
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/machida-zelvia-vs-tampines-rovers-fc-03-12-2026/?blv=603255
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-632735_lhd.m3u8?auth_key=1796125458-0-0-2080c3f28a2d663ed5ceac3a780efdfd
+https://pull.niur.live/live/stream-9912129_lhd.m3u8?txSecret=fa38463c6ff17a37fef5c1113987a878&txTime=6b10e182
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Machida Zelvia vs Tampines Rovers FC vào | BLV 617313
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/machida-zelvia-vs-tampines-rovers-fc-03-12-2026/?blv=617313
@@ -1286,25 +1281,15 @@ https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1796250419-0-0-7700
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1796219557-0-0-6d1fb4b0a6b2923adac899b4fe0652ad
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC vào | BLV 387694
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/shanghai-shenhua-vs-preah-khan-reach-svay-rieng-fc-03-12-2026/?blv=387694
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC vào | BLV 360663
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/shanghai-shenhua-vs-preah-khan-reach-svay-rieng-fc-03-12-2026/?blv=360663
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796274116-0-0-bf1fbac79bf98813b103353592d57b6c
+https://pull.niur.live/live/stream-9912141_lhd.m3u8?txSecret=5eba76a998e86f1d896640030a7c25d4&txTime=6b10ef3a
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC vào | BLV 494201
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/shanghai-shenhua-vs-preah-khan-reach-svay-rieng-fc-03-12-2026/?blv=494201
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912141_lhd.m3u8?txSecret=5eba76a998e86f1d896640030a7c25d4&txTime=6b10ef3a
-
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC vào | BLV 582342
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/shanghai-shenhua-vs-preah-khan-reach-svay-rieng-fc-03-12-2026/?blv=582342
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-627718_lhd.m3u8?txSecret=37b6622871a201e11ccd5080d0cfd3b5&txTime=6b10ebba
-
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",17:00 03/12 Shanghai Shenhua vs Preah Khan Reach Svay Rieng FC vào | BLV 627718
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/shanghai-shenhua-vs-preah-khan-reach-svay-rieng-fc-03-12-2026/?blv=627718
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1796250590-0-0-8448de3a0f7b44712f0dcaedfd9dea30
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1796274116-0-0-bf1fbac79bf98813b103353592d57b6c
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",19:15 03/12 Kitchee vs Kuching City FC vào | BLV 623653
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/kitchee-vs-kuching-city-fc-03-12-2026/?blv=623653
@@ -1314,137 +1299,117 @@ https://pull.niues.live/live/stream-623653_lhd.m3u8?auth_key=1796268788-0-0-67e9
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",19:15 03/12 Phnom Penh Crown FC vs Gangwon FC vào | BLV 118206
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/phnom-penh-crown-fc-vs-gangwon-fc-03-12-2026/?blv=118206
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796291050-0-0-b724adbf93327b74007823cded3721aa
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1796292610-0-0-694fbc819856b9846651e359ec17d540
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",19:15 03/12 Phnom Penh Crown FC vs Gangwon FC vào | BLV 351530
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/phnom-penh-crown-fc-vs-gangwon-fc-03-12-2026/?blv=351530
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=6a4930ad1c5455bbd55bb9aeb089acba&txTime=6b112880
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",19:15 03/12 Phnom Penh Crown FC vs Gangwon FC vào | BLV 622602
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/phnom-penh-crown-fc-vs-gangwon-fc-03-12-2026/?blv=622602
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",19:15 03/12 Phnom Penh Crown FC vs Gangwon FC vào | BLV 622240
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/phnom-penh-crown-fc-vs-gangwon-fc-03-12-2026/?blv=622240
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1796263448-0-0-c8787e1ff6a1d5fdfd0d871c757e0e28
-
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",19:45 03/12 Al Wahda(UAE) vs Al-Wasl SC vào | BLV 552716
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-wahdauae-vs-al-wasl-sc-03-12-2026/?blv=552716
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1796268662-0-0-94bc7327bac592216d5331f2865e359b
+https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=bcd0327aa7316d59f4db0d531f206fc5&txTime=6b10ecab
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",19:45 03/12 Al Wahda(UAE) vs Al-Wasl SC vào | BLV 632877
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-wahdauae-vs-al-wasl-sc-03-12-2026/?blv=632877
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1796185848-0-0-8ada840c8024d6eba81c80c5b8115f06
+https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1796268662-0-0-94bc7327bac592216d5331f2865e359b
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",20:00 03/12 Al-Shamal SC vs Al-Arabi SC vào | BLV 132343
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-shamal-sc-vs-al-arabi-sc-03-12-2026/?blv=132343
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.niur.live/live/stream-9912136_lhd.m3u8?txSecret=5660bf19818dbcfcaa7d512c867b72ec&txTime=6b10eb99
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",20:00 03/12 Al-Shamal SC vs Al-Arabi SC vào | BLV 168740
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-shamal-sc-vs-al-arabi-sc-03-12-2026/?blv=168740
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",20:00 03/12 Al-Shamal SC vs Al-Arabi SC vào | BLV 170430
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-shamal-sc-vs-al-arabi-sc-03-12-2026/?blv=170430
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796278769-0-0-5b4a7779e5a59f557ada6e313adbfd5b
+https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796273929-0-0-20f31b63c85ca426c543e0de363bd530
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",20:00 03/12 Al-Shamal SC vs Al-Arabi SC vào | BLV 344370
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-shamal-sc-vs-al-arabi-sc-03-12-2026/?blv=344370
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=4ba6c19ed825656582aab5ca0b0a7fdd&txTime=6b10ccf8
-
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",20:00 03/12 Italy U17 vs Belgium U17 vào | BLV 109053
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/italy-u17-vs-belgium-u17-03-12-2026/?blv=109053
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796279136-0-0-4396ab26578ddf17b26f62446af3a4d6
-
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",20:00 03/12 Italy U17 vs Belgium U17 vào | BLV 321443
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/italy-u17-vs-belgium-u17-03-12-2026/?blv=321443
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796172774-0-0-ace99f00392fe7bae644f20ba6f06c69
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1796278769-0-0-5b4a7779e5a59f557ada6e313adbfd5b
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",20:00 03/12 Italy U17 vs Belgium U17 vào | BLV 327159
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/italy-u17-vs-belgium-u17-03-12-2026/?blv=327159
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1796244903-0-0-4346dcc929cf00d02ef7e6f15713da57
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",20:00 03/12 Italy U17 vs Belgium U17 vào | BLV 595335
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/italy-u17-vs-belgium-u17-03-12-2026/?blv=595335
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",20:00 03/12 Italy U17 vs Belgium U17 vào | BLV 406865
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/italy-u17-vs-belgium-u17-03-12-2026/?blv=406865
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1796254353-0-0-bc931c34df9e3b835b2e9c672faadd9f
-
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",21:00 03/12 Croatia U17 vs Argentina U17 vào | BLV 139384
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/croatia-u17-vs-argentina-u17-03-12-2026/?blv=139384
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912102_lhd.m3u8?auth_key=1796274168-0-0-c77fb6af87c8f23f92fc23b2b8e9518b
+https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=0e443873c15f6eca0eaf19518186faef&txTime=6b10ec48
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",21:00 03/12 Croatia U17 vs Argentina U17 vào | BLV 235232
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/croatia-u17-vs-argentina-u17-03-12-2026/?blv=235232
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-304148_lhd.m3u8?auth_key=1796250505-0-0-3f8c2b93a0fcdbdf8084a8cc1d169639
-
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",21:00 03/12 Croatia U17 vs Argentina U17 vào | BLV 459401
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/croatia-u17-vs-argentina-u17-03-12-2026/?blv=459401
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=6d9e6a2686be16ad6ed4870d40e916e7&txTime=6b10f119
+https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1796274300-0-0-8d263b4e2283d5d6528b4c1c40f074a3
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",21:40 03/12 Al Shabab vs Al Ettifaq vào | BLV 372746
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-shabab-vs-al-ettifaq-03-12-2026/?blv=372746
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796291050-0-0-6925d6b48ede58d805d4943ccd0abc4f
+https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1796292670-0-0-85b22188cdcc6d2684da3399629da831
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",21:40 03/12 Al Shabab vs Al Ettifaq vào | BLV 534055
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-shabab-vs-al-ettifaq-03-12-2026/?blv=534055
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",21:45 03/12 Al Taawoun vs Abha vào | BLV 273736
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-taawoun-vs-abha-03-12-2026/?blv=273736
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1796291050-0-0-6ed390723b9223cb24e724d0aa4948bf
+https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1796250554-0-0-824e7f81ab639eb9c16c9e01dbfbd6fb
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",21:40 03/12 Al Shabab vs Al Ettifaq vào | BLV 621843
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-shabab-vs-al-ettifaq-03-12-2026/?blv=621843
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",21:45 03/12 Al Taawoun vs Abha vào | BLV 629154
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-taawoun-vs-abha-03-12-2026/?blv=629154
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=570cb4b94e1e598fecd4fd7205709cbd&txTime=6b113926
+https://pull.niues.live/live/stream-632735_lhd.m3u8?auth_key=1796125458-0-0-2080c3f28a2d663ed5ceac3a780efdfd
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",21:45 03/12 Al Taawoun vs Abha vào | BLV 607552
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-taawoun-vs-abha-03-12-2026/?blv=607552
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",22:00 03/12 Asyut Petroleum vs El Mokawloon El Arab vào | BLV 602019
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/asyut-petroleum-vs-el-mokawloon-el-arab-03-12-2026/?blv=602019
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-607552_lhd.m3u8?auth_key=1796250513-0-0-46b3e3d45833fedfd4453400b23acc7a
+https://pull.niues.live/live/stream-602019_lhd.m3u8?auth_key=1796250499-0-0-d483114c84aec8ab653f5cd2fb7af321
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",22:00 03/12 Brazil U17 vs Morocco U17 vào | BLV 187579
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/brazil-u17-vs-morocco-u17-03-12-2026/?blv=187579
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912009_lhd.m3u8?auth_key=1796273929-0-0-20f31b63c85ca426c543e0de363bd530
+https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1796278780-0-0-dd5c90ba5d89140aa6ec89f74e90ae90
+
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",22:00 03/12 Brazil U17 vs Morocco U17 vào | BLV 256080
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/brazil-u17-vs-morocco-u17-03-12-2026/?blv=256080
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1796279618-0-0-e7e4744ce7f5037b7189815d4c5222af
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",22:00 03/12 Brazil U17 vs Morocco U17 vào | BLV 552832
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/brazil-u17-vs-morocco-u17-03-12-2026/?blv=552832
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.niur.live/live/stream-552832_lhd.m3u8?txSecret=c786091f14b7f0b631f16cd29f9fc593&txTime=6b10be0e
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",22:00 03/12 Brazil U17 vs Morocco U17 vào | BLV 623743
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/brazil-u17-vs-morocco-u17-03-12-2026/?blv=623743
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1796254364-0-0-94a0140d80d12dc81d4c7b952386ba1f
-
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",22:25 03/12 Al-Jazira(UAE) vs Al-Ain FC vào | BLV 501412
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-jazirauae-vs-al-ain-fc-03-12-2026/?blv=501412
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-501412_lhd.m3u8?auth_key=1796250303-0-0-5a1836ddb649546444772758ff440b00
+https://pull.niues.live/live/stream-621840_lhd.m3u8?auth_key=1796253000-0-0-730948b0ec48a90d18139a2f085a0678
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",22:25 03/12 Al-Jazira(UAE) vs Al-Ain FC vào | BLV 621840
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-jazirauae-vs-al-ain-fc-03-12-2026/?blv=621840
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-621840_lhd.m3u8?auth_key=1796253000-0-0-730948b0ec48a90d18139a2f085a0678
+https://pull.niues.live/live/stream-321443_lhd.m3u8?auth_key=1796172774-0-0-ace99f00392fe7bae644f20ba6f06c69
 
 #EXTINF:-1 tvg-logo="" group-title="VeboTV",22:30 03/12 Al-Ahli Doha vs Al-Sadd vào | BLV 472241
 #EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-ahli-doha-vs-al-sadd-03-12-2026/?blv=472241
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912132_lhd.m3u8?auth_key=1796252960-0-0-e7b4a5d8aa1540a383b65b7e55fac239
+
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",22:30 03/12 Al-Ahli Doha vs Al-Sadd vào | BLV 603914
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-ahli-doha-vs-al-sadd-03-12-2026/?blv=603914
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.niur.live/live/stream-603914_lhd.m3u8?txSecret=1880c209492a207ec0efb90d03b0e60c&txTime=6b10e1dd
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",22:30 03/12 Al-Ahli Doha vs Al-Sadd vào | BLV 620504
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-ahli-doha-vs-al-sadd-03-12-2026/?blv=620504
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",22:30 03/12 Al-Ahli Doha vs Al-Sadd vào | BLV 622241
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/al-ahli-doha-vs-al-sadd-03-12-2026/?blv=622241
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1796253095-0-0-7a7ceb1b6deed1fd951af98d2ba99717
+https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1796165626-0-0-2e7566d6be48f27ff1e8dd2e743d11ad
 
-#EXTINF:-1 tvg-logo="" group-title="VeboTV",00:00 04/12 Krasava ENY Ypsonas FC vs Nea Salamis vào | BLV 536185
-#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/krasava-eny-ypsonas-fc-vs-nea-salamis-04-12-2026/?blv=536185
+#EXTINF:-1 tvg-logo="" group-title="VeboTV",23:00 03/12 Spain U17 vs Ireland U17 vào | BLV 109053
+#EXTVLCOPT:http-referrer=https://vebotv.ai/truc-tiep/spain-u17-vs-ireland-u17-03-12-2026/?blv=109053
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1796263193-0-0-81efdcefc9290787be93bf99fb615ba3
+https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1796279136-0-0-4396ab26578ddf17b26f62446af3a4d6
 
 #EXTINF:-1 tvg-logo="https://dasfootball.com/wp-content/uploads/2025/01/Dasfootball-Social.webp" group-title="Highlight",FC Barcelona vs Atlético Madrid
 #EXTVLCOPT:http-referrer=https://dasfootball.com/match/fc-barcelona-vs-atletico-madrid-2026-12-02-215745/
