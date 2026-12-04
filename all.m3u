@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-04 03:43 ICT
-# Total   : 366
+# Updated : 2026-12-04 07:18 ICT
+# Total   : 367
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nfkmvAY.png" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
@@ -1413,6 +1413,11 @@ https://pull.digitalcdn.net/live/fbd799af1e3a4f2e99038d946b7515e7/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kdj2ryoh6k5q1zp/image/small" group-title="Phá Làng TV",02:45 05/12 Toulouse vs PSG (LÝ LONG) [geo]
 https://pull.digitalcdn.net/live/d3f2af3b8dca4a89b75493d2cbc56c89/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://dasfootball.com/wp-content/uploads/2025/01/Dasfootball-Social.webp" group-title="Highlight",Tottenham Hotspur vs Fulham
+#EXTVLCOPT:http-referrer=https://dasfootball.com/match/tottenham-hotspur-vs-fulham-2026-12-03-209664/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://s3.us-east-1.wasabisys.com/media.sportits.com/users/BWJxboqNegwO/1V7VxMYNQJQmftX_1796336399.mp4
 
 #EXTINF:-1 tvg-logo="https://dasfootball.com/wp-content/uploads/2025/01/Dasfootball-Social.webp" group-title="Highlight",FC Barcelona vs Atlético Madrid
 #EXTVLCOPT:http-referrer=https://dasfootball.com/match/fc-barcelona-vs-atletico-madrid-2026-12-02-215745/
