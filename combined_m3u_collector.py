@@ -247,7 +247,7 @@ GAVANG_SITE_CANDIDATES = [
     value.strip().rstrip("/") + "/"
     for value in os.environ.get(
         "GAVANG_SITE_CANDIDATES",
-        "https://gavang69.com/,https://gavangtvo.com/,https://gavangtv33.net/,https://gavang33.co/,https://gavangtv.mobile/",
+        "https://gavang69.com/,https://gavang1.org/,https://gavangtvo.com/,https://gavangtv33.net/,https://gavang33.co/,https://gavangtv.mobile/",
     ).split(",")
     if value.strip()
 ]
@@ -3893,6 +3893,36 @@ def collect_gavang33_api():
     return channels
 
 
+def gavang_runtime_streams(text):
+    marker = re.search(r'\bcfg\s*=\s*(\{)', text)
+    if not marker:
+        return []
+    try:
+        config, _ = json.JSONDecoder().raw_decode(text[marker.start(1):])
+    except ValueError:
+        return []
+    api = clean_text(config.get("api"))
+    if not api.startswith("https://") or not config.get("match"):
+        return []
+    response = request_get(api.rstrip("/") + "/v2/match-streams", params={
+        "match": config["match"], "sport": config.get("sport", "football"),
+        "b": config.get("b", "")}, timeout=15)
+    response.raise_for_status()
+    result = []
+    for source in response.json().get("sources", []):
+        direct = [source.get("hls"), source.get("flv")]
+        if not any(direct) and source.get("streamId"):
+            for host in config.get("hosts", []):
+                suffix = source.get("suffix") or host.get("renditionSuffix") or ""
+                prefix = "https://" + host["host"] + host.get("path", "") + "/" + str(source["streamId"]) + suffix
+                direct.extend([prefix + ".m3u8", prefix + ".flv"])
+        for url in direct:
+            url = clean_text(url)
+            if (is_hls_url(url) or is_flv_url(url)) and "/promo/" not in url and not (urlparse(url).hostname or "").startswith("promo."):
+                result.append(url)
+    return list(dict.fromkeys(result))
+
+
 def collect_gavang_match_pages(page_html, site_url):
     urls = []
     for raw in re.findall(r'''href=["']([^"']+)["']''', page_html, re.I):
@@ -3906,12 +3936,16 @@ def collect_gavang_match_pages(page_html, site_url):
             if response.status_code != 200:
                 return []
             text = response.text
-            start = re.search(r'"uploadDate"\s*:\s*"([^"\s]+)"', text)
+            start = re.search(r'"startDate"\s*:\s*"([^"\s]+)"', text) or re.search(r'"uploadDate"\s*:\s*"([^"\s]+)"', text)
             event = parse_iso_to_ict_datetime(start.group(1)) if start else None
             title = re.sub(r"\s+ngay\s+\d.*$", "", title_from_url_slug(url), flags=re.I)
             if event:
                 title = event.strftime("%H:%M %d/%m ") + title
             streams = set()
+            try:
+                streams.update(gavang_runtime_streams(text))
+            except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
+                log(f"[GaVang] Runtime API failed for {url}: {exc}")
             for raw in re.findall(r'''data-stream-url(?:-flv)?=["']([^"']+)["']''', text, re.I):
                 streams.add(html.unescape(raw))
             for raw in re.findall(r'''(?:src|data-embed)=["']([^"']+)["']''', text, re.I):
@@ -3934,10 +3968,7 @@ def collect_gavang_match_pages(page_html, site_url):
 
 def collect_gavang():
     source = "GaVang"
-    channels = [{"source": source, "group": GAVANG_GROUP,
-                 "name": "Gavang69 - Link FLV",
-                 "stream_url": "https://playback.livetl006.com/live/6a9776215126529dede9bf51.flv",
-                 "referer": "https://gavang69.com/", "user_agent": UA}]
+    channels = []
     try:
         channels.extend(collect_gavang33_api())
     except Exception as exc:
