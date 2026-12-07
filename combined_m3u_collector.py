@@ -247,7 +247,7 @@ GAVANG_SITE_CANDIDATES = [
     value.strip().rstrip("/") + "/"
     for value in os.environ.get(
         "GAVANG_SITE_CANDIDATES",
-        "https://gavangtvo.com/,https://gavangtv33.net/,https://gavang33.co/,https://gavangtv.mobile/",
+        "https://gavang69.com/,https://gavangtvo.com/,https://gavangtv33.net/,https://gavang33.co/,https://gavangtv.mobile/",
     ).split(",")
     if value.strip()
 ]
@@ -2171,6 +2171,8 @@ def write_ott_m3u(path, channels):
 
 
 def ott_output_group(channel):
+    if channel.get("source") == "GaVang":
+        return "Gavang"
     if output_group(channel) == "XL-FLV":
         return "XL-FLV"
     if not is_flv_url(channel.get("stream_url")):
@@ -3932,7 +3934,10 @@ def collect_gavang_match_pages(page_html, site_url):
 
 def collect_gavang():
     source = "GaVang"
-    channels = []
+    channels = [{"source": source, "group": GAVANG_GROUP,
+                 "name": "Gavang69 - Link FLV",
+                 "stream_url": "https://playback.livetl006.com/live/6a9776215126529dede9bf51.flv",
+                 "referer": "https://gavang69.com/", "user_agent": UA}]
     try:
         channels.extend(collect_gavang33_api())
     except Exception as exc:
