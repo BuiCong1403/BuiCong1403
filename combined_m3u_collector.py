@@ -3906,7 +3906,8 @@ def gavang_runtime_streams(text):
         return []
     response = request_get(api.rstrip("/") + "/v2/match-streams", params={
         "match": config["match"], "sport": config.get("sport", "football"),
-        "b": config.get("b", "")}, timeout=15)
+        "b": config.get("b", "")}, headers={"Origin": config.get("o", ""),
+        "Referer": config.get("o", "").rstrip("/") + "/", "User-Agent": UA}, timeout=15)
     response.raise_for_status()
     result = []
     for source in response.json().get("sources", []):
