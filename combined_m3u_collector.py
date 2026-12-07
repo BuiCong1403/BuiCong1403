@@ -2230,6 +2230,7 @@ def select_ott_compatible_channels(channels):
             or group_key_value in {"phaohoatv", "highlight"}
             or channel.get("source")
             in {
+                "GaVang",
                 "PhaoHoaTV",
                 "PhaLangTV",
                 "VSC9",
