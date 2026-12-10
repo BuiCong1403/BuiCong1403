@@ -7,8 +7,8 @@ on:
     - cron: "37 20 * * *"
     - cron: "7,37 21-23,0,1 * * *"
     - cron: "7 2 * * *"
-    # Catch-up at 10:37 and 12:37 ICT, moved out of update.yml.
-    - cron: "37 3,5 * * *"
+    # Livinginterior publishes later: 10:07-12:37 ICT every 30 minutes.
+    - cron: "7,37 3-5 * * *"
 
 concurrency:
   group: playlist-main
