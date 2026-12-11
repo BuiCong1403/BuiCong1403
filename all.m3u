@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-11 09:05 ICT
-# Total   : 427
+# Updated : 2026-12-11 13:47 ICT
+# Total   : 428
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nfkmvAY.png" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
@@ -1790,3 +1790,8 @@ https://pull1.digitalcdn.net/live/b8331e4181db4b9b8de0db35f316c5ea/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4zp5rzgh9z9q82w/image/small" group-title="Phá Làng TV",20:00 12/12 Levante vs Alavés (LÝ LIỀU LĨNH) [geo]
 https://pull1.digitalcdn.net/live/e32d411320c04e35b99106c296f6ada9/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/vi/0/02/Logo_Binh_ch%E1%BB%A7ng_Th%C3%B4ng_tin_%28b%C3%B3ng_chuy%E1%BB%81n%29.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original" group-title="NemBienTV",14:00 11/12 Nữ Quân đội vs Nữ Hà Nội
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gn-live.saigon999.live/thehulk/thehulk@hnstream.m3u8

@@ -1717,7 +1717,7 @@ def normalize_channel_group(channel):
     return channel
 
 
-REMOVED_CHANNEL_MARKERS = ("antlive", "nembien", "tradatv")
+REMOVED_CHANNEL_MARKERS = ("antlive", "tradatv")
 
 
 def is_removed_channel(channel):
@@ -2232,6 +2232,7 @@ def select_ott_compatible_channels(channels):
             or channel.get("source")
             in {
                 "GaVang",
+                "NemBienTV",
                 "PhaoHoaTV",
                 "PhaLangTV",
                 "VSC9",
@@ -11186,6 +11187,7 @@ def main():
         ),
         ("VongCamTV", collect_vongcam),
         ("BiaomTV", collect_biaom),
+        ("NemBienTV", lambda: __import__('nembien_refresh').load_snapshot()),
         ("TamQuocTV", collect_tamquoc),
         ("LuongSonTV", collect_luongson),
         ("TieuLamWC", collect_tieulamwc),
