@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-12 17:43 ICT
-# Total   : 444
+# Updated : 2026-12-12 17:59 ICT
+# Total   : 447
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nfkmvAY.png" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
@@ -1714,6 +1714,21 @@ https://storage-api.sports-data.online/sport-data-storage/highlights/local/sevil
 
 #EXTINF:-1 tvg-logo="https://media1-global.cdnx.tech/stream/images/81a2efa025594cc895d3a8f9eec82f69.jpg" group-title="Highlight",Venezia vs Sassuolo [2026-12-08]
 https://storage-api.sports-data.online/sport-data-storage/highlights/local/adorante-turns-it-around-venezia-sassuolo-highlights-serie-a-2026-27-mptpwguownk/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="HL24h","Vua giang hồ" Fury đấu kinh điển Joshua, hận thù 10 năm định đoạt sau 12 hiệp
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-12/1797050068-dam_720p.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="HL24h",Amorim dụng binh như thần, giúp AC Milan bay cao thắng 6 trận liên tiếp
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-11/cp_special_c1_ban_quyen-1796952641-milan3goal.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="HL24h",MU tranh cỗ máy ghi 183 bàn với Bayern, Mbappe khiến truyền thông Pháp phẫn nộ (Clip Tin nóng)
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-11/1796998878-tinnong1112_720p.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="HL24h",Brighton - Monaco: "Công dã tràng" sau 85 giây (Conference League)
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
