@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-14 02:34 ICT
-# Total   : 396
+# Updated : 2026-12-14 04:40 ICT
+# Total   : 398
 
 #EXTINF:-1 tvg-logo="https://img-zlr1.tv360.vn/image1/2023/04/28/09/1682650363143/71956aa35c78_640_360.png" group-title="VTV",ON Sports News
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/master.m3u8
@@ -1639,3 +1639,13 @@ https://pull.digitalcdn.net/live/ac5a5445a1374d1da5f49fb311627793/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Phá Làng TV",00:30 15/12 Atalanta vs Genoa (LÝ LẦY LỘI) [geo]
 https://pull.digitalcdn.net/live/8c7e0a2ef3454140a15d1b09b85ecb70/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/lhPsgJWg-Stb48WaO.png" group-title="NemBienTV",02:45 14/12 Napoli vs AC Milan
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/A7kHoxZA-ttfpEDUq.png" group-title="NemBienTV",03:00 14/12 Real Madrid vs Osasuna
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
