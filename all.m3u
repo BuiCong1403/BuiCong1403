@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-17 14:47 ICT
-# Total   : 375
+# Updated : 2026-12-17 16:54 ICT
+# Total   : 377
 
 #EXTINF:-1 tvg-logo="https://img-zlr1.tv360.vn/image1/2023/04/28/09/1682650363143/71956aa35c78_640_360.png" group-title="VTV",ON Sports News
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtvcab6/master.m3u8
@@ -1536,3 +1536,13 @@ https://pull.digitalcdn.net/live/3d91b4bcac754c0b9e2f464e9c59f716/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh2n94qvy9/image/small" group-title="Phá Làng TV",03:00 18/12 Real Avila CF vs Real Madrid (LÝ LA LÀNG) [geo]
 https://pull.digitalcdn.net/live/765dc3b46792478189f1847bcc16a0cf/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://volleybox.net/media/upload/teams/big_1700416838tj37e.png" group-title="NemBienTV",17:00 17/12 BTL Cảnh sát cơ động vs Thành phố Đồng Nai
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jkzICadM-bRJembjh.png" group-title="NemBienTV",17:00 17/12 Thanh Hoa vs Hanoi FC
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
