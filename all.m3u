@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-18 09:28 ICT
-# Total   : 376
+# Updated : 2026-12-18 12:56 ICT
+# Total   : 373
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nfkmvAY.png" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
@@ -1287,26 +1287,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MzUwODA6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnN
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lecce-7790" group-title="BiaomTV",02:45 19/12 [ - ] Lecce vs Inter Milan [VĐQG Ý] [HLS]
 https://cdnhls.xbdbotv.live/live/MTk3MTM0NjM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2Onh3YWRubWQyZDQxZ2RwdzFwMm44eWRyMg/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/prWwhLwS-dbN3tce0.png" group-title="NemBienTV",02:30 18/12 Vero Volley W vs Fenerbahce W
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/xASUZ6il-4EqKGS21.png" group-title="NemBienTV",03:00 18/12 Atalanta vs Mjallby
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/Me3pW6Ea-GM4Cu0wi.png" group-title="NemBienTV",03:00 18/12 Panathinaikos vs Brighton
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/ry83Tfh5-SzRv5eKI.png" group-title="NemBienTV",03:00 18/12 Real Avila vs Real Madrid
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/0/0f/Bi%E1%BB%83u_tr%C6%B0ng_Qu%C3%A2n_khu_4.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_Qu%C3%A2n_khu_4.svg.png" group-title="Phá Làng TV",13:00 18/12 Quân Khu 3 vs Hà Tĩnh (LÝ LIỀU LĨNH) [geo]
 https://pull1.digitalcdn.net/live/4251a546602a4e93a723a205510b95f6/index.m3u8
 
@@ -1569,3 +1549,8 @@ https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-14/cp_special_laliga-1797
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://cdn.24h.com.vn/upload/4-2026/videoclip/2026-12-14/cp_special_laliga-1797201715-real-osasuna2.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr16nKszYgLwHlsLCpcuTwo2mNhfh9eDhaG58zErQrY7p9YA4z-1lfAqo&s=10" group-title="NemBienTV",13:00 18/12 Quân khu 3 (Nam) vs Hà Tĩnh (Nam)
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://gn-live.saigon999.live/thehulk/thehulk@hnstream.m3u8
