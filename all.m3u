@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-20 17:51 ICT
-# Total   : 367
+# Updated : 2026-12-20 19:53 ICT
+# Total   : 368
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nfkmvAY.png" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
@@ -1280,6 +1280,11 @@ https://station1-global.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/play
 #EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
 https://station1-global.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png" group-title="NemBienTV",17:00 20/12 Besiktas W vs Vakifbank W
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/4974_fiorentina.jpg" group-title="PhaoHoaTV",18:30 20/12 Fiorentina vs Bologna | Bóng đá | Serie A | BLV BLV Tam Mao | Main
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -1415,6 +1420,11 @@ https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
 
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7290_celta-de-vigo.jpg" group-title="Khandai",22:15 20/12 Celta Vigo vs Atl. Madrid | Bóng đá | La Liga | BLV BLV Khô Cay | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
+
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/4986_genoa.jpg" group-title="Khandai",00:00 21/12 Genoa vs Udinese | Bóng đá | Serie A | BLV BLV Tam Mao | Main
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -1455,16 +1465,8 @@ https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small" group-title="Phá Làng TV",15:30 20/12 Arema - Persib Bandung (LÝ LÈO) [HD1]
-#EXTVLCOPT:http-referrer=https://phalang.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pull.digitalcdn.net/live/8d603d749d0a47209be241550c2717e6/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png" group-title="Phá Làng TV",17:00 20/12 Besiktas Women vs Vakifbank Women (LÝ LIỀU LĨNH) [geo]
 https://pull.digitalcdn.net/live/1d3e329670a140a1a2f91683f435933b/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/c/c7/Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg/250px-Logo_t%E1%BB%89nh_Th%C3%A1i_Nguy%C3%AAn.svg.png" group-title="Phá Làng TV",17:00 20/12 Thái Nguyên vs Đắk Lăk (LÃM LÀNG) [geo]
-https://pull.digitalcdn.net/live/4c21f5aec49b47469ca8a7e21c3fd765/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4he7kjq86p/image/small" group-title="Phá Làng TV",18:00 20/12 Bình Phước vs Sông Lam Nghệ An (LÝ LA LÀNG) [geo]
 https://pull.digitalcdn.net/live/240730096bc84b8caad6e58b69a4b149/index.m3u8
@@ -1514,7 +1516,8 @@ https://pull.digitalcdn.net/live/aacb94488f0c44eca92b7a5b72630d1a/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlhwkvryk0/image/small" group-title="Phá Làng TV",01:30 21/12 Schalke 04 vs B. Monchengladbach (LÝ LIỀU LĨNH) [geo]
 https://pull.digitalcdn.net/live/43ac6b40fbf641e4b3d5f25948e2c2e5/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png" group-title="NemBienTV",17:00 20/12 Besiktas W vs Vakifbank W
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gx7lm7phyw6m2wd/image/small" group-title="Phá Làng TV",02:45 21/12 Atalanta vs Napoli (LÝ LÈO) [geo]
+https://pull.digitalcdn.net/live/d8a968fbf04a493b9a74f133bd001b87/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/kjw2r09hddyrz84/image/small" group-title="Phá Làng TV",03:00 21/12 Dep. La Coruna vs Real Madrid (LÝ LA LÀNG) [geo]
+https://pull.digitalcdn.net/live/861431745b404accb2376056ca1ebbb3/index.m3u8
