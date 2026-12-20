@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-20 21:55 ICT
-# Total   : 372
+# Updated : 2026-12-20 22:19 ICT
+# Total   : 388
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nfkmvAY.png" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
@@ -45,7 +45,13 @@ https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-du-lich-kham-pha/ma
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-hoat-hinh/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/8/8c/VTVgo_logo.png/revision/latest?cb=20220627071056&path-prefix=vi" group-title="VTV",VTVGo Event 2-1
-https://events.vtvdigital.vn/livestream/thethao_02-1080p.m3u8
+https://live-event.vtvdigital.vn/live/sk_y9qUknRZRfAVYYay2rzkZl4pIq4S2ud9/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/8/8c/VTVgo_logo.png/revision/latest?cb=20220627071056&path-prefix=vi" group-title="VTV",VTVGo Event 3-1
+https://live-event.vtvdigital.vn/live/sk_lybL68R4NiIvh7hAxvKSVBmYvgnP95wp/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/8/8c/VTVgo_logo.png/revision/latest?cb=20220627071056&path-prefix=vi" group-title="VTV",VTVGo Event 4-1
+https://github.com/cuncon150413-cmd/tl-ottiptv/raw/refs/heads/main/baotrikenhtruyenhinhtl.mp4
 
 #EXTINF:-1 tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20261013/2026101304/e059e6ba-873c-4312-894f-1c13ab116d38-VTVgo-Gameshow-THUMBNAIL-KENH-VTVgo-500x281.png&width=320" group-title="VTV",VTVGo GameShow-1
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-game-show/master.m3u8
@@ -125,85 +131,10 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv8__vtv360p-h264/index.m
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Ex1VkGQ.png" group-title="VTV backup",VTV9
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv9__vtv360p-h264/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/5b0e513f868dee6a403d7d5dfc3628b3.png" group-title="Giờ Vàng TV",14:30 20/12 Goyang Orions vs Seoul SK Knights | Nem [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797671639_hd/1797671639_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/77da210054627a8fde62b8e6d76f3d74.png" group-title="Giờ Vàng TV",14:30 20/12 Seoul Samsung Thunders vs Busan KTF Magicwings | Điếc [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797672222_hd/1797672222_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/adelaide-united.png" group-title="Giờ Vàng TV",15:00 20/12 Adelaide United FC vs Newcastle Jets FC | Tỵ [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797671736_hd/1797671736_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/QZwU9WXg-6yepIGfB.png" group-title="Giờ Vàng TV",15:30 20/12 Hong Kong vs Kitchee | Hấu [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797689786_hd/1797689786_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/kuching-fa.png" group-title="Giờ Vàng TV",15:45 20/12 Kuching FA vs Selangor PB | Tèo [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797689858_hd/1797689858_hd@720p.m3u8
-
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png" group-title="Giờ Vàng TV",17:00 20/12 Besiktas Nữ vs Vakifbank Nữ | Điếc [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797690653_hd/1797690653_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/truong-tuoi-dong-nai.png" group-title="Giờ Vàng TV",18:00 20/12 Bình Phước vs Sông Lam Nghệ An | Tỵ [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797689881_hd/1797689881_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/fiorentina.png" group-title="Giờ Vàng TV",18:30 20/12 Fiorentina vs Bologna | Súp [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797689913_hd/1797689913_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/sporting-club-delhi.png" group-title="Giờ Vàng TV",18:30 20/12 Sporting Club Delhi vs Churchill Brothers | Mù [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797689937_hd/1797689937_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/58867afcb7d9cb68ffd5338c62c7af6a.png" group-title="Giờ Vàng TV",18:35 20/12 Beijing Shougang Ducks vs Liaoning Flying Leopards | Ben [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797690462_hd/1797690462_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/cbbeaf29a9996f0500e140e33cb780ae.png" group-title="Giờ Vàng TV",18:35 20/12 QingDao Eagles vs Ningbo Rockets | Nem [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797690615_hd/1797690615_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/5e5e6dd519553b0782b6ad7cda315e98.png" group-title="Giờ Vàng TV",18:35 20/12 Shandong Hi-Speed Kirin vs Shenzhen Leopards | Cầy [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797690494_hd/1797690494_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d67cd54e91fe7a46a2f9bdd646544989.png" group-title="Giờ Vàng TV",18:35 20/12 Shanghai Jiushi Sharks vs Suzhou Dragons Kentier | Mason [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797690580_hd/1797690580_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c95a72565d21fd4797acfbfb63c829e8.PNG" group-title="Giờ Vàng TV",18:35 20/12 Tianjin Pioneers vs Jilin Northeast Tigers | Mickey [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797690422_hd/1797690422_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpCPq7Kl71jLaGW2kJfxK0RJ_or0g50wf9bmBDKHv4jg&s=10" group-title="Giờ Vàng TV",19:30 20/12 WPT vs WPT World Championship Main Event Day | Ngu [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797692268_hd/1797692268_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/rayo-vallecano.png" group-title="Giờ Vàng TV",20:00 20/12 Rayo Vallecano vs Malaga | Trĩ [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797689965_hd/1797689965_hd@720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/36g41WN3WdjCRsSFiurazw_96x96.png" group-title="Giờ Vàng TV",20:30 20/12 Feyenoord vs Twente | Hứa [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
@@ -225,20 +156,15 @@ https://pzhgifbkllliv.vcdn.cloud/1797692107_hd/1797692107_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797690113_hd/1797690113_hd@720p.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/sunderland-afc.png" group-title="Giờ Vàng TV",21:00 20/12 Sunderland vs Crystal Palace | Ben [HD]
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/sunderland-afc.png" group-title="Giờ Vàng TV",21:00 20/12 Sunderland vs Crystal Palace | Chồn [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797690149_hd/1797690149_hd@720p.m3u8
+https://pzhgifbkllliv.vcdn.cloud/1797771067_hd/1797771067_hd@720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/torino.png" group-title="Giờ Vàng TV",21:00 20/12 Torino vs Cagliari | Tèo [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797690221_hd/1797690221_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/pfEiFCxS-h8saiGlG.png" group-title="Giờ Vàng TV",21:00 20/12 UYBA Busto Arsizio Nữ vs Conegliano Nữ | Chồn [HD]
-#EXTVLCOPT:http-referrer=https://giovang.cash/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1797690708_hd/1797690708_hd@720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/venezia.png" group-title="Giờ Vàng TV",21:00 20/12 Venezia F.C. vs Monza | Hấu [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
@@ -279,6 +205,11 @@ https://pzhgifbkllliv.vcdn.cloud/1797690340_hd/1797690340_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797750308_hd/1797750308_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://storage.googleapis.com/lolscore-bf2e2.appspot.com/optimize/images/teams/138853/256_index.png" group-title="Giờ Vàng TV",23:00 20/12 VLR vs WLG | Cú [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762674_hd/1797762674_hd@720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/arsenal.png" group-title="Giờ Vàng TV",23:30 20/12 Arsenal vs Manchester United | Anti Mân Đàn: Chồn [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
@@ -325,10 +256,90 @@ https://pzhgifbkllliv.vcdn.cloud/1797750444_hd/1797750444_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797750662_hd/1797750662_hd@720p.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/dUe4S2il-40MWbKRi.png" group-title="Giờ Vàng TV",01:00 21/12 Baltimore Ravens vs Pittsburgh Steelers | Riko [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762979_hd/1797762979_hd@720p.m3u8
+
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/schalke-04.png" group-title="Giờ Vàng TV",01:30 21/12 Schalke 04 vs Monchengladbach | Ngọng [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797750698_hd/1797750698_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://external-preview.redd.it/winmau-world-masters-to-return-as-pdc-event-undergoes-v0-Gg-gJkfBDxf_sSXuD-Lv_3G3oxQxiIDkCqO-Sr2x-vo.jpeg?auto=webp&s=2bfbac37b348c9bbd437e75d0f0fd0604234e514" group-title="Giờ Vàng TV",02:15 21/12 Giải vô địch phi tiêu thế giới vs PDC 2027 | Nem [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762896_hd/1797762896_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/atalanta.png" group-title="Giờ Vàng TV",02:45 21/12 Atalanta vs Napoli | Súp [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762379_hd/1797762379_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png" group-title="Giờ Vàng TV",03:00 21/12 Brooklyn Nets vs Washington Wizards | Chồn [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762445_hd/1797762445_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/deportivo-la-coruna.png" group-title="Giờ Vàng TV",03:00 21/12 Deportivo La Coruna vs Real Madrid | Mason [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762401_hd/1797762401_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png" group-title="Giờ Vàng TV",03:30 21/12 Toronto Raptors vs Houston Rockets | Ben [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762466_hd/1797762466_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/1a66910c422c9a4be29bde3618ff8af5.png" group-title="Giờ Vàng TV",04:00 21/12 Memphis Grizzlies vs Phoenix Suns | Cầy [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762492_hd/1797762492_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/2DROi6Wg-IqxwDINa.png" group-title="Giờ Vàng TV",04:25 21/12 Dallas Cowboys vs Los Angeles Rams | Riko [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797763025_hd/1797763025_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d4d48671e1b8c3830897ac4f6604ea9a.png" group-title="Giờ Vàng TV",06:00 21/12 Cleveland Cavaliers vs Utah Jazz | Ben [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762507_hd/1797762507_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png" group-title="Giờ Vàng TV",06:00 21/12 Miami Heat vs Sacramento Kings | Nem [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762532_hd/1797762532_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/57bd383cc8c9b3d4f92a5d1c371e38e9.png" group-title="Giờ Vàng TV",07:00 21/12 Atlanta Hawks vs Oklahoma City Thunder | Chồn [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762548_hd/1797762548_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png" group-title="Giờ Vàng TV",07:00 21/12 New Orleans Pelicans vs San Antonio Spurs | Điếc [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762569_hd/1797762569_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/ef37e5c1c853e5b689b6791b00e8bc58.png" group-title="Giờ Vàng TV",08:00 21/12 Boston Celtics vs Detroit Pistons | Cận [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762591_hd/1797762591_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/e82de69ea44942a3e90a5be6cf0004da.png" group-title="Giờ Vàng TV",08:00 21/12 Milwaukee Bucks vs Golden State Warriors | Vịt [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797762614_hd/1797762614_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/27xHQnjl-MwlAwpun.png" group-title="Giờ Vàng TV",08:00 21/12 Seattle Kraken vs Colorado Avalanche | Ngu [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797763131_hd/1797763131_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/zkjAStEa-z5QECN77.png" group-title="Giờ Vàng TV",08:20 21/12 Detroit Lions vs Minnesota Vikings | Riko [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797763067_hd/1797763067_hd@720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.keovip88.net/images/teams/hanoi-fc.png" group-title="Giờ Vàng TV",19:15 21/12 Hà Nội vs Thép Xanh Nam Định | Súp [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
@@ -405,6 +416,21 @@ https://tntlrahk96liv.vcdn.cloud/1797701279_hd/1797701279_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://tntlrahk96liv.vcdn.cloud/1797701435_hd/1797701435_hd@720p.m3u8
 
+#EXTINF:-1 tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/38e7f6ed6a1053e25c1f5d60fbf563b2.png" group-title="Giờ Vàng TV",23:00 23/12 Dubai vs Panathinaikos | Chồn [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797772940_hd/1797772940_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Giờ Vàng TV",00:30 24/12 Vlaznia vs Vora | Ngọng [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797772727_hd/1797772727_hd@720p.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Giờ Vàng TV",01:00 24/12 Olympiacos vs AEK Athens | Tèo [HD]
+#EXTVLCOPT:http-referrer=https://giovang.cash/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1797772814_hd/1797772814_hd@720p.m3u8
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9yrCxyPnE7hCkNmdW5dgmeDxcJiQQ2F8Jr0uzChsPzs_m5dAq44bSYSI6&s=10" group-title="Giờ Vàng TV",00:00 25/12 Jake Paul vs Cedric Doumbe | Cú [HD]
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -414,876 +440,6 @@ https://pzhgifbkllliv.vcdn.cloud/1797646925_hd/1797646925_hd@720p.m3u8
 #EXTVLCOPT:http-referrer=https://giovang.cash/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797647082_hd/1797647082_hd@720p.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",14:30 20/12 Ninh Binh U19 Vs Pvf Vietnam U19 [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a01a2511e8555d7a3685f5c.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",14:30 20/12 Ninh Binh U19 Vs Pvf Vietnam U19 [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a01a2511e8555d7a3685f5c.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",15:00 20/12 Adelaide United Vs Newcastle Jets [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6aef22d1f72fb30b985aafbe.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",15:00 20/12 Adelaide United Vs Newcastle Jets [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6aef22d1f72fb30b985aafbe.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="Gà Vàng",15:00 20/12 Adelaide United vs Newcastle Jets (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png" group-title="Gà Vàng",15:30 20/12 Arema FC vs Persib Bandung (Gà Siêu Tồ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/796315.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",15:30 20/12 Arema Fc Vs Persib Bandung [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",15:30 20/12 Arema Fc Vs Persib Bandung [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/837cf9a178940067578b7343018e003a.png" group-title="Gà Vàng",15:30 20/12 Bhayangkara Presisi Indonesia FC vs Borneo FC Samarinda (Gà Siêu Nhí) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301263.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",15:30 20/12 Bhayangkara Presisi Indonesia Fc Vs Borneo Fc Samarinda [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a5b13ceb36a14387baeddaa.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",15:30 20/12 Bhayangkara Presisi Indonesia Fc Vs Borneo Fc Samarinda [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a5b13ceb36a14387baeddaa.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png" group-title="Gà Vàng",15:45 20/12 Kuching City FC vs Selangor FC (Gà Siêu Péo) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/303098.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",15:45 20/12 Kuching City Fc Vs Selangor Fc [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",15:45 20/12 Kuching City Fc Vs Selangor Fc [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",16:30 20/12 Yadanarbon Fc Vs Yangon United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a9776215126529dede9bf51.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",16:30 20/12 Yadanarbon Fc Vs Yangon United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a9776215126529dede9bf51.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ec111e88997dce5a5f76c26b8e85d7f3.png" group-title="Gà Vàng",17:30 20/12 Genclerbirligi S.K. vs Corum FK (Gà Siêu Quỷ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/304565.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:00 20/12 Buriram United Vs Lamphun Warriors [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a01a2511e8555d7a3685f5c.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:00 20/12 Buriram United Vs Lamphun Warriors [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a01a2511e8555d7a3685f5c.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:00 20/12 Chonburi Fc Vs Ayutthaya United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6aef22d1f72fb30b985aafbe.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:00 20/12 Chonburi Fc Vs Ayutthaya United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6aef22d1f72fb30b985aafbe.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a9741c7972e214b1c312092c8b51acd8.png" group-title="Gà Vàng",18:00 20/12 Dong Nai vs Song Lam Nghe An (Gà Siêu Ngố) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301238.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:00 20/12 Truong Tuoi Dong Nai Vs Song Lam Nghe An [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69a1aaa7230584579e2d5ce1.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:00 20/12 Truong Tuoi Dong Nai Vs Song Lam Nghe An [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69be75e0a0a45974afb67776.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:00 20/12 Truong Tuoi Dong Nai Vs Song Lam Nghe An [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69a1aaa7230584579e2d5ce1.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:00 20/12 Truong Tuoi Dong Nai Vs Song Lam Nghe An [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69be75e0a0a45974afb67776.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d22de494a1ff648e90892c249c5aed12.png" group-title="Gà Vàng",18:15 20/12 NEC Nijmegen vs ADO Den Haag (Gà Siêu Tồ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/796315.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:15 20/12 Nec Nijmegen Vs Ado Den Haag [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69cf6331585c5992182f4160.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:15 20/12 Nec Nijmegen Vs Ado Den Haag [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69cf6331585c5992182f4160.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:30 20/12 Fiorentina Vs Bologna [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",18:30 20/12 Fiorentina Vs Bologna [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69f42e961f739deff81510c0.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/523aa15f3fef481788e7f52de04a458d.png" group-title="Gà Vàng",18:30 20/12 Fiorentina vs Bologna (Gà Siêu Mõm) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/300523.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d2619a8b43aa17242b007c6e8590a703.png" group-title="Gà Vàng",19:00 20/12 Aberdeen F.C. vs Celtic FC (Gà Siêu Bệu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/289650.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1800be60204966114d63970b5d0873da.png" group-title="Gà Vàng",19:30 20/12 Hannover 96 vs 1. FC Kaiserslautern (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:00 20/12 Rayo Vallecano Vs Malaga [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69ef10b47146e04fbe6d4363.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:00 20/12 Rayo Vallecano Vs Malaga [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69ef10b47146e04fbe6d4363.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4ab33f89575c48eca7f3026fcc782b93.png" group-title="Gà Vàng",20:00 20/12 Rayo Vallecano vs Malaga (Gà Siêu Péo) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/303098.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/44073f2d2c979a9388f98505ac3b754d.png" group-title="Gà Vàng",20:30 20/12 Feyenoord vs FC Twente Enschede (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png" group-title="Gà Vàng",20:45 20/12 Lyon vs Nancy (Gà Ô Long) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/432017.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2687f671f7874ff6b42f079842b73d9f.png" group-title="Gà Vàng",20:45 20/12 Paris FC vs Sochaux (Gà Siêu Nhí) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301263.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69f42e961f739deff81510c0.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion vs Ipswich Town (Gà Siêu Ngố) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301238.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Nottingham Forest Vs Everton [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a439a7fb89dded67b208b87.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Nottingham Forest Vs Everton [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a9776215126529dede9bf51.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Nottingham Forest Vs Everton [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a439a7fb89dded67b208b87.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Nottingham Forest Vs Everton [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a9776215126529dede9bf51.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8f05da8e406345e0a12aa11ea8ce6506.png" group-title="Gà Vàng",21:00 20/12 Nottingham Forest vs Everton (Gà Siêu Gáy) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/294335.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Sunderland Vs Crystal Palace [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69a1aaa7230584579e2d5ce1.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Sunderland Vs Crystal Palace [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69be75e0a0a45974afb67776.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Sunderland Vs Crystal Palace [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69a1aaa7230584579e2d5ce1.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Sunderland Vs Crystal Palace [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69be75e0a0a45974afb67776.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9b111ad58ebc40b6bbcc47414b204d87.png" group-title="Gà Vàng",21:00 20/12 Sunderland vs Crystal Palace (Gà Siêu Son) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Torino Vs Cagliari [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69cf6331585c5992182f4160.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Torino Vs Cagliari [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69cf6331585c5992182f4160.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a2bb8abc4044455eaebc95b97e4f7192.png" group-title="Gà Vàng",21:00 20/12 Torino vs Cagliari (Gà Siêu Tồ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/796315.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Venezia Vs Monza [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a5b13ceb36a14387baeddaa.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Venezia Vs Monza [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a5b13ceb36a14387baeddaa.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/217846278dae47c8955cf5eaa230e6e8.png" group-title="Gà Vàng",21:00 20/12 Venezia vs Monza (Gà Siêu Mõm) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/300523.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ada3b68a2041492b93106bce7e5ee986.png" group-title="Gà Vàng",21:30 20/12 SC Freiburg vs VfB Stuttgart (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:30 20/12 Sc Freiburg Vs Vfb Stuttgart [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:30 20/12 Sc Freiburg Vs Vfb Stuttgart [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png" group-title="Gà Vàng",22:15 20/12 RC Celta vs Atletico Madrid (Gà Siêu Péo) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/303098.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",22:15 20/12 Rc Celta Vs Atletico Madrid [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",22:15 20/12 Rc Celta Vs Atletico Madrid [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png" group-title="Gà Vàng",23:00 20/12 Al Nassr vs Al Kholood (Gà Siêu Ngố) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301238.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f2f63f8c3bda08b4a9f0a68ff1be85.png" group-title="Gà Vàng",23:00 20/12 Besiktas JK vs Caykur Rizespor (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8ea179c928e25f721d3b6a765aba5fe4.png" group-title="Gà Vàng",23:10 20/12 Hibernian Women vs Glasgow Rangers Women (Gà Siêu Bệu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/289650.m3u8
-
-#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",23:30 20/12 1 Fc Union Berlin Vs Tsg Hoffenheim [HLS]
-#EXTVLCOPT:http-referrer=https://media-gavang.tech/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8
-
-#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",23:30 20/12 1 Fc Union Berlin Vs Tsg Hoffenheim [HLS]
-#EXTVLCOPT:http-referrer=https://media-gavang.tech/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69f42e961f739deff81510c0.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ac79385829eb4a23a0485412131d13b2.png" group-title="Gà Vàng",23:30 20/12 1. FC Union Berlin vs TSG Hoffenheim (Gà Siêu Mõm) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/300523.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl004.com/live/6a5b13ceb36a14387baeddaa.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
-
-#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
-#EXTVLCOPT:http-referrer=https://gavango.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://playback.livetl005.com/live/6a5b13ceb36a14387baeddaa.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png" group-title="Gà Vàng",23:30 20/12 Arsenal vs Manchester United (Gà Siêu Phệ + Gà Siêu Quỷ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/126492.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png" group-title="Gà Vàng",00:00 21/12 Genoa vs Udinese (Gà Ô Long) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/432017.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4014cd779b8949c5ab21908ea3dcda31.png" group-title="Gà Vàng",00:30 21/12 Deportivo Alavés vs Elche CF (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png" group-title="Gà Vàng",00:30 21/12 Getafe vs Levante (Gà Siêu Bệu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/289650.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b796af8f1a3f43d5d56f4a4255b87260.png" group-title="Gà Vàng",00:30 21/12 Union Saint-Gilloise vs Club Brugge (Gà Siêu Nhí) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301263.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/606eca9e363f1c1e62542f8b23fdc71a.png" group-title="Gà Vàng",01:00 21/12 CF Estrela Amadora SAD vs Maritimo (Gà Siêu Tồ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/796315.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/40d4eac73b494b9dab5bd9540b1a034c.png" group-title="Gà Vàng",01:30 21/12 Schalke 04 vs Borussia Monchengladbach (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/161a341db6e5466e93700c31403bcdc3.png" group-title="Gà Vàng",02:00 21/12 PSV Eindhoven vs PEC Zwolle (Gà Siêu Péo) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/303098.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png" group-title="Gà Vàng",02:45 21/12 Atalanta vs Napoli (Gà Siêu Mõm) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/300523.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90b7d421e20d46f5b1c9913504c67ed0.png" group-title="Gà Vàng",03:00 21/12 RC Deportivo vs Real Madrid (Gà Siêu Gáy) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/294335.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/314911335094cf9787d5791c85fdf676.png" group-title="Gà Vàng",07:00 21/12 CSD Municipal vs Xelaju MC (Gà Siêu Son) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cfa3dbe7828b0928285c243375cbae24.png" group-title="Gà Vàng",15:00 21/12 Macarthur FC vs Central Coast Mariners (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f73c1ea9dfcd122654135c3c80d2d2be.png" group-title="Gà Vàng",15:30 21/12 Isenmulang Kalteng vs Persatuan Sepakbola Makassar (Gà Siêu Tồ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/796315.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a5cb434d8e844bd1ba4fe4317516ca63.png" group-title="Gà Vàng",16:30 21/12 Chinland FC vs Shan United (Gà Siêu Nhí) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301263.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/22fa18548e3651bad37de2fb9fcad603.png" group-title="Gà Vàng",17:30 21/12 İmişli FK vs Sabah Baku (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/40b7d679de613aedfb80bcaba85fa7e0.png" group-title="Gà Vàng",18:00 21/12 Bac Ninh vs CLB Thanh Hoa (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9eec5ce9b0aa3a7010cf0de17509948a.png" group-title="Gà Vàng",18:00 21/12 SHB Da Nang vs Cong An Ha Noi FC (Gà Siêu Son) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fed18f35e0d187fb4c812f24a97c3e6a.png" group-title="Gà Vàng",18:00 21/12 XM Hai Phong FC vs Cong An Ho Chi Minh City (Gà Siêu Mõm) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/300523.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6b326376b7791573f27a88fe9e9942a7.png" group-title="Gà Vàng",19:25 21/12 Al-Orobah FC vs Al Wehda Mecca (Gà Siêu Péo) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/303098.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/549d4646fcb8ca785a05d18da7a1c9b7.png" group-title="Gà Vàng",19:35 21/12 Al Ula FC vs Al-Tai (Gà Siêu Bệu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/289650.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4a6ec4e5d93a906aa8bf1300994652ac.png" group-title="Gà Vàng",19:45 21/12 Ibri SCC vs Al Nahda SC (Gà Ô Long) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/432017.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bde92a7f6909b2479fdc9a498571bc07.png" group-title="Gà Vàng",19:50 21/12 Sohar SC vs Al-Nasr(OMA) (Gà Siêu Nhí) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/301263.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6e3e684c59aa7d549e002b289f5345dd.png" group-title="Gà Vàng",20:00 21/12 Umm Salal vs Al-Shamal Sports Club (Gà Siêu Tồ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/796315.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/33e85da76004bba7d123e7749b69e5b2.png" group-title="Gà Vàng",21:00 21/12 Mardin 1969 Spor vs Pendikspor (Gà Siêu Tốc) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/307240.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e1389bf32867c3b93e09fc194cb545d8.png" group-title="Gà Vàng",21:00 21/12 Mumbai City FC vs Inter Kashi (Gà Siêu Mõm) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/300523.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/898fe8e20ed784971f120533baec32f2.png" group-title="Gà Vàng",21:00 21/12 Safa Baku vs Qarabag (Gà Siêu Son) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/306290.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e0b666f2f625d56a961d3916193c8c31.png" group-title="Gà Vàng",21:35 21/12 Al Jeel vs Al Bukayriyah (Gà Siêu Kiêu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/741294.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="Gà Vàng",21:45 21/12 Al Riyadh vs Al Hilal (Gà Siêu Gáy) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/294335.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47851b271a18f90c37a6ef34e2bc7e80.png" group-title="Gà Vàng",22:30 21/12 Al Mesaimeer Club vs Al-Arabi Sports Club (Gà Ô Long) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/432017.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/234f17b18318995dfe374be88abcc7b7.png" group-title="Gà Vàng",22:30 21/12 Lusail Sports Club vs Al-Gharafa Sports Club (Gà Siêu Bệu) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/289650.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8e8af327f53451563a715a0e1be48668.png" group-title="Gà Vàng",23:00 21/12 Al-Ittifaq vs Al Khaldiya (Gà Siêu Péo) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/303098.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4e9422ab24a8dff2521be20e1c129f20.png" group-title="Gà Vàng",23:00 21/12 Al-Muharraq vs Al-Ahli(Manama) (Gà Siêu Tồ) [HLS]
-#EXTVLCOPT:http-referrer=https://gavang33.ag/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://live2.zktsva.app/live/796315.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OGi3F1Rq-CfLKjykO.png" group-title="Sao Kê TV",15:00 20/12 Adelaide United vs Newcastle Jets (Teppy) [hls]
-https://wtyi0525.edgemaxcdn.org/live/x31-hd-1111/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/vyHL05Pq-MZqMwcjh.png" group-title="Sao Kê TV",15:30 20/12 Arema FC vs Persib Bandung (Nobita) [hls]
-https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/Gl3hGDT0-CKnsTHLc.png" group-title="Sao Kê TV",18:00 20/12 Truong Tuoi Dong Nai vs Song Lam Nghe An (Nếp Cẩm) [hls]
-https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/fZhEFLjT-6XKdgOM6.png" group-title="Sao Kê TV",18:30 20/12 Fiorentina vs Bologna (Ricky) [hls]
-https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/86ODdyle-ImKwLTtA.png" group-title="Sao Kê TV",21:00 20/12 Nottingham vs Everton (Long Ruồi) [hls]
-https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/rPPdotBN-0d34NJCO.png" group-title="Sao Kê TV",21:00 20/12 Sunderland vs Crystal Palace (Bút Chì) [hls]
-https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="Sao Kê TV",SaoKeTV Carot
-https://stm6dad62063600.stream.hdplaylink.com/sklive/carot/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="Sao Kê TV",SaoKeTV Ricky
-https://stm6dad62063600.stream.hdplaylink.com/sklive/ricky/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/f36cca7848015d1f51f0722088d09d80.png" group-title="BiaomTV",14:00 20/12 [ - ] Gaoxin Dianming Tech vs Jiulong Panda [Chinese Hong Kong Second Division] [HLS]
-https://lilive1.eu.cc/hls/maya-71a71b1c2ea926e15b366f6c.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/a45fcbb226031590b88f7751ed755e0c.png" group-title="BiaomTV",14:00 20/12 [ - ] Hong Kong Rangers vs Tai Po [National Youth Men's Football Games] [HLS]
-https://lilive1.eu.cc/hls/maya-77f3e0b94484080cbb5f285c.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/7c683559866f5d63f1b70ecbb2972994.png" group-title="BiaomTV",14:30 20/12 [ - ] Chengmai Team vs Tunchang Team [Hainan Football City League] [HLS]
-https://lilive1.eu.cc/hls/maya-de0c586716dccec71c47de28.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/b98a8fe9fbbd82e6378c6a1e20b3782b.png" group-title="BiaomTV",14:30 20/12 [ - ] Dongfang Team vs Baoting Team [Chinese Hong Kong Second Division] [HLS]
-https://lilive1.eu.cc/hls/maya-5e58dc3c5f948d660467c2ec.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/76b710e8a1cc8403f334a0bf3a152009.png" group-title="BiaomTV",14:30 20/12 [ - ] Qionghai Team vs Baisha Team [Chinese Hong Kong First Division] [HLS]
-https://lilive1.eu.cc/hls/maya-770832717f212bacef294d34.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/6cb37d81286de8ac6297e4470efe2a54.png" group-title="BiaomTV",14:30 20/12 [ - ] Wenchang Team vs Ding an Team [Vietnam U19 Championship] [HLS]
-https://lilive1.eu.cc/hls/maya-0db3944501414ba36e68068a.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png" group-title="BiaomTV",15:00 20/12 [ - ] Adelaide United vs Newcastle Jets [Vietnam U19 Championship] [HLS]
-https://lilive1.eu.cc/hls/maya-41eab5f19425092e01f99d20.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/adelaide-united-2967" group-title="BiaomTV",15:00 20/12 [ - ] Adelaide United vs Newcastle Jets [VĐQG Úc] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3NTg3Nzg6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnVxZTZ4eXR2c3VhMGpsZHludHgxYmk3MQ/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/55cba4a142146e2cdc317d21eb4daf76.png" group-title="BiaomTV",15:30 20/12 [ - ] Arema FC vs Persib Bandung [India U21 DL] [HLS]
-https://lilive1.eu.cc/hls/maya-717ed522efb1e8ded9d6191b.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/837cf9a178940067578b7343018e003a.png" group-title="BiaomTV",15:30 20/12 [ - ] Bhayangkara Presisi Indonesia FC vs Borneo FC Samarinda [Indo D4] [HLS]
-https://lilive1.eu.cc/hls/maya-f960b9c02255b0180ac1d4df.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/9ede3e338ae946a3d257ff8d65449c6e.png" group-title="BiaomTV",15:30 20/12 [ - ] Hong Kong Football Club vs Kitchee [Indonesian Super League] [HLS]
-https://lilive1.eu.cc/hls/maya-c2bbd84ded87b602cc16c932.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/81f5727743f8759ae7a99b8d7f2557e3.png" group-title="BiaomTV",15:45 20/12 [ - ] Kuching City FC vs Selangor FC [Malaysia A1 Semi-Pro League] [HLS]
-https://lilive1.eu.cc/hls/maya-b08e6dbeda4af374a323bfd7.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/d6a96f7603b190bb46e2de96cf41d9a0.png" group-title="BiaomTV",16:00 20/12 [ - ] Hantharwady United vs ISPE FC [South Africa Premier Soccer League] [HLS]
-https://lilive1.eu.cc/hls/ch-c4f5ea334937832b8170c54e07d50d76.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/4b2d4e19421e84531b8deb3cdc976db7.png" group-title="BiaomTV",17:00 20/12 [ - ] Cagliari U20 vs Lecce U20 [Thai League 3 Cup] [HLS]
-https://lilive1.eu.cc/hls/maya-1fd597872b5320eb2da25ab2.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/df779a10612c24a6fcd4885ba3767f7e.png" group-title="BiaomTV",17:00 20/12 [ - ] Juventus Youth vs Fiorentina U20 [Turkish Second League] [HLS]
-https://lilive1.eu.cc/hls/maya-7c53a003fc7d9c0228458d5e.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/ec111e88997dce5a5f76c26b8e85d7f3.png" group-title="BiaomTV",17:30 20/12 [ - ] Genclerbirligi vs Corum FK [Spanish Segunda División RFEF] [HLS]
-https://lilive1.eu.cc/hls/maya-50155975ac3d260bf22f59f5.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/0bfea2ba6182289ed677f5b2450baf4b.png" group-title="BiaomTV",17:30 20/12 [ - ] Istanbulspor vs Sivasspor [Turkish Third League] [HLS]
-https://lilive1.eu.cc/hls/maya-62e7b2f8a60f078bc4f8dc6a.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/fe10a186341a15e4a76d83cdd434a1b5.png" group-title="BiaomTV",17:30 20/12 [ - ] Real Kashmir FC vs Rajasthan United FC [Turkish Super League] [HLS]
-https://lilive1.eu.cc/hls/maya-26682e985361a65cc2fd2164.m3u8
-
-#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/06de751d068640a992f85fe9b8a9f7c7.png" group-title="BiaomTV",18:00 20/12 [ - ] Hechuan Diaoyu Fortress vs Yuzhong [Spanish Tercera División RFEF] [HLS]
-https://lilive1.eu.cc/hls/maya-17b8587311aa21293e80d28e.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/truong-tuoi-ong-nai-128550" group-title="BiaomTV",18:00 20/12 [ - ] Trường Tươi Đồng Nai vs Sông Lam Nghệ An [VĐQG Việt Nam] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk4NzI5Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnR4aTlrdGw5bjgzZHNuY2h0NGIxdW05bQ/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fiorentina-109" group-title="BiaomTV",18:30 20/12 [ - ] Fiorentina vs Bologna [VĐQG Ý] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0NjY6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOmRhOGx1dmt0dnhqNXBnM3hvaTd5NnlobA/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rayo-vallecano-377" group-title="BiaomTV",20:00 20/12 [ - ] Rayo Vallecano vs Málaga [VĐQG Tây Ban Nha] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1NzU6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnMwOWd5dmNodWZrYWdodTRrbXl6ZGRtZQ/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/nottingham-forest-63" group-title="BiaomTV",21:00 20/12 [ - ] Nottingham Forest vs Everton [Ngoại Hạng Anh] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNDU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om9lM3RwYTh1b2Vxbnp2ajJyZzNrb3ZoNA/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sunderland-3" group-title="BiaomTV",21:00 20/12 [ - ] Sunderland vs Crystal Palace [Ngoại Hạng Anh] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNDQ6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmdhYmZ6MDd4bWFqaHFkeW96MHUzaThzbQ/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/torino-613" group-title="BiaomTV",21:00 20/12 [ - ] Torino FC vs Cagliari [VĐQG Ý] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0NTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmN1c25kOXYxZGxyZzZrdzlrbXJ2M281Nw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="BiaomTV",21:00 20/12 [ - ] [Ngoại Hạng Anh] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNTA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnp1NXFnMW9paDF5NzhlOHQydzhzazg4OQ/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/celta-de-vigo-36" group-title="BiaomTV",22:15 20/12 [ - ] Celta Vigo vs Atlético Madrid [VĐQG Tây Ban Nha] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1ODA6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmx6bG1nZHJ4bmNuN3htejVmaDJ1MWlzZQ/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-nassr-2506" group-title="BiaomTV",23:00 20/12 [ - ] Al Nassr vs Al Kholood [Siêu Cúp Ả Rập Saudi] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk4OTcxOTA6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOndxMHhjMGxjZXF4MjB5ZHE4Njh0bnd3Zg/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="BiaomTV",23:30 20/12 [ - ] Arsenal vs Manchester United [Ngoại Hạng Anh] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNTI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnh3MjVndm53bTI0a25hbjJnbnZ2eGxiOQ/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="BiaomTV",23:30 20/12 [ - ] Arsenal vs Manchester United [Ngoại Hạng Anh] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNTI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmwxMGxrdW43cHh0bzBibjlldzF2M3MxaQ/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="BiaomTV",23:30 20/12 [ - ] Arsenal vs Manchester United [Ngoại Hạng Anh] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNTI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnI5b24ydTBveTZhNDdwdzRtb2hrNDR3dg/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/genoa-102" group-title="BiaomTV",00:00 21/12 [ - ] Genoa vs Udinese [VĐQG Ý] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0NjQ6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmFidjBicmU2aGswMzRndHNyeTI4MGV2Mw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/schalke-04-67" group-title="BiaomTV",01:30 21/12 [ - ] Schalke 04 vs Borussia Mönchengladbach [VĐQG Đức] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MzUwNzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmNmdGhwNnR2dGo1YWNwNm9hbDNqNnhlYQ/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" group-title="BiaomTV",02:45 21/12 [ - ] Atalanta vs Napoli [VĐQG Ý] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MTM0Njc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OmtzMnlvbnZiMDJzb3Zodmg1NW1jaDd5Nw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="BiaomTV",03:00 21/12 [ - ] Deportivo La Coruña vs Real Madrid [VĐQG Tây Ban Nha] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnF0encxZ2tnaWJuemY5MmMxY2Y3bHg3Yw/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="BiaomTV",03:00 21/12 [ - ] Deportivo La Coruña vs Real Madrid [VĐQG Tây Ban Nha] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onpvc29qdW9ndDdwenVxZnE1ajQ5bXFuNA/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="BiaomTV",03:00 21/12 [ - ] Deportivo La Coruña vs Real Madrid [VĐQG Tây Ban Nha] [HLS]
-https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnAyam5xeXdwanB2dXh4b3c5OTRzc2loeg/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 1 - Chuỗi Thể thao và Giải trí
-http://tv.close.vn:8122/udp/225.1.1.2:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 2
-https://livecdn.fptplay.net/event/ttlogin/chunklist.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 3
-http://tv.close.vn:8122/udp/225.1.4.199:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Multiview VTV1 VTV1-VTV2-VTV4
-http://tv.close.vn:8122/udp/225.1.1.21:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Multiview VTV2 VTV1-VTV2-VTV4
-http://tv.close.vn:8122/udp/225.1.1.22:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Multiview VTV3 VTV1-VTV2-VTV4
-http://tv.close.vn:8122/udp/225.1.1.23:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Quảng Cáo Dolife Hospital
-http://tv.close.vn:8122/udp/225.1.1.127:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Quảng Cáo Grand Phoenix Hotel
-http://tv.close.vn:8122/udp/225.1.1.66:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Quảng Cáo The Mira Hotel
-http://tv.close.vn:8122/udp/225.1.1.123:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Quảng Cáo The Ocean Resort
-http://tv.close.vn:8122/udp/225.1.1.121:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 1
-http://tv.close.vn:8122/udp/225.1.1.10:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 10
-http://tv.close.vn:8122/udp/225.1.1.34:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 11
-http://tv.close.vn:8122/udp/225.1.1.35:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 12
-http://tv.close.vn:8122/udp/225.1.1.37:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 13
-http://tv.close.vn:8122/udp/225.1.1.38:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 14
-http://tv.close.vn:8122/udp/225.1.1.48:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 15
-http://tv.close.vn:8122/udp/225.1.1.49:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 16
-http://tv.close.vn:8122/udp/225.1.1.50:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 17
-http://tv.close.vn:8122/udp/225.1.1.51:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 18
-http://tv.close.vn:8122/udp/225.1.1.52:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 19
-http://tv.close.vn:8122/udp/225.1.1.53:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 2
-http://tv.close.vn:8122/udp/225.1.1.12:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 20
-http://tv.close.vn:8122/udp/225.1.1.68:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 21
-http://tv.close.vn:8122/udp/225.1.1.69:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 22
-http://tv.close.vn:8122/udp/225.1.1.70:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 23
-http://tv.close.vn:8122/udp/225.1.1.71:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 24
-http://tv.close.vn:8122/udp/225.1.1.72:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 25
-http://tv.close.vn:8122/udp/225.1.1.78:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 26
-http://tv.close.vn:8122/udp/225.1.1.79:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 27
-http://tv.close.vn:8122/udp/225.1.1.80:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 28
-http://tv.close.vn:8122/udp/225.1.1.81:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 29
-http://tv.close.vn:8122/udp/225.1.1.82:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 3
-http://tv.close.vn:8122/udp/225.1.1.15:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 30
-http://tv.close.vn:8122/udp/225.1.1.83:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 31
-http://tv.close.vn:8122/udp/225.1.1.85:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 32
-http://tv.close.vn:8122/udp/225.1.1.86:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 33
-http://tv.close.vn:8122/udp/225.1.1.88:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 34
-http://tv.close.vn:8122/udp/225.1.1.92:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 35
-http://tv.close.vn:8122/udp/225.1.1.93:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 36
-http://tv.close.vn:8122/udp/225.1.1.94:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 37
-http://tv.close.vn:8122/udp/225.1.1.95:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 38
-http://tv.close.vn:8122/udp/225.1.1.96:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 39
-http://tv.close.vn:8122/udp/225.1.1.97:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 4
-http://tv.close.vn:8122/udp/225.1.1.27:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 40
-http://tv.close.vn:8122/udp/225.1.1.100:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 41
-http://tv.close.vn:8122/udp/225.1.1.101:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 5
-http://tv.close.vn:8122/udp/225.1.1.28:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 6
-http://tv.close.vn:8122/udp/225.1.1.30:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 7
-http://tv.close.vn:8122/udp/225.1.1.31:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 8
-http://tv.close.vn:8122/udp/225.1.1.32:30120
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 9
-http://tv.close.vn:8122/udp/225.1.1.33:30120
-
-#EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
-https://broadcaster-station.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/playlist.m3u8?token=8R48v9NAm_UKosEgsdaRgQ
-
-#EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
-https://broadcaster-station.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8?token=97eCJ02wDvLtBCLB-DhYdQ
-
-#EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
-https://station1-global.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
-https://station1-global.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png" group-title="NemBienTV",17:00 20/12 Besiktas W vs Vakifbank W
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7264_rayo-vallecano.jpg" group-title="PhaoHoaTV",20:00 20/12 Rayo Vallecano vs Malaga | Bóng đá | La Liga | BLV BLV Khô Cay | Main
 #EXTVLCOPT:http-referrer=https://xoiche.live/
@@ -1495,6 +651,785 @@ https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
 
+#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",19:00 20/12 Ratchaburi Fc Vs Pattani [HLS]
+#EXTVLCOPT:http-referrer=https://media-gavang.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.m3u8
+
+#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",19:00 20/12 Ratchaburi Fc Vs Pattani [HLS]
+#EXTVLCOPT:http-referrer=https://media-gavang.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.m3u8
+
+#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",19:30 20/12 Hannover 96 Vs 1 Fc Kaiserslautern [HLS]
+#EXTVLCOPT:http-referrer=https://media-gavang.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69b8e6f43bcf2231c35d5144.m3u8
+
+#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",19:30 20/12 Hannover 96 Vs 1 Fc Kaiserslautern [HLS]
+#EXTVLCOPT:http-referrer=https://media-gavang.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69b8e6f43bcf2231c35d5144.m3u8
+
+#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",20:00 20/12 Rayo Vallecano Vs Malaga [HLS]
+#EXTVLCOPT:http-referrer=https://media-gavang.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69ef10b47146e04fbe6d4363.m3u8
+
+#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",20:00 20/12 Rayo Vallecano Vs Malaga [HLS]
+#EXTVLCOPT:http-referrer=https://media-gavang.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69ef10b47146e04fbe6d4363.m3u8
+
+#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",20:00 20/12 Samsunspor Vs Gaziantep Futbol Kulubu [HLS]
+#EXTVLCOPT:http-referrer=https://media-gavang.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
+
+#EXTINF:-1 tvg-logo="https://media-gavang.tech/favicon.ico" group-title="Gà Vàng",20:00 20/12 Samsunspor Vs Gaziantep Futbol Kulubu [HLS]
+#EXTVLCOPT:http-referrer=https://media-gavang.tech/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/44073f2d2c979a9388f98505ac3b754d.png" group-title="Gà Vàng",20:30 20/12 Feyenoord vs FC Twente Enschede (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:45 20/12 Lyon Vs Nancy [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6aef22d1f72fb30b985aafbe.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:45 20/12 Lyon Vs Nancy [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6aef22d1f72fb30b985aafbe.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png" group-title="Gà Vàng",20:45 20/12 Lyon vs Nancy (Gà Ô Long) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/432017.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/2687f671f7874ff6b42f079842b73d9f.png" group-title="Gà Vàng",20:45 20/12 Paris FC vs Sochaux (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:45 20/12 Sable Sur Sarthe Vs Stade Rennais Fc [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a0c7c4b1ae4d6db02433c48.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:45 20/12 Sable Sur Sarthe Vs Stade Rennais Fc [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a0c7c4b1ae4d6db02433c48.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:45 20/12 Us Castanet Tolosan Vs Marseille [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6afd3d6e53914a788517a0db.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:45 20/12 Us Castanet Tolosan Vs Marseille [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:45 20/12 Valenciennes Vs Losc Lille [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a01a2511e8555d7a3685f5c.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",20:45 20/12 Valenciennes Vs Losc Lille [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a01a2511e8555d7a3685f5c.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69f42e961f739deff81510c0.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion Vs Ipswich Town [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png" group-title="Gà Vàng",21:00 20/12 Brighton Hove Albion vs Ipswich Town (Gà Siêu Ngố) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301238.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Nottingham Forest Vs Everton [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a439a7fb89dded67b208b87.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Nottingham Forest Vs Everton [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a9776215126529dede9bf51.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Nottingham Forest Vs Everton [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a439a7fb89dded67b208b87.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Nottingham Forest Vs Everton [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a9776215126529dede9bf51.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8f05da8e406345e0a12aa11ea8ce6506.png" group-title="Gà Vàng",21:00 20/12 Nottingham Forest vs Everton (Gà Siêu Gáy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/294335.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Sunderland Vs Crystal Palace [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69a1aaa7230584579e2d5ce1.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Sunderland Vs Crystal Palace [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69be75e0a0a45974afb67776.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Sunderland Vs Crystal Palace [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69a1aaa7230584579e2d5ce1.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Sunderland Vs Crystal Palace [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69be75e0a0a45974afb67776.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9b111ad58ebc40b6bbcc47414b204d87.png" group-title="Gà Vàng",21:00 20/12 Sunderland vs Crystal Palace (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Torino Vs Cagliari [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69cf6331585c5992182f4160.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Torino Vs Cagliari [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69cf6331585c5992182f4160.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a2bb8abc4044455eaebc95b97e4f7192.png" group-title="Gà Vàng",21:00 20/12 Torino vs Cagliari (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Venezia Vs Monza [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a5b13ceb36a14387baeddaa.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:00 20/12 Venezia Vs Monza [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a5b13ceb36a14387baeddaa.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/217846278dae47c8955cf5eaa230e6e8.png" group-title="Gà Vàng",21:00 20/12 Venezia vs Monza (Gà Siêu Mõm) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/300523.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:30 20/12 Rangers F C Vs Heart Of Midlothian F C [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:30 20/12 Rangers F C Vs Heart Of Midlothian F C [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png" group-title="Gà Vàng",21:30 20/12 Rangers F.C. vs Heart of Midlothian F.C. (Gà Siêu Bệu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/289650.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ada3b68a2041492b93106bce7e5ee986.png" group-title="Gà Vàng",21:30 20/12 SC Freiburg vs VfB Stuttgart (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:30 20/12 Sc Freiburg Vs Vfb Stuttgart [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",21:30 20/12 Sc Freiburg Vs Vfb Stuttgart [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",22:00 20/12 Olympiacos Piraeus Vs Panetolikos Agrinio [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69b8e6f43bcf2231c35d5144.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",22:00 20/12 Olympiacos Piraeus Vs Panetolikos Agrinio [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69b8e6f43bcf2231c35d5144.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png" group-title="Gà Vàng",22:15 20/12 RC Celta vs Atletico Madrid (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",22:15 20/12 Rc Celta Vs Atletico Madrid [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",22:15 20/12 Rc Celta Vs Atletico Madrid [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",22:45 20/12 Go Ahead Eagles Vs Afc Ajax [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69ef10b47146e04fbe6d4363.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",22:45 20/12 Go Ahead Eagles Vs Afc Ajax [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69ef10b47146e04fbe6d4363.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png" group-title="Gà Vàng",23:00 20/12 Al Nassr vs Al Kholood (Gà Siêu Ngố) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301238.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/12f2f63f8c3bda08b4a9f0a68ff1be85.png" group-title="Gà Vàng",23:00 20/12 Besiktas JK vs Caykur Rizespor (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:00 20/12 Besiktas Jk Vs Caykur Rizespor [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6afd3d6e53914a788517a0db.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:00 20/12 Besiktas Jk Vs Caykur Rizespor [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 1 Fc Union Berlin Vs Tsg Hoffenheim [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 1 Fc Union Berlin Vs Tsg Hoffenheim [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69f42e961f739deff81510c0.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ac79385829eb4a23a0485412131d13b2.png" group-title="Gà Vàng",23:30 20/12 1. FC Union Berlin vs TSG Hoffenheim (Gà Siêu Mõm) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/300523.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl004.com/live/6a5b13ceb36a14387baeddaa.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
+
+#EXTINF:-1 tvg-logo="https://gavango.com/favicon.ico" group-title="Gà Vàng",23:30 20/12 Arsenal Vs Manchester United [HLS]
+#EXTVLCOPT:http-referrer=https://gavango.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://playback.livetl005.com/live/6a5b13ceb36a14387baeddaa.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png" group-title="Gà Vàng",23:30 20/12 Arsenal vs Manchester United (Gà Siêu Phệ + Gà Siêu Quỷ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/126492.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png" group-title="Gà Vàng",00:00 21/12 Genoa vs Udinese (Gà Ô Long) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/432017.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4014cd779b8949c5ab21908ea3dcda31.png" group-title="Gà Vàng",00:30 21/12 Deportivo Alavés vs Elche CF (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png" group-title="Gà Vàng",00:30 21/12 Getafe vs Levante (Gà Siêu Bệu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/289650.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/b796af8f1a3f43d5d56f4a4255b87260.png" group-title="Gà Vàng",00:30 21/12 Union Saint-Gilloise vs Club Brugge (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/606eca9e363f1c1e62542f8b23fdc71a.png" group-title="Gà Vàng",01:00 21/12 CF Estrela Amadora SAD vs Maritimo (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/40d4eac73b494b9dab5bd9540b1a034c.png" group-title="Gà Vàng",01:30 21/12 Schalke 04 vs Borussia Monchengladbach (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/161a341db6e5466e93700c31403bcdc3.png" group-title="Gà Vàng",02:00 21/12 PSV Eindhoven vs PEC Zwolle (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png" group-title="Gà Vàng",02:45 21/12 Atalanta vs Napoli (Gà Siêu Mõm) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/300523.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/90b7d421e20d46f5b1c9913504c67ed0.png" group-title="Gà Vàng",03:00 21/12 RC Deportivo vs Real Madrid (Gà Siêu Gáy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/294335.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/314911335094cf9787d5791c85fdf676.png" group-title="Gà Vàng",07:00 21/12 CSD Municipal vs Xelaju MC (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/cfa3dbe7828b0928285c243375cbae24.png" group-title="Gà Vàng",15:00 21/12 Macarthur FC vs Central Coast Mariners (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f73c1ea9dfcd122654135c3c80d2d2be.png" group-title="Gà Vàng",15:30 21/12 Isenmulang Kalteng vs Persatuan Sepakbola Makassar (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/a5cb434d8e844bd1ba4fe4317516ca63.png" group-title="Gà Vàng",16:30 21/12 Chinland FC vs Shan United (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e8bea88778041586febb40b61240f4ad.png" group-title="Gà Vàng",17:30 21/12 İmişli FK vs Sabah Baku (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/40b7d679de613aedfb80bcaba85fa7e0.png" group-title="Gà Vàng",18:00 21/12 Bac Ninh vs CLB Thanh Hoa (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9eec5ce9b0aa3a7010cf0de17509948a.png" group-title="Gà Vàng",18:00 21/12 SHB Da Nang vs Cong An Ha Noi FC (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fed18f35e0d187fb4c812f24a97c3e6a.png" group-title="Gà Vàng",18:00 21/12 XM Hai Phong FC vs Cong An Ho Chi Minh City (Gà Siêu Mõm) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/300523.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6b326376b7791573f27a88fe9e9942a7.png" group-title="Gà Vàng",19:25 21/12 Al-Orobah FC vs Al Wehda Mecca (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/549d4646fcb8ca785a05d18da7a1c9b7.png" group-title="Gà Vàng",19:35 21/12 Al Ula FC vs Al-Tai (Gà Siêu Bệu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/289650.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4a6ec4e5d93a906aa8bf1300994652ac.png" group-title="Gà Vàng",19:45 21/12 Ibri SCC vs Al Nahda SC (Gà Ô Long) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/432017.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/bde92a7f6909b2479fdc9a498571bc07.png" group-title="Gà Vàng",19:50 21/12 Sohar SC vs Al-Nasr(OMA) (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/6e3e684c59aa7d549e002b289f5345dd.png" group-title="Gà Vàng",20:00 21/12 Umm Salal vs Al-Shamal Sports Club (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/33e85da76004bba7d123e7749b69e5b2.png" group-title="Gà Vàng",21:00 21/12 Mardin 1969 Spor vs Pendikspor (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e1389bf32867c3b93e09fc194cb545d8.png" group-title="Gà Vàng",21:00 21/12 Mumbai City FC vs Inter Kashi (Gà Siêu Mõm) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/300523.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/898fe8e20ed784971f120533baec32f2.png" group-title="Gà Vàng",21:00 21/12 Safa Baku vs Qarabag (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e0b666f2f625d56a961d3916193c8c31.png" group-title="Gà Vàng",21:35 21/12 Al Jeel vs Al Bukayriyah (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/aa2d8e24a68822387257f31d692c4297.png" group-title="Gà Vàng",21:45 21/12 Al Riyadh vs Al Hilal (Gà Siêu Gáy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/294335.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/47851b271a18f90c37a6ef34e2bc7e80.png" group-title="Gà Vàng",22:30 21/12 Al Mesaimeer Club vs Al-Arabi Sports Club (Gà Ô Long) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/432017.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/234f17b18318995dfe374be88abcc7b7.png" group-title="Gà Vàng",22:30 21/12 Lusail Sports Club vs Al-Gharafa Sports Club (Gà Siêu Bệu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/289650.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/8e8af327f53451563a715a0e1be48668.png" group-title="Gà Vàng",23:00 21/12 Al-Ittifaq vs Al Khaldiya (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/4e9422ab24a8dff2521be20e1c129f20.png" group-title="Gà Vàng",23:00 21/12 Al-Muharraq vs Al-Ahli(Manama) (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/dea986d20115216c05d1a45ba9a6162e.png" group-title="Gà Vàng",00:00 22/12 Al Ittihad vs Al Shabab (Gà Siêu Ngố) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301238.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/9dc9c8f928d5cafdc90a747fe0439c2d.png" group-title="Gà Vàng",00:00 22/12 Trabzonspor vs Kocaelispor (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/d8fef73043961d11ed61a37476a54568.png" group-title="Gà Vàng",01:00 22/12 CS Universitatea Craiova vs FC Otelul Galati (Gà Siêu Đô) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/795819.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e83b163c8501f897012bcc29adfae2b9.png" group-title="Gà Vàng",01:45 22/12 Rio Ave vs Benfica (Gà Siêu Bệu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/289650.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/3090d2868936f0f73f36844a43d5ce8f.png" group-title="Gà Vàng",02:30 22/12 Celta Vigo B vs Eldense (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/42d190d177fc45e18272cffb515a86da.png" group-title="Gà Vàng",03:00 22/12 Athletic Club vs Real Betis (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png" group-title="Gà Vàng",03:00 22/12 Chelsea vs Aston Villa (Gà Siêu Gáy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/294335.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/abd59f62f69ef9f59a8121c3baadd882.png" group-title="Gà Vàng",03:45 22/12 FC Famalicao vs FC Porto (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/76db1148a0e8a7c8e98ab05814cab691.png" group-title="Gà Vàng",15:30 22/12 Dewa United FC vs Bali United (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ea7dbf964cabadda453a005b21ba87b5.png" group-title="Gà Vàng",15:30 22/12 Java United F.C. vs PSS Sleman (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1a64731cd883e9d734e29a83301ea849.png" group-title="Gà Vàng",15:30 22/12 PSIM Yogyakarta vs Garudayaksa FC (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/df2ae58b9e658494b940b0bd782901b8.png" group-title="Gà Vàng",17:00 22/12 Hoang Anh Gia Lai vs Hong Linh Ha Tinh (Gà Siêu Ngố) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301238.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png" group-title="Gà Vàng",18:00 22/12 Ninh Binh FC vs The Cong-Viettel (Gà Siêu Gáy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/294335.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e968db5c732912f533c10dd5eb9da8fd.png" group-title="Gà Vàng",18:00 22/12 Rayong FC vs Sisaket United (Gà Ô Long) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/432017.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/fb65f54d32791e1207403258907bfea3.png" group-title="Gà Vàng",18:30 22/12 Bengaluru FC vs Minerva Punjab (Gà Siêu Đô) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/795819.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png" group-title="Gà Vàng",18:30 22/12 Konyaspor vs Umraniyespor (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f4bd932b7d276a93696f4491f334c932.png" group-title="Gà Vàng",19:00 22/12 Persatuan Sepakbola Indonesia Jepara vs Persatuan Sepakbola Indonesia Jakarta (Gà Siêu Bệu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/289650.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/66307444901ddb38c881129b7ea0105e.png" group-title="Gà Vàng",19:00 22/12 Persebaya Surabaya vs Persatuan sepak bola Indonesia Kediri (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5cd8cd571685287d0cb678034d78b9bd.png" group-title="Gà Vàng",19:00 22/12 True Bangkok United vs Singha Chiangrai United (Gà Siêu Quậy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/931452.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/13b5359a749536d5adb6ef17cd675219.png" group-title="Gà Vàng",19:15 22/12 Al Zulfi vs Al Okhdood (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png" group-title="Gà Vàng",19:15 22/12 Al-Raed SFC vs Al-Jandal (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1f7125ac52f62da0cb062b5b97076979.png" group-title="Gà Vàng",19:45 22/12 Samail vs Oman Club (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/75678cb8494b4ed5c17f0a51df203020.png" group-title="Gà Vàng",20:00 22/12 Esperance Sportive de Tunis vs Esperance Sportive Zarzis (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/0a5adb340afbc047c2bc254ab7375d63.png" group-title="Gà Vàng",20:10 22/12 Dhofar SCSC vs Bahla SC (Gà Siêu Ngố) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301238.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/483f6ade158f44eb24849b6076377355.png" group-title="Gà Vàng",20:30 22/12 Kasimpasa vs Yeni Malatyaspor (Gà Ô Long) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/432017.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/c510dae5d95168f431d517cb0d7fdad9.png" group-title="Gà Vàng",21:00 22/12 FC Goa vs Mohun Bagan Super Giant (Gà Siêu Tốc) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/307240.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/1250ea0fb6814e71bb08eb9996a01c99.png" group-title="Gà Vàng",22:00 22/12 Abou Qir Fertilizers SC vs Wadi Degla SC (Gà Siêu Nhí) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/301263.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/5044d2027a28b406f28742433359b926.png" group-title="Gà Vàng",22:00 22/12 Adana 01 FK vs Amedspor (Gà Siêu Gáy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/294335.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/37ba92a7284f471683e5089a19da39a5.png" group-title="Gà Vàng",22:00 22/12 Asyut Petroleum vs Enppi (Gà Siêu Đô) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/795819.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/32939cf38aa70bf3de1c06833da6bc50.png" group-title="Gà Vàng",22:00 22/12 Estoril U23 vs Vizela U23 (Gà Siêu Quậy) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/931452.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f529ef530687fa527658bf93035bddd0.png" group-title="Gà Vàng",22:00 22/12 Famalicao U23 vs Academico Viseu U23 (Gà Siêu Kiêu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/741294.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/46e02b8dea22b2951976d1262dd0279f.png" group-title="Gà Vàng",22:00 22/12 Sumgayit FK vs FK Kapaz Ganca (Gà Siêu Bệu) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/289650.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/74a13034134b190dfef193586e921a52.png" group-title="Gà Vàng",22:10 22/12 Al-Msnaa vs Al Seeb SC (Gà Siêu Péo) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/303098.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/ad6d65af610226d028067171bfb6839d.png" group-title="Gà Vàng",22:25 22/12 Jeddah Sports Club vs Al-Anwar Club (Gà Siêu Son) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/306290.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.cltvap.cc/football/team/f0d939fe86baa9686d9f9f1aa34bc191.png" group-title="Gà Vàng",22:30 22/12 İstanbul Başakşehir FK vs Bursaspor (Gà Siêu Tồ) [HLS]
+#EXTVLCOPT:http-referrer=https://gavang33.ag/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://live2.zktsva.app/live/796315.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/86ODdyle-ImKwLTtA.png" group-title="Sao Kê TV",21:00 20/12 Nottingham vs Everton (Long Ruồi) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x1-hd-1111/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/rPPdotBN-0d34NJCO.png" group-title="Sao Kê TV",21:00 20/12 Sunderland vs Crystal Palace (Bút Chì) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x22-hd-1111/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/0pdxCFiT-86lnAaq9.png" group-title="Sao Kê TV",21:30 20/12 Freiburg vs Stuttgart (Teppy) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x31-hd-1111/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/INW8oRBN-SOY3p1Si.png" group-title="Sao Kê TV",22:15 20/12 Celta Vigo vs Atl. Madrid (Nobita) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x3-hd-1111/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/ny6quoU0-dr3R7wGl.png" group-title="Sao Kê TV",23:00 20/12 Al Nassr vs Al Kholood (Nếp Cẩm) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/0n1ffK6k-vcNAdtF9.png" group-title="Sao Kê TV",23:30 20/12 Arsenal vs Manchester Utd (Ricky, Bút Chì) [hls]
+https://wtyi0525.edgemaxcdn.org/live/x83-hd-1111/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Sao Kê TV",SaoKeTV Carot
+https://stm6dad62063600.stream.hdplaylink.com/sklive/carot/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Sao Kê TV",SaoKeTV Ricky
+https://stm6dad62063600.stream.hdplaylink.com/sklive/ricky/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/rayo-vallecano-377" group-title="BiaomTV",20:00 20/12 [ - ] Rayo Vallecano vs Málaga [VĐQG Tây Ban Nha] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MzI1NzU6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnMwOWd5dmNodWZrYWdodTRrbXl6ZGRtZQ/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/2d9ea2234c3ada82b3d0355791c45669.png" group-title="BiaomTV",20:15 20/12 [ - ] FC Neftci Baku vs FK Gilan Gabala [BRA CP U20] [HLS]
+https://lilive1.eu.cc/hls/maya-7c3127e12c047ea7bfce1df2.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/acff9758ad2c134f64c95cdccef1f712.png" group-title="BiaomTV",20:30 20/12 [ - ] Catania FC vs Foggia [Italian Serie D] [HLS]
+https://lilive1.eu.cc/hls/maya-ac866245bfe3d67378ad9377.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/44073f2d2c979a9388f98505ac3b754d.png" group-title="BiaomTV",20:30 20/12 [ - ] Feyenoord vs FC Twente Enschede [Italian Serie D] [HLS]
+https://lilive1.eu.cc/hls/ch-6faf2d5db9a52e02526d33f65cee4bd2.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/8c51d42ce945ed60d1382701cbdcd705.png" group-title="BiaomTV",20:30 20/12 [ - ] Giana vs Arzignano Valchiampo [Italian Serie D] [HLS]
+https://lilive1.eu.cc/hls/maya-1f5577a5050ba3907e4bd976.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/9b7fc379f630acc2c9d58391e0ec3707.png" group-title="BiaomTV",20:30 20/12 [ - ] Perugia vs Atalanta U23 [Italian Serie D] [HLS]
+https://lilive1.eu.cc/hls/maya-b26e8b6e6b4199d34e793fb5.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/4a6a41f3102a00d781e4e951a52a1904.png" group-title="BiaomTV",20:30 20/12 [ - ] Pro Vercelli vs Albinoleffe [Italian Serie D] [HLS]
+https://lilive1.eu.cc/hls/maya-93ef6410371d472ed12f9f4e.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/a97e7a8f8a45f15ab9f7655244b8e457.png" group-title="BiaomTV",20:30 20/12 [ - ] US Folgore Caratese vs A.C. Ospitaletto [Libyan Premier League] [HLS]
+https://lilive1.eu.cc/hls/maya-5d8d5b695e8a8961392c035e.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/eebfebbbd9cbdf943db81b4537082a5b.png" group-title="BiaomTV",20:30 20/12 [ - ] Union Brescia vs Lumezzane [Italian Women's Cup] [HLS]
+https://lilive1.eu.cc/hls/maya-1543b5d84e30342572536f00.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/c0527b6919229254549324f6783362b9.png" group-title="BiaomTV",20:45 20/12 [ - ] Valenciennes vs LOSC Lille [Italian Serie D] [HLS]
+https://lilive1.eu.cc/hls/ch-cbb8fac14a5d3d02f5232805f4348622.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/nottingham-forest-63" group-title="BiaomTV",21:00 20/12 [ - ] Nottingham Forest vs Everton [Ngoại Hạng Anh] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNDU6dWppY2ViaXFnN2Fmazdhendla3Q3azE3Om9lM3RwYTh1b2Vxbnp2ajJyZzNrb3ZoNA/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sunderland-3" group-title="BiaomTV",21:00 20/12 [ - ] Sunderland vs Crystal Palace [Ngoại Hạng Anh] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNDQ6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmdhYmZ6MDd4bWFqaHFkeW96MHUzaThzbQ/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/torino-613" group-title="BiaomTV",21:00 20/12 [ - ] Torino FC vs Cagliari [VĐQG Ý] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MTM0NTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmN1c25kOXYxZGxyZzZrdzlrbXJ2M281Nw/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brighton-hove-albion-78" group-title="BiaomTV",21:00 20/12 [ - ] [Ngoại Hạng Anh] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnp1NXFnMW9paDF5NzhlOHQydzhzazg4OQ/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/celta-de-vigo-36" group-title="BiaomTV",22:15 20/12 [ - ] Celta Vigo vs Atlético Madrid [VĐQG Tây Ban Nha] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MzI1ODA6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOmx6bG1nZHJ4bmNuN3htejVmaDJ1MWlzZQ/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/al-nassr-2506" group-title="BiaomTV",23:00 20/12 [ - ] Al Nassr vs Al Kholood [Siêu Cúp Ả Rập Saudi] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk4OTcxOTA6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOndxMHhjMGxjZXF4MjB5ZHE4Njh0bnd3Zg/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="BiaomTV",23:30 20/12 [ - ] Arsenal vs Manchester United [Ngoại Hạng Anh] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTI6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnh3MjVndm53bTI0a25hbjJnbnZ2eGxiOQ/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="BiaomTV",23:30 20/12 [ - ] Arsenal vs Manchester United [Ngoại Hạng Anh] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTI6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmwxMGxrdW43cHh0bzBibjlldzF2M3MxaQ/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arsenal-19" group-title="BiaomTV",23:30 20/12 [ - ] Arsenal vs Manchester United [Ngoại Hạng Anh] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNTI6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnI5b24ydTBveTZhNDdwdzRtb2hrNDR3dg/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/genoa-102" group-title="BiaomTV",00:00 21/12 [ - ] Genoa vs Udinese [VĐQG Ý] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MTM0NjQ6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmFidjBicmU2aGswMzRndHNyeTI4MGV2Mw/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/schalke-04-67" group-title="BiaomTV",01:30 21/12 [ - ] Schalke 04 vs Borussia Mönchengladbach [VĐQG Đức] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MzUwNzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOmNmdGhwNnR2dGo1YWNwNm9hbDNqNnhlYQ/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atalanta-708" group-title="BiaomTV",02:45 21/12 [ - ] Atalanta vs Napoli [VĐQG Ý] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MTM0Njc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OmtzMnlvbnZiMDJzb3Zodmg1NW1jaDd5Nw/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="BiaomTV",03:00 21/12 [ - ] Deportivo La Coruña vs Real Madrid [VĐQG Tây Ban Nha] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnF0encxZ2tnaWJuemY5MmMxY2Y3bHg3Yw/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="BiaomTV",03:00 21/12 [ - ] Deportivo La Coruña vs Real Madrid [VĐQG Tây Ban Nha] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onpvc29qdW9ndDdwenVxZnE1ajQ5bXFuNA/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/deportivo-la-coruna-429" group-title="BiaomTV",03:00 21/12 [ - ] Deportivo La Coruña vs Real Madrid [VĐQG Tây Ban Nha] [HLS]
+https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnAyam5xeXdwanB2dXh4b3c5OTRzc2loeg/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/jeTvweeM-CMZFTNk5.png" group-title="NemBienTV",17:00 20/12 Besiktas W vs Vakifbank W
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gy0or5jhp88qwzv/image/small" group-title="Phá Làng TV",20:00 20/12 Vallecano vs Malaga (LÝ LÈO) [geo]
 https://pull.digitalcdn.net/live/e94da38772784477b142e36b73db8fdd/index.m3u8
 
@@ -1545,3 +1480,169 @@ https://pull.digitalcdn.net/live/e0b8fe77a9384df19473b2f97a935a28/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/vi/thumb/7/7d/Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg/250px-Logo_t%E1%BB%89nh_V%C4%A9nh_Long.svg.png" group-title="Phá Làng TV",15:00 21/12 Vĩnh Long vs Trẻ BC THông Tin BD19 (LÝ LIỀU LĨNH) [geo]
 https://pull.digitalcdn.net/live/066567b39c68473bb8c5cfd064581e94/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 1 - Chuỗi Thể thao và Giải trí
+http://tv.close.vn:8122/udp/225.1.1.2:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 2
+https://livecdn.fptplay.net/event/ttlogin/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 3
+http://tv.close.vn:8122/udp/225.1.4.199:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Multiview VTV1 VTV1-VTV2-VTV4
+http://tv.close.vn:8122/udp/225.1.1.21:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Multiview VTV2 VTV1-VTV2-VTV4
+http://tv.close.vn:8122/udp/225.1.1.22:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Multiview VTV3 VTV1-VTV2-VTV4
+http://tv.close.vn:8122/udp/225.1.1.23:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Quảng Cáo Dolife Hospital
+http://tv.close.vn:8122/udp/225.1.1.127:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Quảng Cáo Grand Phoenix Hotel
+http://tv.close.vn:8122/udp/225.1.1.66:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Quảng Cáo The Mira Hotel
+http://tv.close.vn:8122/udp/225.1.1.123:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Quảng Cáo The Ocean Resort
+http://tv.close.vn:8122/udp/225.1.1.121:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 1
+http://tv.close.vn:8122/udp/225.1.1.10:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 10
+http://tv.close.vn:8122/udp/225.1.1.34:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 11
+http://tv.close.vn:8122/udp/225.1.1.35:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 12
+http://tv.close.vn:8122/udp/225.1.1.37:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 13
+http://tv.close.vn:8122/udp/225.1.1.38:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 14
+http://tv.close.vn:8122/udp/225.1.1.48:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 15
+http://tv.close.vn:8122/udp/225.1.1.49:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 16
+http://tv.close.vn:8122/udp/225.1.1.50:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 17
+http://tv.close.vn:8122/udp/225.1.1.51:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 18
+http://tv.close.vn:8122/udp/225.1.1.52:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 19
+http://tv.close.vn:8122/udp/225.1.1.53:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 2
+http://tv.close.vn:8122/udp/225.1.1.12:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 20
+http://tv.close.vn:8122/udp/225.1.1.68:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 21
+http://tv.close.vn:8122/udp/225.1.1.69:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 22
+http://tv.close.vn:8122/udp/225.1.1.70:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 23
+http://tv.close.vn:8122/udp/225.1.1.71:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 24
+http://tv.close.vn:8122/udp/225.1.1.72:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 25
+http://tv.close.vn:8122/udp/225.1.1.78:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 26
+http://tv.close.vn:8122/udp/225.1.1.79:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 27
+http://tv.close.vn:8122/udp/225.1.1.80:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 28
+http://tv.close.vn:8122/udp/225.1.1.81:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 29
+http://tv.close.vn:8122/udp/225.1.1.82:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 3
+http://tv.close.vn:8122/udp/225.1.1.15:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 30
+http://tv.close.vn:8122/udp/225.1.1.83:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 31
+http://tv.close.vn:8122/udp/225.1.1.85:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 32
+http://tv.close.vn:8122/udp/225.1.1.86:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 33
+http://tv.close.vn:8122/udp/225.1.1.88:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 34
+http://tv.close.vn:8122/udp/225.1.1.92:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 35
+http://tv.close.vn:8122/udp/225.1.1.93:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 36
+http://tv.close.vn:8122/udp/225.1.1.94:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 37
+http://tv.close.vn:8122/udp/225.1.1.95:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 38
+http://tv.close.vn:8122/udp/225.1.1.96:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 39
+http://tv.close.vn:8122/udp/225.1.1.97:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 4
+http://tv.close.vn:8122/udp/225.1.1.27:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 40
+http://tv.close.vn:8122/udp/225.1.1.100:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 41
+http://tv.close.vn:8122/udp/225.1.1.101:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 5
+http://tv.close.vn:8122/udp/225.1.1.28:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 6
+http://tv.close.vn:8122/udp/225.1.1.30:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 7
+http://tv.close.vn:8122/udp/225.1.1.31:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 8
+http://tv.close.vn:8122/udp/225.1.1.32:30120
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play Sự Kiện 9
+http://tv.close.vn:8122/udp/225.1.1.33:30120
+
+#EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
+https://broadcaster-station.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/playlist.m3u8?token=8R48v9NAm_UKosEgsdaRgQ
+
+#EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
+https://broadcaster-station.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8?token=97eCJ02wDvLtBCLB-DhYdQ
+
+#EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
+https://station1-global.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
+https://station1-global.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8
+
