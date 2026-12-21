@@ -1,50 +1,54 @@
 #EXTM3U
-# Updated : 2026-12-21 05:32 ICT
-# Total   : 663
+# Updated : 2026-12-21 09:17 ICT
+# Total   : 710
 
 #EXTINF:0,VTV1
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV10
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV2
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV3
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV4
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV5
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV5 Tay Nam Bo
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/playlist-pre_1080p.m3u8
+
+#EXTINF:0,VTV5 Tay Nguyen
+#EXTGRP:VTV
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tn/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV6
 #EXTGRP:VTV
-https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv6__vtv720p-h264/index.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6tt/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV7
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV8
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTV9
 #EXTGRP:VTV
-https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/playlist-pre_1080p.m3u8
 
 #EXTINF:0,VTVGo Ca Nhac-1
 #EXTGRP:VTV
@@ -122,10 +126,6 @@ https://fast-origin-stg.next.vtvdigital.vn/playout/releases/go-20261013/channels
 #EXTGRP:VTV
 https://fast-origin-stg.next.vtvdigital.vn/playout/releases/go-20261013/channels/auto-phim-tai-lieu/master.m3u8
 
-#EXTINF:0,VietNam Today
-#EXTGRP:VTV
-https://vips-livecdn.fptplay.net/live/media/vietnamtoday/live-hls-avc/index.m3u8
-
 #EXTINF:0,VTV1
 #EXTGRP:VTV backup
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv1__vtv360p-h264/index.m3u8
@@ -173,154 +173,6 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv8__vtv360p-h264/index.m
 #EXTINF:0,VTV9
 #EXTGRP:VTV backup
 https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv9__vtv360p-h264/index.m3u8
-
-#EXTINF:0,00:00 21/12 AEL LIMASSOL VS APOEL NICOSIA - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel21.flv?wsSecret=e8ed21a3d8eaf98759431d53c2758464&wsABSTime=1797823148
-
-#EXTINF:0,00:00 21/12 GENOA VS UDINESE - FILIP
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel19.flv
-
-#EXTINF:0,00:00 21/12 GENOA VS UDINESE - HD FILIP
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-19.flv?auth_key=3000001797780091-0-0-c42525bad4ec5444b3e9efc0de8f3795
-
-#EXTINF:0,00:00 21/12 LOWEN BRAUNSCHWEIG VS RATIOPHARM ULM - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=3d43eea4eda9fe92656a3f0c376b5fd3&wsABSTime=1797823330
-
-#EXTINF:0,00:00 21/12 NU BERGAMO VS NU NOVARA - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=9ac81752957a6ce7e5a8152231b9bace&wsABSTime=1797823384
-
-#EXTINF:0,00:00 21/12 Zawiercie vs Perugia (HD TYSON)
-#EXTGRP:XL-FLV
-https://live2.pro2cdnlive.com/live/channel-33.flv
-
-#EXTINF:0,00:00 21/12 Zawiercie vs Perugia (HD TYSON)
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-33.flv?auth_key=3000001797777498-0-0-6a34464b329283b3a79ee3d47e3e5a01
-
-#EXTINF:0,00:00 21/12 ZAWIERCIE VS PERUGIA - HD TYSON
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-33.flv?auth_key=3000001797780402-0-0-736f0523285e6eb70b64735308991bb9
-
-#EXTINF:0,00:00 21/12 ZAWIERCIE VS PERUGIA - TYSON
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel33.flv
-
-#EXTINF:0,00:00 21/12 Zawiercie vs Perugia (TYSON)
-#EXTGRP:XL-FLV
-https://live2.pro2cdnlive.com/live/channel33.flv
-
-#EXTINF:0,00:00 21/12 Zawiercie vs Perugia (TYSON)
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel33.flv
-
-#EXTINF:0,00:00 21/12 ZERO TENACITY VS 4PIRATES - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel74.flv?wsSecret=6ad996cfa6be38d3729ffe9919975fa5&wsABSTime=1797823601
-
-#EXTINF:0,00:30 21/12 ALAVES VS ELCHE CF - FULL HD KEN
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797779972-0-0-02cd66c1d637b98992f29e9f9c2fcf7e
-
-#EXTINF:0,00:30 21/12 ALAVES VS ELCHE CF - KEN
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel18.flv?wsSecret=f520f7cc1b64104424ef1750e6c9a144&wsABSTime=1797823166
-
-#EXTINF:0,00:30 21/12 ALAVES VS ELCHE CF - TONI
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-9.flv?auth_key=3000001797776378-0-0-2c2b8add8f5f8011caa988d434b8a022
-
-#EXTINF:0,00:30 21/12 ALAVES VS ELCHE CF - TONI
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel9.flv
-
-#EXTINF:0,00:30 21/12 ANDORRA CF VS CADIZ CF - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel25.flv?wsSecret=b6ed846dfef9840205b1f233e0baaa71&wsABSTime=1797823168
-
-#EXTINF:0,00:30 21/12 ARIS THESSALONIKI VS AEK ATHENS - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel23.flv?wsSecret=acf7a05ebd7578f73da412404e7976ba&wsABSTime=1797823171
-
-#EXTINF:0,00:30 21/12 GETAFE VS LEVANTE - FULL HD JOHAN
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-12.flv?auth_key=3000001797780096-0-0-213394435e46908577e03a498b0a782c
-
-#EXTINF:0,00:30 21/12 GETAFE VS LEVANTE - JOHAN
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel12.flv
-
-#EXTINF:0,00:30 21/12 GETAFE VS LEVANTE - NEMO
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel17.flv?wsSecret=72b9f64feebc980ed6b0794409053e18&wsABSTime=1797823295
-
-#EXTINF:0,00:30 21/12 GETAFE VS LEVANTE - NEMO
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-17.flv?auth_key=3000001797780094-0-0-1287ff10b6c660a15b4df94f57d48657
-
-#EXTINF:0,00:30 21/12 SPORTING GIJON VS LEGANES - HD SILVA
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-20.flv?auth_key=3000001797780319-0-0-1362f3787cf236c2bac78baffb473704
-
-#EXTINF:0,00:30 21/12 SPORTING GIJON VS LEGANES - SILVA
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel20.flv
-
-#EXTINF:0,00:30 21/12 UNION SG VS CLUB BRUGGE - HD ZANE
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-22.flv?auth_key=3000001797780358-0-0-dddb26e1cdd957f64dce34a2da4ffdfd
-
-#EXTINF:0,00:30 21/12 UNION SG VS CLUB BRUGGE - ZANE
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel22.flv
-
-#EXTINF:0,01:00 21/12 DINAMO BUCURESTI VS FC RAPID 1923 - BEE
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel8.flv
-
-#EXTINF:0,01:00 21/12 DINAMO BUCURESTI VS FC RAPID 1923 - HD BEE
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-8.flv?auth_key=3000001797780057-0-0-e6d49de237cd7adc7f6cf54d9b48936d
-
-#EXTINF:0,01:00 21/12 ESTRELA AMADORA VS MARITIMO - HD RAVEN
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-21.flv?auth_key=3000001797780067-0-0-89fd80a024ac04c0506edc854f1e6c0c
-
-#EXTINF:0,01:00 21/12 ESTRELA AMADORA VS MARITIMO - RAVEN
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel21.flv
-
-#EXTINF:0,01:00 21/12 HEROIC VS INNER CIRCLE/B8 WINNER - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel78.flv?wsSecret=23f610c99bec93544ebaf96545b0f6bf&wsABSTime=1797823307
-
-#EXTINF:0,01:00 21/12 NU BENFICA VS NU VALADARES GAIA - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel27.flv?wsSecret=2eea55519bc4f6567d96b923ea796568&wsABSTime=1797823382
-
-#EXTINF:0,01:00 21/12 SCU TORREENSE VS FEIRENSE - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel28.flv?wsSecret=748514aaf333d92ec2df5f3b0c8d34c9&wsABSTime=1797823491
-
-#EXTINF:0,01:00 21/12 SPORTING DE ESPINHO VS SPORTING CP - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel81.flv?wsSecret=cfdc8d2f36c9af7ffba1b41759c87f70&wsABSTime=1797823513
-
-#EXTINF:0,01:00 21/12 ZARAGOZA VS REAL MADRID - HD 1
-#EXTGRP:XL-FLV
-https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=a8a3663554f1ad3a53ea96584ae5e665&wsABSTime=1797823594
-
-#EXTINF:0,01:15 21/12 KVC WESTERLO VS KAA GENT - HD XMEN
-#EXTGRP:XL-FLV
-https://live3909.quarnexedgedelivery.com/livecdn/channel-13.flv?auth_key=3000001797780121-0-0-94778b57ca3fbb338fa305ca5e22111b
-
-#EXTINF:0,01:15 21/12 KVC WESTERLO VS KAA GENT - XMEN
-#EXTGRP:XL-FLV
-https://live3979.zundrixmediapipeline.com/live/channel13.flv
 
 #EXTINF:0,01:30 21/12 FORTUNA DUSSELDORF VS ROT-WEISS ESSEN - HD 1
 #EXTGRP:XL-FLV
@@ -414,22 +266,6 @@ https://live1.quickscoreboardz.com/live/channel82.flv?wsSecret=e967bed447732224a
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=a4372dd2b69502edda91c50c2bda95c6&wsABSTime=1797845071
 
-#EXTINF:0,02:45 21/12 Atalanta Vs Napoli [FLV]
-#EXTGRP:Gavang
-https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.flv
-
-#EXTINF:0,02:45 21/12 Atalanta Vs Napoli [FLV]
-#EXTGRP:Gavang
-https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.flv
-
-#EXTINF:0,02:45 21/12 Atalanta Vs Napoli [HLS]
-#EXTGRP:Gavang
-https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
-
-#EXTINF:0,02:45 21/12 Atalanta Vs Napoli [HLS]
-#EXTGRP:Gavang
-https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
-
 #EXTINF:0,02:45 21/12 ATALANTA VS NAPOLI - BRADY
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=7e97bef18a200f6b1962b81414055af4&wsABSTime=1797823178
@@ -461,14 +297,6 @@ https://live3909.quarnexedgedelivery.com/livecdn/channel-3.flv?auth_key=30000017
 #EXTINF:0,02:45 21/12 ATALANTA VS NAPOLI - MIKE
 #EXTGRP:XL-FLV
 https://live3979.zundrixmediapipeline.com/live/channel3.flv
-
-#EXTINF:0,02:45 21/12 [ - ] Atalanta vs Napoli [VDQG Y] [FLV]
-#EXTGRP:FLV
-https://cdnflv.xbdbotv.live/live/MTk3MTM0Njc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OmtzMnlvbnZiMDJzb3Zodmg1NW1jaDd5Nw.flv
-
-#EXTINF:0,02:45 21/12 [ - ] Atalanta vs Napoli [VDQG Y] [HLS]
-#EXTGRP:BiaomTV
-https://cdnhls.xbdbotv.live/live/MTk3MTM0Njc6azN5cDRjbXQzYnVyM3NmcGdwNXgxbmM3OmtzMnlvbnZiMDJzb3Zodmg1NW1jaDd5Nw/index.m3u8
 
 #EXTINF:0,03:00 21/12 9Z VS FALCONETA/PAPAGAIO WINNER - HD 1
 #EXTGRP:XL-FLV
@@ -570,78 +398,6 @@ https://live200.kravonstreamdelivery.com/live/channel1.flv
 #EXTGRP:XL-FLV
 https://live200.kravonstreamdelivery.com/live/channel1.flv
 
-#EXTINF:0,03:00 21/12 [ - ] Deportivo La Coruna vs Real Madrid [VDQG Tay Ban Nha] [FLV]
-#EXTGRP:FLV
-https://cdnflv.xbdbotv.live/live/MTk3MzI1Nzk6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnF0encxZ2tnaWJuemY5MmMxY2Y3bHg3Yw.flv
-
-#EXTINF:0,03:00 21/12 [ - ] Deportivo La Coruna vs Real Madrid [VDQG Tay Ban Nha] [FLV]
-#EXTGRP:FLV
-https://cdnflv.xbdbotv.live/live/MTk3MzI1Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onpvc29qdW9ndDdwenVxZnE1ajQ5bXFuNA.flv
-
-#EXTINF:0,03:00 21/12 [ - ] Deportivo La Coruna vs Real Madrid [VDQG Tay Ban Nha] [FLV]
-#EXTGRP:FLV
-https://cdnflv.xbdbotv.live/live/MTk3MzI1Nzk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnAyam5xeXdwanB2dXh4b3c5OTRzc2loeg.flv
-
-#EXTINF:0,03:00 21/12 [ - ] Deportivo La Coruna vs Real Madrid [VDQG Tay Ban Nha] [HLS]
-#EXTGRP:BiaomTV
-https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnF0encxZ2tnaWJuemY5MmMxY2Y3bHg3Yw/index.m3u8
-
-#EXTINF:0,03:00 21/12 [ - ] Deportivo La Coruna vs Real Madrid [VDQG Tay Ban Nha] [HLS]
-#EXTGRP:BiaomTV
-https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onpvc29qdW9ndDdwenVxZnE1ajQ5bXFuNA/index.m3u8
-
-#EXTINF:0,03:00 21/12 [ - ] Deportivo La Coruna vs Real Madrid [VDQG Tay Ban Nha] [HLS]
-#EXTGRP:BiaomTV
-https://cdnhls.xbdbotv.live/live/MTk3MzI1Nzk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnAyam5xeXdwanB2dXh4b3c5OTRzc2loeg/index.m3u8
-
-#EXTINF:0,03:00 21/12 Rc Deportivo Vs Real Madrid [FLV]
-#EXTGRP:Gavang
-https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.flv
-
-#EXTINF:0,03:00 21/12 Rc Deportivo Vs Real Madrid [FLV]
-#EXTGRP:Gavang
-https://playback.livetl004.com/live/6a2a59b347bbddd62a8dc4e4.flv
-
-#EXTINF:0,03:00 21/12 Rc Deportivo Vs Real Madrid [FLV]
-#EXTGRP:Gavang
-https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.flv
-
-#EXTINF:0,03:00 21/12 Rc Deportivo Vs Real Madrid [FLV]
-#EXTGRP:Gavang
-https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.flv
-
-#EXTINF:0,03:00 21/12 Rc Deportivo Vs Real Madrid [HLS]
-#EXTGRP:Gavang
-https://playback.livetl004.com/live/69aa9525f5ec459ae275b43f.m3u8
-
-#EXTINF:0,03:00 21/12 Rc Deportivo Vs Real Madrid [HLS]
-#EXTGRP:Gavang
-https://playback.livetl004.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
-
-#EXTINF:0,03:00 21/12 Rc Deportivo Vs Real Madrid [HLS]
-#EXTGRP:Gavang
-https://playback.livetl005.com/live/69aa9525f5ec459ae275b43f.m3u8
-
-#EXTINF:0,03:00 21/12 Rc Deportivo Vs Real Madrid [HLS]
-#EXTGRP:Gavang
-https://playback.livetl005.com/live/6a2a59b347bbddd62a8dc4e4.m3u8
-
-#EXTINF:0,03:00 21/12 Rc Lens Vs Reipertswiller [FLV]
-#EXTGRP:Gavang
-https://playback.livetl004.com/live/6a439a7fb89dded67b208b87.flv
-
-#EXTINF:0,03:00 21/12 Rc Lens Vs Reipertswiller [FLV]
-#EXTGRP:Gavang
-https://playback.livetl005.com/live/6a439a7fb89dded67b208b87.flv
-
-#EXTINF:0,03:00 21/12 Rc Lens Vs Reipertswiller [HLS]
-#EXTGRP:Gavang
-https://playback.livetl004.com/live/6a439a7fb89dded67b208b87.m3u8
-
-#EXTINF:0,03:00 21/12 Rc Lens Vs Reipertswiller [HLS]
-#EXTGRP:Gavang
-https://playback.livetl005.com/live/6a439a7fb89dded67b208b87.m3u8
-
 #EXTINF:0,03:00 21/12 RC Lens vs Reipertswiller (HD MAX)
 #EXTGRP:XL-FLV
 https://live2686.quazrixlivedelivery.com/livecdn/channel-6.flv?auth_key=3000001797803492-0-0-c6f275ce75e0b45829549f83fd94fddc
@@ -657,10 +413,6 @@ https://live200.kravonstreamdelivery.com/live/channel6.flv
 #EXTINF:0,03:00 21/12 RC Lens vs Reipertswiller (MAX)
 #EXTGRP:XL-FLV
 https://live200.kravonstreamdelivery.com/live/channel6.flv
-
-#EXTINF:0,03:30 21/12 [ - ] Santa Clara vs Vitoria Guimaraes [HLS]
-#EXTGRP:BiaomTV
-https://lilive1.eu.cc/hls/ch-ff58bb69864c55f752c3ee09cff05296.m3u8
 
 #EXTINF:0,03:30 21/12 Santa Clara vs Vitoria Guimaraes (HD LOGAN)
 #EXTGRP:XL-FLV
@@ -762,6 +514,10 @@ https://live200.kravonstreamdelivery.com/live/channel10.flv
 #EXTGRP:XL-FLV
 https://live2.pro2cdnlive.com/live/channel10.flv
 
+#EXTINF:0,05:40 21/12 - - SHINDEN VS 9Z/PAPAGAIO WINNER - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-71.flv?auth_key=3000001797816303-0-0-20ffe846642c3ab25bec2b056b87c95f
+
 #EXTINF:0,06:00 21/12 CLEVELAND CAVALIERS VS UTAH JAZZ - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=11359936113c7ada74b49dd0914b76ef&wsABSTime=1797823240
@@ -769,6 +525,10 @@ https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=11359936113c7ada7
 #EXTINF:0,06:00 21/12 CLEVELAND CAVALIERS VS UTAH JAZZ - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel66.flv?wsSecret=33179999e68b76ce7b1a75ea78a4fe7f&wsABSTime=1797844829
+
+#EXTINF:0,06:00 21/12 - - CLEVELAND CAVALIERS VS UTAH JAZZ - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-66.flv?auth_key=3000001797816080-0-0-665ca97c903087220b5efa18a29983fe
 
 #EXTINF:0,06:00 21/12 Miami Heat vs Sacramento Kings (HD KOBE)
 #EXTGRP:XL-FLV
@@ -790,6 +550,10 @@ https://live2686.quazrixlivedelivery.com/livecdn/channel-27.flv?auth_key=3000001
 #EXTGRP:XL-FLV
 https://live3909.quarnexedgedelivery.com/livecdn/channel-27.flv?auth_key=3000001797780153-0-0-1585aba581dd06eb4c84e18c3d113df3
 
+#EXTINF:0,06:00 21/12 - - MIAMI HEAT VS SACRAMENTO KINGS - HD KOBE | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001797816204-0-0-abbcf55a819fd9ddebae52a3490331db
+
 #EXTINF:0,06:00 21/12 MIAMI HEAT VS SACRAMENTO KINGS - KOBE
 #EXTGRP:XL-FLV
 https://live200.kravonstreamdelivery.com/live/channel27.flv
@@ -806,9 +570,17 @@ https://live2.pro2cdnlive.com/live/channel27.flv
 #EXTGRP:XL-FLV
 https://live200.kravonstreamdelivery.com/live/channel27.flv
 
+#EXTINF:0,06:00 21/12 - - MIAMI HEAT VS SACRAMENTO KINGS - KOBE | FPT
+#EXTGRP:FLV
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
+
 #EXTINF:0,06:00 21/12 POTTERS TIGERS FC VS GARDEN STARS FC - HD 1
 #EXTGRP:XL-FLV
 https://live2686.quazrixlivedelivery.com/livecdn/channel-65.flv?auth_key=3000001797801793-0-0-822f0d9be2daa53a6eacafd28a1ceea3
+
+#EXTINF:0,06:30 21/12 - - ATENAS CORDOBA VS PLATENSE - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-42.flv?auth_key=3000001797816022-0-0-8e1e9ea76fbc93929510e4a536c4be95
 
 #EXTINF:0,07:00 21/12 Atlanta Hawks vs Oklahoma City Thunder (HD ALAN)
 #EXTGRP:XL-FLV
@@ -834,6 +606,10 @@ https://live2.pro2cdnlive.com/live/channel25.flv
 #EXTGRP:XL-FLV
 https://live200.kravonstreamdelivery.com/live/channel25.flv
 
+#EXTINF:0,07:00 21/12 - - ATLANTA HAWKS VS OKLAHOMA CITY THUNDER - ALAN | FPT
+#EXTGRP:FLV
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
+
 #EXTINF:0,07:00 21/12 ATLANTA HAWKS VS OKLAHOMA CITY THUNDER - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel46.flv?wsSecret=597b3e5f2e6817f3affab3b7e7dd5b89&wsABSTime=1797653975
@@ -846,21 +622,37 @@ https://live2686.quazrixlivedelivery.com/livecdn/channel-25.flv?auth_key=3000001
 #EXTGRP:XL-FLV
 https://live3909.quarnexedgedelivery.com/livecdn/channel-25.flv?auth_key=3000001797779987-0-0-76ed0f1d85de76c0c0cf34394ec28189
 
+#EXTINF:0,07:00 21/12 - - ATLANTA HAWKS VS OKLAHOMA CITY THUNDER - HD ALAN | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001797816033-0-0-e83ce52c5c30efc68bd0ed0ad439bf8e
+
+#EXTINF:0,07:00 21/12 [ - ] Bubali SC vs SV River Plate [HLS]
+#EXTGRP:BiaomTV
+https://lilive1.eu.cc/hls/maya-7adc969c808d66a3d90c409d.m3u8
+
 #EXTINF:0,07:00 21/12 BUBALI SC VS SV RIVER PLATE - HD 1
 #EXTGRP:XL-FLV
 https://live2686.quazrixlivedelivery.com/livecdn/channel-67.flv?auth_key=3000001797801604-0-0-55819a1e6039f51b9fbe52d31669a849
 
-#EXTINF:0,07:00 21/12 CSD Municipal vs Xelaju MC (Ga Sieu Son) [FLV]
-#EXTGRP:Gavang
-https://live2.zktsva.app/live/306290.flv
+#EXTINF:0,07:00 21/12 - - BUBALI SC VS SV RIVER PLATE - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-67.flv?auth_key=3000001797816055-0-0-9c243d333f36461ba9bc585dce97eab3
 
-#EXTINF:0,07:00 21/12 CSD Municipal vs Xelaju MC (Ga Sieu Son) [HLS]
-#EXTGRP:Gavang
-https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:0,07:00 21/12 [ - ] CSD Municipal vs Xelaju MC [Aruba Division Di Honor] [HLS]
+#EXTGRP:BiaomTV
+https://lilive1.eu.cc/hls/maya-d1a2a199f72c05aaf89b10ea.m3u8
 
 #EXTINF:0,07:00 21/12 MUNICIPAL VS XELAJU MC - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=29b2efdd7144846a94bbe70055f90b79&wsABSTime=1797844940
+
+#EXTINF:0,07:00 21/12 - - MUNICIPAL VS XELAJU MC - HD JEAN | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001797816212-0-0-3e6ce625869ff0cb7a7b0d591029e378
+
+#EXTINF:0,07:00 21/12 - - MUNICIPAL VS XELAJU MC - JEAN | FPT
+#EXTGRP:FLV
+https://live1080.nyxelledgepipeline.com/live/channel7.flv
 
 #EXTINF:0,07:00 21/12 NEW ORLEANS PELICANS VS SAN ANTONIO SPURS - HD 1
 #EXTGRP:XL-FLV
@@ -870,6 +662,18 @@ https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=7ababdac8806cbd69
 #EXTGRP:XL-FLV
 https://live2686.quazrixlivedelivery.com/livecdn/channel-68.flv?auth_key=3000001797801752-0-0-182060fd2e9de6a9e1e5ba7ff65c77f3
 
+#EXTINF:0,07:00 21/12 - - NEW ORLEANS PELICANS VS SAN ANTONIO SPURS - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-68.flv?auth_key=3000001797816218-0-0-7830e26ceb3789e27f20790068a5aaa9
+
+#EXTINF:0,07:00 21/12 - - REGATAS CORRIENTES VS UNION DE FORMOSA - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-43.flv?auth_key=3000001797816274-0-0-3decf5ffaa0de94f07ba8f924f8f5280
+
+#EXTINF:0,07:30 21/12 - - OKLAHOMA CITY BLUE VS CLEVELAND CHARGE - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-44.flv?auth_key=3000001797816250-0-0-0b77f16f7d5e04e0cd907015a3a558e5
+
 #EXTINF:0,08:00 21/12 BOSTON CELTICS VS DETROIT PISTONS - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel47.flv?wsSecret=8be1bebb5e764e9615ecbbee8dec48d4&wsABSTime=1797823203
@@ -877,6 +681,14 @@ https://live1.quickscoreboardz.com/live/channel47.flv?wsSecret=8be1bebb5e764e961
 #EXTINF:0,08:00 21/12 BOSTON CELTICS VS DETROIT PISTONS - HD 1
 #EXTGRP:XL-FLV
 https://live2686.quazrixlivedelivery.com/livecdn/channel-69.flv?auth_key=3000001797801593-0-0-08afcc2a4fcf91b12fc2344eff465605
+
+#EXTINF:0,08:00 21/12 - - BOSTON CELTICS VS DETROIT PISTONS - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-69.flv?auth_key=3000001797816043-0-0-9836a8656cd2449f6e2bdd4310b6d01a
+
+#EXTINF:0,08:00 21/12 - - HIKARU TAKAHASHI VS KOSUKE SHIBANO - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-50.flv?auth_key=3000001797816133-0-0-5cdc47019974b2cb76eda38f0462ef12
 
 #EXTINF:0,08:00 21/12 Milwaukee Bucks vs Golden State Warriors (HD TOMMY)
 #EXTGRP:XL-FLV
@@ -898,6 +710,10 @@ https://live2686.quazrixlivedelivery.com/livecdn/channel-29.flv?auth_key=3000001
 #EXTGRP:XL-FLV
 https://live3909.quarnexedgedelivery.com/livecdn/channel-29.flv?auth_key=3000001797780156-0-0-617314d665f95a0cd2ec4a5427a4e13a
 
+#EXTINF:0,08:00 21/12 - - MILWAUKEE BUCKS VS GOLDEN STATE WARRIORS - HD TOMMY | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-29.flv?auth_key=3000001797816205-0-0-49a9e53c2133e31a0e392c0351c47348
+
 #EXTINF:0,08:00 21/12 MILWAUKEE BUCKS VS GOLDEN STATE WARRIORS - TOMMY
 #EXTGRP:XL-FLV
 https://live200.kravonstreamdelivery.com/live/channel29.flv
@@ -914,9 +730,41 @@ https://live2.pro2cdnlive.com/live/channel29.flv
 #EXTGRP:XL-FLV
 https://live200.kravonstreamdelivery.com/live/channel29.flv
 
+#EXTINF:0,08:00 21/12 - - MILWAUKEE BUCKS VS GOLDEN STATE WARRIORS - TOMMY | FPT
+#EXTGRP:FLV
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
+
+#EXTINF:0,08:00 21/12 - - TAICHI WAKAMATSU VS RYUSEI HASHIMOTO - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-51.flv?auth_key=3000001797816315-0-0-c6250860a4f7be6c6867f1ee3896b4aa
+
+#EXTINF:0,08:30 21/12 - - MARSBORNE VS FARMVILLE - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-72.flv?auth_key=3000001797816188-0-0-f46048a600fd4fbcd4dd0017b3686b97
+
+#EXTINF:0,08:30 21/12 - - MEXICO CITY CAPITANES VS WISCONSIN HERD - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-45.flv?auth_key=3000001797816194-0-0-85e184add0db474cbdbc17a0f13b3ecf
+
 #EXTINF:0,08:45 21/12 Atalanta vs Napoli | Bong da | Serie A | BLV BLV Xoi Gac | FLV
 #EXTGRP:FLV
 https://live.khoga.space/live/livehub11.flv
+
+#EXTINF:0,09:00 21/12 - - AUBURN WOMEN VS SOUTH FLORIDA WOMEN - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-47.flv?auth_key=3000001797816028-0-0-698834068009bd735e79e984c5ede615
+
+#EXTINF:0,09:00 21/12 - - UTEP VS HOWARD BISON - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-46.flv?auth_key=3000001797816353-0-0-a8d3b41ca2a36dd34aeff8c1aa10f361
+
+#EXTINF:0,09:30 21/12 - - RYUSEI MIYAZATO VS KEITA KURODA - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-52.flv?auth_key=3000001797816279-0-0-15877c3a8bb0d1547d0ffe7903204de6
+
+#EXTINF:0,10:00 21/12 - - HAWAII VS CALIFORNIA IRVINE - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-40.flv?auth_key=3000001797816131-0-0-437556822fce6a86b8cfd4163366d95e
 
 #EXTINF:0,10:00 21/12 Los Angeles Clippers vs Indiana Pacers (HD ALAN)
 #EXTGRP:XL-FLV
@@ -946,9 +794,33 @@ https://live2686.quazrixlivedelivery.com/livecdn/channel-25.flv?auth_key=3000001
 #EXTGRP:XL-FLV
 https://live3909.quarnexedgedelivery.com/livecdn/channel-25.flv?auth_key=3000001797780131-0-0-209196ad103905aa26852b8a0c510ef8
 
+#EXTINF:0,10:00 21/12 - - USC WOMEN VS NU DUKE - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-41.flv?auth_key=3000001797816351-0-0-fea407c013c3319ff61e4ff5247678e5
+
+#EXTINF:0,11:00 21/12 - - KOSHIRO NAKAMAE VS KOTARO MOCHIZUKI - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-53.flv?auth_key=3000001797816152-0-0-09b73a09d8426d24c44176dc3ea4fcd0
+
 #EXTINF:0,11:00 21/12 RYVEX ESPORTS VS CLOUD RISING - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel76.flv?wsSecret=8aaa77904bba6e8b4b0a4c40e15a2e7f&wsABSTime=1797845005
+
+#EXTINF:0,13:00 21/12 - - BISHOFTU KETEMA VS DEBRE BIRHAN KETEMA - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-35.flv?auth_key=3000001797816041-0-0-3ebeff955543f6b967f3d40cf71a7817
+
+#EXTINF:0,13:00 21/12 - - DA NANG VS QUAN KHU 3 - HD TYSON | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-33.flv?auth_key=3000001797816092-0-0-b4ae10cb72b29e4ac41f4faf4f4ed4ea
+
+#EXTINF:0,13:00 21/12 - - DA NANG VS QUAN KHU 3 - TYSON | FPT
+#EXTGRP:FLV
+https://live1080.nyxelledgepipeline.com/live/channel33.flv
+
+#EXTINF:0,13:00 21/12 - - NU KIRKOS FC VS NU ETHIOPIAN SPORTS ACADEMY - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-36.flv?auth_key=3000001797816238-0-0-ce13bf9303bb354cb2237e57e764c701
 
 #EXTINF:0,13:00 21/12 Tre Da Nang vs Quan Khu 3 (LAM LANG) [geo]
 #EXTGRP:Pha Lang TV
@@ -969,6 +841,10 @@ https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:0,15:00 21/12 MACARTHUR FC VS CENTRAL COAST MARINERS - HD 1
 #EXTGRP:XL-FLV
 https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=3000001797801712-0-0-dffbc1d49c3a1eb20ad0f3c19ca1032a
+
+#EXTINF:0,15:00 21/12 - - MACARTHUR FC VS CENTRAL COAST MARINERS - HD 1 | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001797816176-0-0-75fa231061c5983e47a82d5ec883def9
 
 #EXTINF:0,15:00 21/12 Macarthur FC vs Central Coast Mariners (Tit) [hls]
 #EXTGRP:Sao Ke TV
@@ -1002,6 +878,10 @@ https://cdnhls.xbdbotv.live/live/MTk3NTg3Nzc6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOnB
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel40.flv?wsSecret=296557438ab31ba6faf7dd1f152fae9d&wsABSTime=1797844977
 
+#EXTINF:0,15:00 21/12 - - NU SOUTHSIDE VS NU MELBOURNE BOOMERS - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=9c682aefcc36153868fd7b77a4445341&wsABSTime=1797859441
+
 #EXTINF:0,15:00 21/12 Vinh Long vs Tre BC THong Tin BD19 (LY LIEU LINH) [geo]
 #EXTGRP:Pha Lang TV
 https://pull.digitalcdn.net/live/066567b39c68473bb8c5cfd064581e94/index.m3u8
@@ -1013,6 +893,22 @@ https://cdnflv.xbdbotv.live/live/MTk4MTM2MTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmF
 #EXTINF:0,15:30 21/12 [ - ] Adhyaksa vs PSM [VDQG Indonesia] [HLS]
 #EXTGRP:BiaomTV
 https://cdnhls.xbdbotv.live/live/MTk4MTM2MTg6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmFsZDI0NHN6c2NmZzc2NDRwaGw4bzA2dg/index.m3u8
+
+#EXTINF:0,15:30 21/12 Isenmulang Kalteng Vs Persatuan Sepakbola Makassar [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6afd3d6e53914a788517a0db.flv
+
+#EXTINF:0,15:30 21/12 Isenmulang Kalteng Vs Persatuan Sepakbola Makassar [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.flv
+
+#EXTINF:0,15:30 21/12 Isenmulang Kalteng Vs Persatuan Sepakbola Makassar [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6afd3d6e53914a788517a0db.m3u8
+
+#EXTINF:0,15:30 21/12 Isenmulang Kalteng Vs Persatuan Sepakbola Makassar [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.m3u8
 
 #EXTINF:0,15:30 21/12 Isenmulang Kalteng vs Persatuan Sepakbola Makassar (Ga Sieu To) [FLV]
 #EXTGRP:Gavang
@@ -1038,6 +934,22 @@ https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=30000017
 #EXTGRP:XL-FLV
 https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797780323-0-0-e58502b9d2a9561241bd3b5859e9ac2a
 
+#EXTINF:0,16:30 21/12 Chinland Fc Vs Shan United [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.flv
+
+#EXTINF:0,16:30 21/12 Chinland Fc Vs Shan United [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.flv
+
+#EXTINF:0,16:30 21/12 Chinland Fc Vs Shan United [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
+
+#EXTINF:0,16:30 21/12 Chinland Fc Vs Shan United [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
+
 #EXTINF:0,16:30 21/12 Chinland FC vs Shan United (Ga Sieu Nhi) [FLV]
 #EXTGRP:Gavang
 https://live2.zktsva.app/live/301263.flv
@@ -1058,17 +970,37 @@ https://pull.digitalcdn.net/live/097fb3f31c9c46e7bd6b2bc0bd739394/index.m3u8
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=16ed9b9a2de13388a7e5fcaf082cb7d1&wsABSTime=1797844808
 
+#EXTINF:0,17:00 21/12 - - BUSAN KCC EGIS VS CHANGWON LG SAKERS - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=6ebe435fd89db4602a330f5e28c58759&wsABSTime=1797859257
+
 #EXTINF:0,17:00 21/12 LAZIO (R) VS VERONA YOUTH - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=52318cd1d48f2267c726d94d1f5ead6f&wsABSTime=1797844896
+
+#EXTINF:0,17:00 21/12 - - LAZIO (R) VS VERONA YOUTH - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=d8a4458b160f9b6258085d546e30b3d4&wsABSTime=1797859356
 
 #EXTINF:0,17:00 21/12 NU BUCHEON HANABANK VS NU SINHAN BANK - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel42.flv?wsSecret=9ceec7b181ccd1a2f6da88603f194f51&wsABSTime=1797844967
 
+#EXTINF:0,17:00 21/12 - - NU BUCHEON HANABANK VS NU SINHAN BANK - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=40f36aab921a1ac2b6dfed7bedd31310&wsABSTime=1797859435
+
 #EXTINF:0,17:00 21/12 Quang Ninh vs IPM Bac Ninh (LAM LANG) [geo]
 #EXTGRP:Pha Lang TV
 https://pull.digitalcdn.net/live/7c1d715abc46474d9d8380e1e7db56c0/index.m3u8
+
+#EXTINF:0,17:00 21/12 - - TERRENO GIOCO ESPORTS VS VALERION ESPORTS - HD MARTY | FPT
+#EXTGRP:FLV
+https://live2.vortexstreamnodecdn.com/livecdn/channel-30.flv?auth_key=3000001797816332-0-0-d88a990c747d747493918713c2a9b310
+
+#EXTINF:0,17:00 21/12 - - TERRENO GIOCO ESPORTS VS VALERION ESPORTS - MARTY | FPT
+#EXTGRP:FLV
+https://live1080.nyxelledgepipeline.com/live/channel30.flv
 
 #EXTINF:0,17:30 21/12 Imisli FK vs Sabah Baku (Ga Sieu Toc) [FLV]
 #EXTGRP:Gavang
@@ -1141,6 +1073,38 @@ https://cdnhls.xbdbotv.live/live/MTk4NzI5ODE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmF
 #EXTINF:0,18:00 21/12 Hai Phong vs Ho Chi Minh (Nep Cam) [hls]
 #EXTGRP:Sao Ke TV
 https://wtyi0525.edgemaxcdn.org/live/x4-hd-1111/playlist.m3u8
+
+#EXTINF:0,18:00 21/12 Shb Da Nang Vs Cong An Ha Noi Fc [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6a439a7fb89dded67b208b87.flv
+
+#EXTINF:0,18:00 21/12 Shb Da Nang Vs Cong An Ha Noi Fc [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.flv
+
+#EXTINF:0,18:00 21/12 Shb Da Nang Vs Cong An Ha Noi Fc [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6a439a7fb89dded67b208b87.flv
+
+#EXTINF:0,18:00 21/12 Shb Da Nang Vs Cong An Ha Noi Fc [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6ae3500b1ba0f2f86b29d7a5.flv
+
+#EXTINF:0,18:00 21/12 Shb Da Nang Vs Cong An Ha Noi Fc [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6a439a7fb89dded67b208b87.m3u8
+
+#EXTINF:0,18:00 21/12 Shb Da Nang Vs Cong An Ha Noi Fc [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
+
+#EXTINF:0,18:00 21/12 Shb Da Nang Vs Cong An Ha Noi Fc [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6a439a7fb89dded67b208b87.m3u8
+
+#EXTINF:0,18:00 21/12 Shb Da Nang Vs Cong An Ha Noi Fc [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6ae3500b1ba0f2f86b29d7a5.m3u8
 
 #EXTINF:0,18:00 21/12 SHB Da Nang vs Cong An Ha Noi FC (Ga Sieu Son) [FLV]
 #EXTGRP:Gavang
@@ -1218,25 +1182,49 @@ https://pull.digitalcdn.net/live/bdc90e45748a49d5b49a422418601b52/index.m3u8
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=5d62ff0c871abb996280723647c5a9bd&wsABSTime=1797844785
 
+#EXTINF:0,18:35 21/12 - - BEIJING ROYAL VS GUANGSHA LIONS - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel44.flv?wsSecret=a8690395546047463790afc33229f968&wsABSTime=1797859235
+
 #EXTINF:0,18:35 21/12 FUJIAN JINJIANG TOURISM VS NANJING MONKEY KINGS - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=8caaaf4b424cd28a854c78bffab00b0e&wsABSTime=1797844853
+
+#EXTINF:0,18:35 21/12 - - FUJIAN JINJIANG TOURISM VS NANJING MONKEY KINGS - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel45.flv?wsSecret=13e1147aecac8a86a0858a287d343bda&wsABSTime=1797859304
 
 #EXTINF:0,18:35 21/12 SICHUAN BLUE WHALES VS GUANGDONG SUNSHINE - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel46.flv?wsSecret=d9333aba69f732c1523396f2c077f8fc&wsABSTime=1797845026
 
+#EXTINF:0,18:35 21/12 - - SICHUAN BLUE WHALES VS GUANGDONG SUNSHINE - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=da4715aa2c2cefd2c53367634ab62af3&wsABSTime=1797859506
+
 #EXTINF:0,18:35 21/12 ZHEJIANG CHOUZHOU VS SHANXI LOONGS FENJIU - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=0dc7044d72ba2b0e53d16e5b32d76d93&wsABSTime=1797845090
+
+#EXTINF:0,18:35 21/12 - - ZHEJIANG CHOUZHOU VS SHANXI LOONGS FENJIU - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel43.flv?wsSecret=5dde5f4c212d8e63391c88912eeb64b9&wsABSTime=1797859578
 
 #EXTINF:0,19:00 21/12 MARA SUGAR FC VS MURANGA - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=867e314df688dc2319f86fce8aff3731&wsABSTime=1797844921
 
+#EXTINF:0,19:00 21/12 - - MARA SUGAR FC VS MURANGA - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=ef618c74d61cd96a5641ebc0f9c2ade2&wsABSTime=1797859382
+
 #EXTINF:0,19:00 21/12 SASSUOLO U20 VS AS ROMA U20 - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel3.flv?wsSecret=8b9cdc0e71500e431f3851a942ed0186&wsABSTime=1797845018
+
+#EXTINF:0,19:00 21/12 - - SASSUOLO U20 VS AS ROMA U20 - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel3.flv?wsSecret=38a247a4c5752b24096a667e6eb6d907&wsABSTime=1797859494
 
 #EXTINF:0,19:00 21/12 TP Dong Nai vs Tre Bien Phong (LY LIEU LINH) [geo]
 #EXTGRP:Pha Lang TV
@@ -1245,6 +1233,10 @@ https://pull.digitalcdn.net/live/82587dd446204dcc968b8fd64576eb59/index.m3u8
 #EXTINF:0,19:00 21/12 TRABZONSPOR U19 VS KOCAELISPOR U19 - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=aef83cd4f28e7212ce86a5be49f48e28&wsABSTime=1797845049
+
+#EXTINF:0,19:00 21/12 - - TRABZONSPOR U19 VS KOCAELISPOR U19 - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=449baaf64ef3f1c971b29bab29c7b264&wsABSTime=1797859533
 
 #EXTINF:0,19:00 21/12 XINJIANG FLYING TIGERS VS GUANGZHOU LIONS - HD 1
 #EXTGRP:XL-FLV
@@ -1262,6 +1254,38 @@ https://wtyi0525.edgemaxcdn.org/live/x00-hd-1111/playlist.m3u8
 #EXTGRP:Pha Lang TV
 https://pull.digitalcdn.net/live/db8fe510460c47acb69c491ae22dd46c/index.m3u8
 
+#EXTINF:0,19:15 21/12 Hanoi Fc Vs Thep Xanh Nam Dinh Fc [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/69a1aaa7230584579e2d5ce1.flv
+
+#EXTINF:0,19:15 21/12 Hanoi Fc Vs Thep Xanh Nam Dinh Fc [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/69f42e961f739deff81510c0.flv
+
+#EXTINF:0,19:15 21/12 Hanoi Fc Vs Thep Xanh Nam Dinh Fc [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/69a1aaa7230584579e2d5ce1.flv
+
+#EXTINF:0,19:15 21/12 Hanoi Fc Vs Thep Xanh Nam Dinh Fc [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/69f42e961f739deff81510c0.flv
+
+#EXTINF:0,19:15 21/12 Hanoi Fc Vs Thep Xanh Nam Dinh Fc [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/69a1aaa7230584579e2d5ce1.m3u8
+
+#EXTINF:0,19:15 21/12 Hanoi Fc Vs Thep Xanh Nam Dinh Fc [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/69f42e961f739deff81510c0.m3u8
+
+#EXTINF:0,19:15 21/12 Hanoi Fc Vs Thep Xanh Nam Dinh Fc [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/69a1aaa7230584579e2d5ce1.m3u8
+
+#EXTINF:0,19:15 21/12 Hanoi Fc Vs Thep Xanh Nam Dinh Fc [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/69f42e961f739deff81510c0.m3u8
+
 #EXTINF:0,19:15 21/12 [ - ] Ha Noi vs Thep Xanh Nam Dinh [VDQG Viet Nam] [FLV]
 #EXTGRP:FLV
 https://cdnflv.xbdbotv.live/live/MTk4NzI5ODQ6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Om4ycDF6bnR5amNwaHcxZzFvZjZscXpqdA.flv
@@ -1273,6 +1297,10 @@ https://cdnhls.xbdbotv.live/live/MTk4NzI5ODQ6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Om4
 #EXTINF:0,19:25 21/12 AL-OROBAH FC VS AL-WEHDA FC - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=685941bbede129f6b5dc59341885650d&wsABSTime=1797844757
+
+#EXTINF:0,19:25 21/12 - - AL-OROBAH FC VS AL-WEHDA FC - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=4033f69ef9fb2d5d6109b8d75f3f08cf&wsABSTime=1797859209
 
 #EXTINF:0,19:25 21/12 Al Orobah Fc Vs Al Wehda Mecca [FLV]
 #EXTGRP:Gavang
@@ -1298,6 +1326,22 @@ https://live2.zktsva.app/live/303098.flv
 #EXTGRP:Gavang
 https://live2.zktsva.app/live/303098.m3u8
 
+#EXTINF:0,19:35 21/12 Al Ula Fc Vs Al Tai [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.flv
+
+#EXTINF:0,19:35 21/12 Al Ula Fc Vs Al Tai [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.flv
+
+#EXTINF:0,19:35 21/12 Al Ula Fc Vs Al Tai [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.m3u8
+
+#EXTINF:0,19:35 21/12 Al Ula Fc Vs Al Tai [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.m3u8
+
 #EXTINF:0,19:35 21/12 Al Ula FC vs Al-Tai (Ga Sieu Beu) [FLV]
 #EXTGRP:Gavang
 https://live2.zktsva.app/live/289650.flv
@@ -1309,6 +1353,10 @@ https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:0,19:35 21/12 AL ULA FC VS AL-TAI - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel7.flv?wsSecret=69026a44ce827aab6c7037e889c3f783&wsABSTime=1797844764
+
+#EXTINF:0,19:35 21/12 - - AL ULA FC VS AL-TAI - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel7.flv?wsSecret=d21fb11b235869c31e9e181f8f4e22dd&wsABSTime=1797859215
 
 #EXTINF:0,19:45 21/12 Ibri SCC vs Al Nahda SC (Ga O Long) [FLV]
 #EXTGRP:Gavang
@@ -1322,6 +1370,10 @@ https://live2.zktsva.app/live/432017.m3u8
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel8.flv?wsSecret=994797b7c55963549e585c0b61f9353f&wsABSTime=1797844881
 
+#EXTINF:0,19:45 21/12 - - IBRI SCC VS AL NAHDA SC - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=a7f20e9d11a4ab32e6edb4d70cafc409&wsABSTime=1797859337
+
 #EXTINF:0,19:50 21/12 Sohar SC vs Al-Nasr(OMA) (Ga Sieu Nhi) [FLV]
 #EXTGRP:Gavang
 https://live2.zktsva.app/live/301263.flv
@@ -1334,6 +1386,10 @@ https://live2.zktsva.app/live/301263.m3u8
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel9.flv?wsSecret=4966e1a36d1ff95fc905983ce81cd034&wsABSTime=1797845032
 
+#EXTINF:0,19:50 21/12 - - SOHAR SC VS AL-NASR(OMA) - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=a77404b90b382859208ab920dd861e59&wsABSTime=1797859509
+
 #EXTINF:0,20:00 21/12 BENGALURU UTD VS CHANMARI FC - HD 1
 #EXTGRP:XL-FLV
 https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=3000001797801587-0-0-ea0d1883a16aeb41657b072c348466c6
@@ -1342,13 +1398,25 @@ https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=30000017
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=77e0a4a7a179f7e9dbc59be1746fdea4&wsABSTime=1797844946
 
+#EXTINF:0,20:00 21/12 - - NEGELE ARSI VS WELWALO ADIGRAT - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=ea106e9644ebe17d004fbee17fdb6a5c&wsABSTime=1797859412
+
 #EXTINF:0,20:00 21/12 PYRGOS AFC VS PANTHRAKIKOS F.C - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel12.flv?wsSecret=8e21dc700d3b449f573516b198763804&wsABSTime=1797844997
 
+#EXTINF:0,20:00 21/12 - - PYRGOS AFC VS PANTHRAKIKOS F.C - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel12.flv?wsSecret=e3a3940c36dff10eae5257fef26ffaa0&wsABSTime=1797859468
+
 #EXTINF:0,20:00 21/12 TUSKER VS 3K FC - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=f30585c5b2d06f6be61a491cc280563a&wsABSTime=1797845053
+
+#EXTINF:0,20:00 21/12 - - TUSKER VS 3K FC - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=17a55014b93c09b6d0d74810daa5a6fb&wsABSTime=1797859539
 
 #EXTINF:0,20:00 21/12 Umm Salal Vs Al Shamal Sports Club [FLV]
 #EXTGRP:Gavang
@@ -1377,6 +1445,10 @@ https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:0,20:00 21/12 UMM SALAL VS AL-SHAMAL SPORTS CLUB - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel10.flv?wsSecret=6892dbd4165a7174ff1bf1a65e823fcd&wsABSTime=1797845055
+
+#EXTINF:0,20:00 21/12 - - UMM SALAL VS AL-SHAMAL SPORTS CLUB - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel10.flv?wsSecret=c104a285a57204b2cb7f4d55fbc61429&wsABSTime=1797859540
 
 #EXTINF:0,21:00 21/12 ALBINOLEFFE YOUTH VS TORINO U20 - HD 1
 #EXTGRP:XL-FLV
@@ -1470,6 +1542,22 @@ https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=fb33b00a65234d787
 #EXTGRP:PhaoHoaTV
 https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615
 
+#EXTINF:0,21:35 21/12 Al Jeel Vs Al Bukayriyah [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6a439a7fb89dded67b208b87.flv
+
+#EXTINF:0,21:35 21/12 Al Jeel Vs Al Bukayriyah [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6a439a7fb89dded67b208b87.flv
+
+#EXTINF:0,21:35 21/12 Al Jeel Vs Al Bukayriyah [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6a439a7fb89dded67b208b87.m3u8
+
+#EXTINF:0,21:35 21/12 Al Jeel Vs Al Bukayriyah [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6a439a7fb89dded67b208b87.m3u8
+
 #EXTINF:0,21:35 21/12 Al Jeel vs Al Bukayriyah (Ga Sieu Kieu) [FLV]
 #EXTGRP:Gavang
 https://live2.zktsva.app/live/741294.flv
@@ -1481,6 +1569,38 @@ https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:0,21:35 21/12 AL JEEL VS AL BUKAYRIYAH - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=b094fdb74c0c720f49b7ffb852b95d04&wsABSTime=1797844750
+
+#EXTINF:0,21:45 21/12 Al Riyadh Vs Al Hilal [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.flv
+
+#EXTINF:0,21:45 21/12 Al Riyadh Vs Al Hilal [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6afd3d6e53914a788517a0db.flv
+
+#EXTINF:0,21:45 21/12 Al Riyadh Vs Al Hilal [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.flv
+
+#EXTINF:0,21:45 21/12 Al Riyadh Vs Al Hilal [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.flv
+
+#EXTINF:0,21:45 21/12 Al Riyadh Vs Al Hilal [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
+
+#EXTINF:0,21:45 21/12 Al Riyadh Vs Al Hilal [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6afd3d6e53914a788517a0db.m3u8
+
+#EXTINF:0,21:45 21/12 Al Riyadh Vs Al Hilal [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6acdcf4a1ba0f2f86b254fe9.m3u8
+
+#EXTINF:0,21:45 21/12 Al Riyadh Vs Al Hilal [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6afd3d6e53914a788517a0db.m3u8
 
 #EXTINF:0,21:45 21/12 Al Riyadh vs Al Hilal (But Chi) [hls]
 #EXTGRP:Sao Ke TV
@@ -1545,6 +1665,22 @@ https://live1.quickscoreboardz.com/live/channel6.flv?wsSecret=d82ef3c34788c9bf70
 #EXTINF:0,22:30 21/12 Al Mesaimeer Club vs Al-Arabi SC (Qatar) (LY LEO) [geo]
 #EXTGRP:Pha Lang TV
 https://pull.digitalcdn.net/live/4bd0bb30b194432d94a8eb75356e315c/index.m3u8
+
+#EXTINF:0,22:30 21/12 Al Mesaimeer Club Vs Al Arabi Sports Club [FLV]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.flv
+
+#EXTINF:0,22:30 21/12 Al Mesaimeer Club Vs Al Arabi Sports Club [FLV]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.flv
+
+#EXTINF:0,22:30 21/12 Al Mesaimeer Club Vs Al Arabi Sports Club [HLS]
+#EXTGRP:Gavang
+https://playback.livetl004.com/live/6a5df755b89dded67b39b8bc.m3u8
+
+#EXTINF:0,22:30 21/12 Al Mesaimeer Club Vs Al Arabi Sports Club [HLS]
+#EXTGRP:Gavang
+https://playback.livetl005.com/live/6a5df755b89dded67b39b8bc.m3u8
 
 #EXTINF:0,22:30 21/12 Al Mesaimeer Club vs Al-Arabi Sports Club (Ga O Long) [FLV]
 #EXTGRP:Gavang
@@ -1674,13 +1810,25 @@ https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=30000017
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=1c423da8bea90da79065021f5a8d5dac&wsABSTime=1797844875
 
+#EXTINF:0,00:00 22/12 - - HAPOEL KFAR SHALEM VS BNEI YEHUDA - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=2887d0063e1e4f95776ab3aa7fb69e53&wsABSTime=1797859327
+
 #EXTINF:0,00:00 22/12 IRONI MODIIN VS HAPOEL KFAR SABA - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=61501de89a13dbee006fcaaf1cc228a9&wsABSTime=1797844886
 
+#EXTINF:0,00:00 22/12 - - IRONI MODIIN VS HAPOEL KFAR SABA - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=27b01b7e744b2476f9910a16baf3c1ee&wsABSTime=1797859341
+
 #EXTINF:0,00:00 22/12 KRASAVA ENY YPSONAS FC VS OMONIA ARADIPPOU - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel16.flv?wsSecret=dc23f0afc2f7b2299d87e8934bc85729&wsABSTime=1797844894
+
+#EXTINF:0,00:00 22/12 - - KRASAVA ENY YPSONAS FC VS OMONIA ARADIPPOU - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel16.flv?wsSecret=f6951cc553284462636f0c5da660dbbe&wsABSTime=1797859354
 
 #EXTINF:0,00:00 22/12 MANISA FK VS SARIYER - HD 1
 #EXTGRP:XL-FLV
@@ -1701,6 +1849,10 @@ https://live1.quickscoreboardz.com/live/channel11.flv?wsSecret=c83f29dfe93823630
 #EXTINF:0,00:00 22/12 NU WOLFSBURG VS NU UNION BERLIN - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel13.flv?wsSecret=085baf6ce2e8d0c11d27245bd705af67&wsABSTime=1797844981
+
+#EXTINF:0,00:00 22/12 - - NU WOLFSBURG VS NU UNION BERLIN - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=ff336f46a56d025a2ab23f86fe85e920&wsABSTime=1797859448
 
 #EXTINF:0,00:00 22/12 OLYMPIAKOS NICOSIA FC VS AEP PAPHOS - HD 1
 #EXTGRP:XL-FLV
@@ -1830,6 +1982,30 @@ https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=30000017
 #EXTGRP:Pha Lang TV
 https://pull.digitalcdn.net/live/1ff4a48a18ed4be1924167e79417ee7c/index.m3u8
 
+#EXTINF:0,03:00 22/12 [ - ] Chelsea vs Aston Villa [Ngoai Hang Anh] [FLV]
+#EXTGRP:FLV
+https://cdnflv.xbdbotv.live/live/MTk3MjIwNDk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnN1NHZ2NTNkY3Rqc3pwcGc2am84N2kzaw.flv
+
+#EXTINF:0,03:00 22/12 [ - ] Chelsea vs Aston Villa [Ngoai Hang Anh] [FLV]
+#EXTGRP:FLV
+https://cdnflv.xbdbotv.live/live/MTk3MjIwNDk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnd2bGVobTNxeDZpdjB0NTJmZnI1M2Fwcw.flv
+
+#EXTINF:0,03:00 22/12 [ - ] Chelsea vs Aston Villa [Ngoai Hang Anh] [FLV]
+#EXTGRP:FLV
+https://cdnflv.xbdbotv.live/live/MTk3MjIwNDk6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnp4NHJqeGxuZWV3bTBqZjk0YnBzYnUyOQ.flv
+
+#EXTINF:0,03:00 22/12 [ - ] Chelsea vs Aston Villa [Ngoai Hang Anh] [HLS]
+#EXTGRP:BiaomTV
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNDk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnN1NHZ2NTNkY3Rqc3pwcGc2am84N2kzaw/index.m3u8
+
+#EXTINF:0,03:00 22/12 [ - ] Chelsea vs Aston Villa [Ngoai Hang Anh] [HLS]
+#EXTGRP:BiaomTV
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNDk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnd2bGVobTNxeDZpdjB0NTJmZnI1M2Fwcw/index.m3u8
+
+#EXTINF:0,03:00 22/12 [ - ] Chelsea vs Aston Villa [Ngoai Hang Anh] [HLS]
+#EXTGRP:BiaomTV
+https://cdnhls.xbdbotv.live/live/MTk3MjIwNDk6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnp4NHJqeGxuZWV3bTBqZjk0YnBzYnUyOQ/index.m3u8
+
 #EXTINF:0,03:45 22/12 FC Famalicao vs FC Porto (Ga Sieu Kieu) [FLV]
 #EXTGRP:Gavang
 https://live2.zktsva.app/live/741294.flv
@@ -1894,6 +2070,10 @@ https://live1.quickscoreboardz.com/live/channel4.flv?wsSecret=6227e944d20074dc45
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel47.flv?wsSecret=4802cc4c811c58441a785d6d6168bd6a&wsABSTime=1797844935
 
+#EXTINF:0,08:00 22/12 - - MINNESOTA TIMBERWOLVES VS PHOENIX SUNS - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=cadc9199e2f814b027af559aac6c73ff&wsABSTime=1797859402
+
 #EXTINF:0,08:00 22/12 NEW ORLEANS PELICANS VS MEMPHIS GRIZZLIES - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel46.flv?wsSecret=2e8b438959f8d71a0f816c36bcf07f1d&wsABSTime=1797844951
@@ -1901,6 +2081,10 @@ https://live1.quickscoreboardz.com/live/channel46.flv?wsSecret=2e8b438959f8d71a0
 #EXTINF:0,08:00 22/12 SAN ANTONIO SPURS VS MILWAUKEE BUCKS - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel48.flv?wsSecret=563268fe12b37029ca81fe3fbbdbb31b&wsABSTime=1797845012
+
+#EXTINF:0,08:00 22/12 - - SAN ANTONIO SPURS VS MILWAUKEE BUCKS - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel48.flv?wsSecret=2c5b54b9616189859daf6971b74bcfa2&wsABSTime=1797859490
 
 #EXTINF:0,09:45 22/12 Famalicao vs FC Porto | Bong da | Primeira Liga | BLV BLV Xoi Gac | FLV
 #EXTGRP:FLV
@@ -2425,6 +2609,10 @@ https://live1.quickscoreboardz.com/live/channel41.flv?wsSecret=ffe136a14003b8373
 #EXTINF:0,02:30 07/01 NU LKS LODZ VS NU WROCLAW - HD 1
 #EXTGRP:XL-FLV
 https://live1.quickscoreboardz.com/live/channel83.flv?wsSecret=495601f3e96de776a98d41e2b4322c1c&wsABSTime=1797844971
+
+#EXTINF:0,02:30 07/01 - - NU LKS LODZ VS NU WROCLAW - HD 1 | FPT
+#EXTGRP:FLV
+https://live1.zelvarmediatransit.com/live/channel83.flv?wsSecret=dc72fd705fe4e94ada479773fa402060&wsABSTime=1797859439
 
 #EXTINF:0,FPT Play 1 - Chuoi The thao va Giai tri
 #EXTGRP:Su kien FPT Play
