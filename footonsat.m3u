@@ -1,13 +1,877 @@
 #EXTM3U
-# Updated : 2026-12-24 06:46 ICT
-# Total links   : 1
+# Updated : 2026-12-24 21:56 ICT
+# Total links   : 145
 # Total matches : 5
 # Lịch FootOnSat: giờ Việt Nam (UTC+7), hôm nay và 2 ngày kế tiếp.
 # Dữ liệu lịch/kênh lấy từ JSON FootOnSat; link xem được map từ các M3U tham chiếu.
 # Không sinh link no-signal; kênh không match được link thật sẽ bị bỏ qua.
 
-#EXTINF:-1 tvg-id="17271" tvg-logo="https://go4.pw/UK/premiersports.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",UK - PREMIER SPORTS 1 HD
+#EXTINF:-1 tvg-id="1749221" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/4K.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",4k| V SPORT UHD/4K
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
-#EXTVLCOPT:http-cookie=mac=00:1A:79:6D:64:87; stb_lang=en; timezone=GMT
-#EXTVLCOPT:http-header=Authorization: Bearer 592F66377A5B72C40A79B47A3DA0EE3C
-http://ktkguru.com:80/06DD463C8236519/f2ypvVoSFB/17271
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1749221&extension=ts&play_token=SxEJZElvo7
+
+#EXTINF:-1 tvg-id="926449" tvg-logo="http://picons.cmshulk.com/picons/926449.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",ARG| TNT SPORTS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=926449&extension=ts&play_token=CXK1j78GdQ
+
+#EXTINF:-1 tvg-id="79314" tvg-logo="http://picons.cmshulk.com/picons/79314.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",CHL| TNT SPORT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=79314&extension=ts&play_token=V2liaujxoZ
+
+#EXTINF:-1 tvg-id="79313" tvg-logo="http://picons.cmshulk.com/picons/79313.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",CHL| TNT SPORT HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=79313&extension=ts&play_token=qEEIGGhFek
+
+#EXTINF:-1 tvg-id="1788449" tvg-logo="http://103.176.90.154/picons/logos/CANADA/USANETWORK.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",CND| USA NETWORK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1788449&extension=ts&play_token=k2lmpyF6h8
+
+#EXTINF:-1 tvg-id="2145360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="19:30 26/12 | Aston Villa vs Leeds United",End | Conaree FC vs. Dieppe Bay Eagles | Premier League - St. Kitts and Nevis | 2026-09-12 | 00:00 (GMT) | 8K EXCLUSIVE | ES: DAZN PPV 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2145360&extension=ts&play_token=MoVUZ3utLQ
+
+#EXTINF:-1 tvg-id="226921" tvg-logo="http://picons.cmshulk.com/picons/226921.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",EST| SETANTA SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=226921&extension=ts&play_token=pCHatMdX0t
+
+#EXTINF:-1 tvg-id="1972960" tvg-logo="http://103.176.90.154/picons/logos/SPAIN/1972960.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",ES| DAZN LA LIGA 1 HD ᴿᴬᵂ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1972960&extension=ts&play_token=mdRKEJc2Jm
+
+#EXTINF:-1 tvg-id="1387650" tvg-logo="http://103.176.90.154/picons/logos/PPV/EFL.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",GB-DAZN 4 HD (D): Esports World Cup Daily Roundup _ Week 5: Aug. 1| Thu 01 Aug 13:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1387650&extension=ts&play_token=p6tf8Wx5pd
+
+#EXTINF:-1 tvg-id="37697" tvg-logo="http://picons.cmshulk.com/picons/37697.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",ISR| SPORT 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37697&extension=ts&play_token=Ph5VHIZClp
+
+#EXTINF:-1 tvg-id="37696" tvg-logo="http://picons.cmshulk.com/picons/37696.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",ISR| SPORT 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37696&extension=ts&play_token=NjEnf5tCGV
+
+#EXTINF:-1 tvg-id="37695" tvg-logo="http://picons.cmshulk.com/picons/37695.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",ISR| SPORT 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37695&extension=ts&play_token=F8A0r9o3s8
+
+#EXTINF:-1 tvg-id="1903783" tvg-logo="http://194.213.3.5:80/images/ggtB_VZCb2ENvYZR6uzodsfIA6Ab2ElGbOLbpsgwrZBLDofSRxwhZvflX9b-AMaRMRVL-7j8bNqDafxBwbEgvn6Gm0wVk3QxRihUfjzcbky6PUQ8A2jFRAZ5tO90bELVaQ731jJf_vCIGHbzjTg4Vsa2I2EEnrejSbGf4jJo8bE.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",MY| BEIN SPORTS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1903783&extension=ts&play_token=XI0g7dZ2Mj
+
+#EXTINF:-1 tvg-id="2136149" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",Premier League+ 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136149&extension=ts&play_token=3tR38Y2bby
+
+#EXTINF:-1 tvg-id="2136140" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",Premier League+ 10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136140&extension=ts&play_token=S7n7IMuOzy
+
+#EXTINF:-1 tvg-id="2136148" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",Premier League+ 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136148&extension=ts&play_token=V5znDwHlD6
+
+#EXTINF:-1 tvg-id="107436" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV1.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",PT| SPORT TV 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107436&extension=ts&play_token=I8O0Wthof4
+
+#EXTINF:-1 tvg-id="118447" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV1.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",PT| SPORT TV 1 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118447&extension=ts&play_token=GKe12xtwd8
+
+#EXTINF:-1 tvg-id="107435" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",PT| SPORT TV 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107435&extension=ts&play_token=Aok3rGWI1H
+
+#EXTINF:-1 tvg-id="118446" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",PT| SPORT TV 2 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118446&extension=ts&play_token=1wVOlgJw5t
+
+#EXTINF:-1 tvg-id="107434" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",PT| SPORT TV 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107434&extension=ts&play_token=onTUJFpGDF
+
+#EXTINF:-1 tvg-id="118445" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",PT| SPORT TV 3 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118445&extension=ts&play_token=MxHbhF0ewq
+
+#EXTINF:-1 tvg-id="941569" tvg-logo="http://picons.cmshulk.com/picons/941569.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",SG| BEIN SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=941569&extension=ts&play_token=ce19uvnc0k
+
+#EXTINF:-1 tvg-id="1373136" tvg-logo="http://103.176.90.118/picons/logos/logos/A-SPORTS.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",SPT| A - SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1373136&extension=ts&play_token=XQH78cWZmK
+
+#EXTINF:-1 tvg-id="1379231" tvg-logo="http://103.176.90.118/picons/logos/UK/HUB-PREMIER1.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",SPT| HUB PREMIER 1 HD (LIVE)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1379231&extension=ts&play_token=kdoRJlJKg2
+
+#EXTINF:-1 tvg-id="73380" tvg-logo="http://103.176.90.118/picons/logos/logos/SETANTA-SPORTS.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",SPT| SETANTA SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=73380&extension=ts&play_token=IILbxNe8eh
+
+#EXTINF:-1 tvg-id="1316788" tvg-logo="http://103.176.90.118/picons/logos/logos/TNT-SPORTS-1.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",SPT| TNT SPORTS 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1316788&extension=ts&play_token=jYd4BfAZgS
+
+#EXTINF:-1 tvg-id="1032529" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/HUBPREMIER1.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",UK| HUB PREMIER 1 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1032529&extension=ts&play_token=1VgT5JoXNp
+
+#EXTINF:-1 tvg-id="1032520" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/HUBPREMIER10.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",UK| HUB PREMIER 10 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1032520&extension=ts&play_token=ciSW4Sgkv7
+
+#EXTINF:-1 tvg-id="30567" tvg-logo="http://103.176.90.92/images/30567.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",UK| TNT SPORTS 1 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=30567&extension=ts&play_token=dfTCDRfvSA
+
+#EXTINF:-1 tvg-id="79486" tvg-logo="http://103.176.90.92/images/79486.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",UK| TNT SPORTS 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=79486&extension=ts&play_token=Xw3UHyeGjr
+
+#EXTINF:-1 tvg-id="105312" tvg-logo="http://103.176.90.154/picons/logos/USANEW/USANETWORK.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",USA| USA NETWORK HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=105312&extension=ts&play_token=GfNmNNxwbI
+
+#EXTINF:-1 tvg-id="73323" tvg-logo="http://103.176.90.154/picons/logos/USANEW/USANETWORK.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",USA| USA NETWORK HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=73323&extension=ts&play_token=kd0Mw0Cn2S
+
+#EXTINF:-1 tvg-id="1919519" tvg-logo="http://103.176.90.154/picons/logos/logos/1919519.png" group-title="19:30 26/12 | Aston Villa vs Leeds United",VD| PREMIER LEAGUE TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1919519&extension=ts&play_token=8Q5Z6f7gAA
+
+#EXTINF:-1 tvg-id="1749221" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/4K.png" group-title="22:00 26/12 | Everton vs Sunderland",4k| V SPORT UHD/4K
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1749221&extension=ts&play_token=SxEJZElvo7
+
+#EXTINF:-1 tvg-id="1788449" tvg-logo="http://103.176.90.154/picons/logos/CANADA/USANETWORK.png" group-title="22:00 26/12 | Everton vs Sunderland",CND| USA NETWORK
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1788449&extension=ts&play_token=k2lmpyF6h8
+
+#EXTINF:-1 tvg-id="226921" tvg-logo="http://picons.cmshulk.com/picons/226921.png" group-title="22:00 26/12 | Everton vs Sunderland",EST| SETANTA SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=226921&extension=ts&play_token=pCHatMdX0t
+
+#EXTINF:-1 tvg-id="2074434" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN-LALIGA.png" group-title="22:00 26/12 | Everton vs Sunderland",ES| DAZN LA LIGA 4 ᴴᴰ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2074434&extension=ts&play_token=rrmjunycMv
+
+#EXTINF:-1 tvg-id="2074437" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN-LALIGA.png" group-title="22:00 26/12 | Everton vs Sunderland",ES| DAZN LA LIGA 4 ᵁᴴᴰ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2074437&extension=ts&play_token=KK4M9ux0VF
+
+#EXTINF:-1 tvg-id="1387650" tvg-logo="http://103.176.90.154/picons/logos/PPV/EFL.png" group-title="22:00 26/12 | Everton vs Sunderland",GB-DAZN 4 HD (D): Esports World Cup Daily Roundup _ Week 5: Aug. 1| Thu 01 Aug 13:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1387650&extension=ts&play_token=p6tf8Wx5pd
+
+#EXTINF:-1 tvg-id="37697" tvg-logo="http://picons.cmshulk.com/picons/37697.png" group-title="22:00 26/12 | Everton vs Sunderland",ISR| SPORT 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37697&extension=ts&play_token=Ph5VHIZClp
+
+#EXTINF:-1 tvg-id="37696" tvg-logo="http://picons.cmshulk.com/picons/37696.png" group-title="22:00 26/12 | Everton vs Sunderland",ISR| SPORT 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37696&extension=ts&play_token=NjEnf5tCGV
+
+#EXTINF:-1 tvg-id="37695" tvg-logo="http://picons.cmshulk.com/picons/37695.png" group-title="22:00 26/12 | Everton vs Sunderland",ISR| SPORT 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37695&extension=ts&play_token=F8A0r9o3s8
+
+#EXTINF:-1 tvg-id="37694" tvg-logo="http://picons.cmshulk.com/picons/37694.png" group-title="22:00 26/12 | Everton vs Sunderland",ISR| SPORT 4 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37694&extension=ts&play_token=BoO6BWqk3O
+
+#EXTINF:-1 tvg-id="1903783" tvg-logo="http://194.213.3.5:80/images/ggtB_VZCb2ENvYZR6uzodsfIA6Ab2ElGbOLbpsgwrZBLDofSRxwhZvflX9b-AMaRMRVL-7j8bNqDafxBwbEgvn6Gm0wVk3QxRihUfjzcbky6PUQ8A2jFRAZ5tO90bELVaQ731jJf_vCIGHbzjTg4Vsa2I2EEnrejSbGf4jJo8bE.png" group-title="22:00 26/12 | Everton vs Sunderland",MY| BEIN SPORTS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1903783&extension=ts&play_token=XI0g7dZ2Mj
+
+#EXTINF:-1 tvg-id="2136149" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Everton vs Sunderland",Premier League+ 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136149&extension=ts&play_token=3tR38Y2bby
+
+#EXTINF:-1 tvg-id="2136140" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Everton vs Sunderland",Premier League+ 10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136140&extension=ts&play_token=S7n7IMuOzy
+
+#EXTINF:-1 tvg-id="2136148" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Everton vs Sunderland",Premier League+ 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136148&extension=ts&play_token=V5znDwHlD6
+
+#EXTINF:-1 tvg-id="107436" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV1.png" group-title="22:00 26/12 | Everton vs Sunderland",PT| SPORT TV 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107436&extension=ts&play_token=I8O0Wthof4
+
+#EXTINF:-1 tvg-id="118447" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV1.png" group-title="22:00 26/12 | Everton vs Sunderland",PT| SPORT TV 1 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118447&extension=ts&play_token=GKe12xtwd8
+
+#EXTINF:-1 tvg-id="107435" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="22:00 26/12 | Everton vs Sunderland",PT| SPORT TV 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107435&extension=ts&play_token=Aok3rGWI1H
+
+#EXTINF:-1 tvg-id="118446" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="22:00 26/12 | Everton vs Sunderland",PT| SPORT TV 2 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118446&extension=ts&play_token=1wVOlgJw5t
+
+#EXTINF:-1 tvg-id="107434" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="22:00 26/12 | Everton vs Sunderland",PT| SPORT TV 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107434&extension=ts&play_token=onTUJFpGDF
+
+#EXTINF:-1 tvg-id="118445" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="22:00 26/12 | Everton vs Sunderland",PT| SPORT TV 3 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118445&extension=ts&play_token=MxHbhF0ewq
+
+#EXTINF:-1 tvg-id="107433" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV4.png" group-title="22:00 26/12 | Everton vs Sunderland",PT| SPORT TV 4 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107433&extension=ts&play_token=NIly3wyMQK
+
+#EXTINF:-1 tvg-id="712739" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV6.png" group-title="22:00 26/12 | Everton vs Sunderland",PT| SPORT TV 6 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=712739&extension=ts&play_token=I24uGXoULM
+
+#EXTINF:-1 tvg-id="941569" tvg-logo="http://picons.cmshulk.com/picons/941569.png" group-title="22:00 26/12 | Everton vs Sunderland",SG| BEIN SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=941569&extension=ts&play_token=ce19uvnc0k
+
+#EXTINF:-1 tvg-id="1373136" tvg-logo="http://103.176.90.118/picons/logos/logos/A-SPORTS.png" group-title="22:00 26/12 | Everton vs Sunderland",SPT| A - SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1373136&extension=ts&play_token=XQH78cWZmK
+
+#EXTINF:-1 tvg-id="73380" tvg-logo="http://103.176.90.118/picons/logos/logos/SETANTA-SPORTS.png" group-title="22:00 26/12 | Everton vs Sunderland",SPT| SETANTA SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=73380&extension=ts&play_token=IILbxNe8eh
+
+#EXTINF:-1 tvg-id="1032526" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/HUBPREMIER4.png" group-title="22:00 26/12 | Everton vs Sunderland",UK| HUB PREMIER 4 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1032526&extension=ts&play_token=18r5shHumL
+
+#EXTINF:-1 tvg-id="105312" tvg-logo="http://103.176.90.154/picons/logos/USANEW/USANETWORK.png" group-title="22:00 26/12 | Everton vs Sunderland",USA| USA NETWORK HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=105312&extension=ts&play_token=GfNmNNxwbI
+
+#EXTINF:-1 tvg-id="73323" tvg-logo="http://103.176.90.154/picons/logos/USANEW/USANETWORK.png" group-title="22:00 26/12 | Everton vs Sunderland",USA| USA NETWORK HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=73323&extension=ts&play_token=kd0Mw0Cn2S
+
+#EXTINF:-1 tvg-id="1919519" tvg-logo="http://103.176.90.154/picons/logos/logos/1919519.png" group-title="22:00 26/12 | Everton vs Sunderland",VD| PREMIER LEAGUE TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1919519&extension=ts&play_token=8Q5Z6f7gAA
+
+#EXTINF:-1 tvg-id="1749221" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/4K.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",4k| V SPORT UHD/4K
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1749221&extension=ts&play_token=SxEJZElvo7
+
+#EXTINF:-1 tvg-id="2145360" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12983.png?ver=89182" group-title="22:00 26/12 | Fulham vs Brighton H.A.",End | Conaree FC vs. Dieppe Bay Eagles | Premier League - St. Kitts and Nevis | 2026-09-12 | 00:00 (GMT) | 8K EXCLUSIVE | ES: DAZN PPV 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2145360&extension=ts&play_token=MoVUZ3utLQ
+
+#EXTINF:-1 tvg-id="226921" tvg-logo="http://picons.cmshulk.com/picons/226921.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",EST| SETANTA SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=226921&extension=ts&play_token=pCHatMdX0t
+
+#EXTINF:-1 tvg-id="1972960" tvg-logo="http://103.176.90.154/picons/logos/SPAIN/1972960.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",ES| DAZN LA LIGA 1 HD ᴿᴬᵂ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1972960&extension=ts&play_token=mdRKEJc2Jm
+
+#EXTINF:-1 tvg-id="1387650" tvg-logo="http://103.176.90.154/picons/logos/PPV/EFL.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",GB-DAZN 4 HD (D): Esports World Cup Daily Roundup _ Week 5: Aug. 1| Thu 01 Aug 13:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1387650&extension=ts&play_token=p6tf8Wx5pd
+
+#EXTINF:-1 tvg-id="37697" tvg-logo="http://picons.cmshulk.com/picons/37697.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",ISR| SPORT 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37697&extension=ts&play_token=Ph5VHIZClp
+
+#EXTINF:-1 tvg-id="37696" tvg-logo="http://picons.cmshulk.com/picons/37696.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",ISR| SPORT 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37696&extension=ts&play_token=NjEnf5tCGV
+
+#EXTINF:-1 tvg-id="37695" tvg-logo="http://picons.cmshulk.com/picons/37695.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",ISR| SPORT 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37695&extension=ts&play_token=F8A0r9o3s8
+
+#EXTINF:-1 tvg-id="37691" tvg-logo="http://picons.cmshulk.com/picons/37691.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",ISR| SPORT 5 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37691&extension=ts&play_token=w1fuxEiyzm
+
+#EXTINF:-1 tvg-id="37690" tvg-logo="http://picons.cmshulk.com/picons/37690.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",ISR| SPORT LIVE 5 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37690&extension=ts&play_token=arYzx82GTm
+
+#EXTINF:-1 tvg-id="1903783" tvg-logo="http://194.213.3.5:80/images/ggtB_VZCb2ENvYZR6uzodsfIA6Ab2ElGbOLbpsgwrZBLDofSRxwhZvflX9b-AMaRMRVL-7j8bNqDafxBwbEgvn6Gm0wVk3QxRihUfjzcbky6PUQ8A2jFRAZ5tO90bELVaQ731jJf_vCIGHbzjTg4Vsa2I2EEnrejSbGf4jJo8bE.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",MY| BEIN SPORTS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1903783&extension=ts&play_token=XI0g7dZ2Mj
+
+#EXTINF:-1 tvg-id="2136149" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",Premier League+ 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136149&extension=ts&play_token=3tR38Y2bby
+
+#EXTINF:-1 tvg-id="2136140" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",Premier League+ 10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136140&extension=ts&play_token=S7n7IMuOzy
+
+#EXTINF:-1 tvg-id="2136148" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",Premier League+ 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136148&extension=ts&play_token=V5znDwHlD6
+
+#EXTINF:-1 tvg-id="107436" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV1.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",PT| SPORT TV 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107436&extension=ts&play_token=I8O0Wthof4
+
+#EXTINF:-1 tvg-id="107435" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",PT| SPORT TV 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107435&extension=ts&play_token=Aok3rGWI1H
+
+#EXTINF:-1 tvg-id="118446" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",PT| SPORT TV 2 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118446&extension=ts&play_token=1wVOlgJw5t
+
+#EXTINF:-1 tvg-id="107434" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",PT| SPORT TV 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107434&extension=ts&play_token=onTUJFpGDF
+
+#EXTINF:-1 tvg-id="118445" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",PT| SPORT TV 3 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118445&extension=ts&play_token=MxHbhF0ewq
+
+#EXTINF:-1 tvg-id="1809290" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV5.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",PT| SPORT TV 5 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1809290&extension=ts&play_token=dWXu7vkBLt
+
+#EXTINF:-1 tvg-id="1613387" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV7.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",PT| SPORT TV 7 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1613387&extension=ts&play_token=GHb9C1lKrE
+
+#EXTINF:-1 tvg-id="941569" tvg-logo="http://picons.cmshulk.com/picons/941569.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",SG| BEIN SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=941569&extension=ts&play_token=ce19uvnc0k
+
+#EXTINF:-1 tvg-id="1373136" tvg-logo="http://103.176.90.118/picons/logos/logos/A-SPORTS.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",SPT| A - SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1373136&extension=ts&play_token=XQH78cWZmK
+
+#EXTINF:-1 tvg-id="1379232" tvg-logo="http://103.176.90.118/picons/logos/UK/HUB-PREMIER2.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",SPT| HUB PREMIER 2 HD (LIVE)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1379232&extension=ts&play_token=kDohmqlRH0
+
+#EXTINF:-1 tvg-id="90920" tvg-logo="http://103.176.90.118/picons/logos/logos/NBC-SPORTS.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",SPT| NBC SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=90920&extension=ts&play_token=zs6BQnpcLJ
+
+#EXTINF:-1 tvg-id="73380" tvg-logo="http://103.176.90.118/picons/logos/logos/SETANTA-SPORTS.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",SPT| SETANTA SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=73380&extension=ts&play_token=IILbxNe8eh
+
+#EXTINF:-1 tvg-id="1032528" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/HUBPREMIER2.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",UK| HUB PREMIER 2 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1032528&extension=ts&play_token=ktoDzM5VKZ
+
+#EXTINF:-1 tvg-id="1032518" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/HUBPREMIER2.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",UK| HUB PREMIER 2 UHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1032518&extension=ts&play_token=IgXHFuLfAI
+
+#EXTINF:-1 tvg-id="1919519" tvg-logo="http://103.176.90.154/picons/logos/logos/1919519.png" group-title="22:00 26/12 | Fulham vs Brighton H.A.",VD| PREMIER LEAGUE TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1919519&extension=ts&play_token=8Q5Z6f7gAA
+
+#EXTINF:-1 tvg-id="1749221" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/4K.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",4k| V SPORT UHD/4K
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1749221&extension=ts&play_token=SxEJZElvo7
+
+#EXTINF:-1 tvg-id="2074435" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN-LALIGA.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",ES| DAZN LA LIGA 3 ᴴᴰ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2074435&extension=ts&play_token=RXGo5qabkS
+
+#EXTINF:-1 tvg-id="2074438" tvg-logo="http://103.176.90.154/picons/logos/PPV/DAZN-LALIGA.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",ES| DAZN LA LIGA 3 ᵁᴴᴰ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2074438&extension=ts&play_token=JgjB95Bhfq
+
+#EXTINF:-1 tvg-id="1387666" tvg-logo="http://103.176.90.154/picons/logos/PPV/EFL.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",GB-DAZN 20 HD (D): Esports World Cup Daily Roundup _ Week 5: Aug. 3| Sat 03 Aug 13:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1387666&extension=ts&play_token=utoc2a2fmb
+
+#EXTINF:-1 tvg-id="37696" tvg-logo="http://picons.cmshulk.com/picons/37696.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",ISR| SPORT 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37696&extension=ts&play_token=NjEnf5tCGV
+
+#EXTINF:-1 tvg-id="37695" tvg-logo="http://picons.cmshulk.com/picons/37695.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",ISR| SPORT 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37695&extension=ts&play_token=F8A0r9o3s8
+
+#EXTINF:-1 tvg-id="37694" tvg-logo="http://picons.cmshulk.com/picons/37694.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",ISR| SPORT 4 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37694&extension=ts&play_token=BoO6BWqk3O
+
+#EXTINF:-1 tvg-id="37691" tvg-logo="http://picons.cmshulk.com/picons/37691.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",ISR| SPORT 5 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37691&extension=ts&play_token=w1fuxEiyzm
+
+#EXTINF:-1 tvg-id="37690" tvg-logo="http://picons.cmshulk.com/picons/37690.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",ISR| SPORT LIVE 5 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37690&extension=ts&play_token=arYzx82GTm
+
+#EXTINF:-1 tvg-id="1903783" tvg-logo="http://194.213.3.5:80/images/ggtB_VZCb2ENvYZR6uzodsfIA6Ab2ElGbOLbpsgwrZBLDofSRxwhZvflX9b-AMaRMRVL-7j8bNqDafxBwbEgvn6Gm0wVk3QxRihUfjzcbky6PUQ8A2jFRAZ5tO90bELVaQ731jJf_vCIGHbzjTg4Vsa2I2EEnrejSbGf4jJo8bE.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",MY| BEIN SPORTS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1903783&extension=ts&play_token=XI0g7dZ2Mj
+
+#EXTINF:-1 tvg-id="2136149" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",Premier League+ 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136149&extension=ts&play_token=3tR38Y2bby
+
+#EXTINF:-1 tvg-id="2136140" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",Premier League+ 10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136140&extension=ts&play_token=S7n7IMuOzy
+
+#EXTINF:-1 tvg-id="2136148" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",Premier League+ 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136148&extension=ts&play_token=V5znDwHlD6
+
+#EXTINF:-1 tvg-id="107435" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",PT| SPORT TV 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107435&extension=ts&play_token=Aok3rGWI1H
+
+#EXTINF:-1 tvg-id="118446" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",PT| SPORT TV 2 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118446&extension=ts&play_token=1wVOlgJw5t
+
+#EXTINF:-1 tvg-id="107434" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",PT| SPORT TV 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107434&extension=ts&play_token=onTUJFpGDF
+
+#EXTINF:-1 tvg-id="118445" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",PT| SPORT TV 3 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118445&extension=ts&play_token=MxHbhF0ewq
+
+#EXTINF:-1 tvg-id="107433" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV4.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",PT| SPORT TV 4 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107433&extension=ts&play_token=NIly3wyMQK
+
+#EXTINF:-1 tvg-id="1809290" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV5.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",PT| SPORT TV 5 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1809290&extension=ts&play_token=dWXu7vkBLt
+
+#EXTINF:-1 tvg-id="941569" tvg-logo="http://picons.cmshulk.com/picons/941569.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",SG| BEIN SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=941569&extension=ts&play_token=ce19uvnc0k
+
+#EXTINF:-1 tvg-id="1373136" tvg-logo="http://103.176.90.118/picons/logos/logos/A-SPORTS.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",SPT| A - SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1373136&extension=ts&play_token=XQH78cWZmK
+
+#EXTINF:-1 tvg-id="1379233" tvg-logo="http://103.176.90.118/picons/logos/UK/HUB-PREMIER4.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",SPT| HUB PREMIER 3 HD (LIVE)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1379233&extension=ts&play_token=h8bEIjeGLy
+
+#EXTINF:-1 tvg-id="90920" tvg-logo="http://103.176.90.118/picons/logos/logos/NBC-SPORTS.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",SPT| NBC SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=90920&extension=ts&play_token=zs6BQnpcLJ
+
+#EXTINF:-1 tvg-id="1032527" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/HUBPREMIER3.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",UK| HUB PREMIER 3 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1032527&extension=ts&play_token=nzNgcq3It3
+
+#EXTINF:-1 tvg-id="1919519" tvg-logo="http://103.176.90.154/picons/logos/logos/1919519.png" group-title="22:00 26/12 | Ipswich Town vs Brentford",VD| PREMIER LEAGUE TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1919519&extension=ts&play_token=8Q5Z6f7gAA
+
+#EXTINF:-1 tvg-id="1749221" tvg-logo="http://103.176.90.154/picons/logos/LOGOSNEW/4K.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",4k| V SPORT UHD/4K
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1749221&extension=ts&play_token=SxEJZElvo7
+
+#EXTINF:-1 tvg-id="226921" tvg-logo="http://picons.cmshulk.com/picons/226921.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",EST| SETANTA SPORTS FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=226921&extension=ts&play_token=pCHatMdX0t
+
+#EXTINF:-1 tvg-id="1387659" tvg-logo="http://103.176.90.154/picons/logos/PPV/EFL.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",GB-DAZN 13 HD (D): Esports World Cup Daily Roundup _ Week 5: Aug. 2| Fri 02 Aug 13:00
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1387659&extension=ts&play_token=leDeDlo5Cb
+
+#EXTINF:-1 tvg-id="993130" tvg-logo="http://103.176.90.95/images/993130.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",IR| PREMIER SPORTS 1 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=993130&extension=ts&play_token=ck1ucapE8Y
+
+#EXTINF:-1 tvg-id="37697" tvg-logo="http://picons.cmshulk.com/picons/37697.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",ISR| SPORT 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37697&extension=ts&play_token=Ph5VHIZClp
+
+#EXTINF:-1 tvg-id="37696" tvg-logo="http://picons.cmshulk.com/picons/37696.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",ISR| SPORT 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37696&extension=ts&play_token=NjEnf5tCGV
+
+#EXTINF:-1 tvg-id="37695" tvg-logo="http://picons.cmshulk.com/picons/37695.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",ISR| SPORT 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=37695&extension=ts&play_token=F8A0r9o3s8
+
+#EXTINF:-1 tvg-id="1903783" tvg-logo="http://194.213.3.5:80/images/ggtB_VZCb2ENvYZR6uzodsfIA6Ab2ElGbOLbpsgwrZBLDofSRxwhZvflX9b-AMaRMRVL-7j8bNqDafxBwbEgvn6Gm0wVk3QxRihUfjzcbky6PUQ8A2jFRAZ5tO90bELVaQ731jJf_vCIGHbzjTg4Vsa2I2EEnrejSbGf4jJo8bE.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",MY| BEIN SPORTS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1903783&extension=ts&play_token=XI0g7dZ2Mj
+
+#EXTINF:-1 tvg-id="2136149" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",Premier League+ 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136149&extension=ts&play_token=3tR38Y2bby
+
+#EXTINF:-1 tvg-id="2136140" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",Premier League+ 10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136140&extension=ts&play_token=S7n7IMuOzy
+
+#EXTINF:-1 tvg-id="2136148" tvg-logo="http://103.176.90.154/picons/logos/PPV/PremierLeague.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",Premier League+ 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=2136148&extension=ts&play_token=V5znDwHlD6
+
+#EXTINF:-1 tvg-id="107436" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV1.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",PT| SPORT TV 1 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107436&extension=ts&play_token=I8O0Wthof4
+
+#EXTINF:-1 tvg-id="118447" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV1.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",PT| SPORT TV 1 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118447&extension=ts&play_token=GKe12xtwd8
+
+#EXTINF:-1 tvg-id="107435" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",PT| SPORT TV 2 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107435&extension=ts&play_token=Aok3rGWI1H
+
+#EXTINF:-1 tvg-id="118446" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV2.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",PT| SPORT TV 2 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118446&extension=ts&play_token=1wVOlgJw5t
+
+#EXTINF:-1 tvg-id="107434" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",PT| SPORT TV 3 HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=107434&extension=ts&play_token=onTUJFpGDF
+
+#EXTINF:-1 tvg-id="118445" tvg-logo="http://103.176.90.154/picons/logos/PORTUGANEW/SPORTTV3.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",PT| SPORT TV 3 HEVC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=118445&extension=ts&play_token=MxHbhF0ewq
+
+#EXTINF:-1 tvg-id="941569" tvg-logo="http://picons.cmshulk.com/picons/941569.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",SG| BEIN SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=941569&extension=ts&play_token=ce19uvnc0k
+
+#EXTINF:-1 tvg-id="1373136" tvg-logo="http://103.176.90.118/picons/logos/logos/A-SPORTS.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",SPT| A - SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1373136&extension=ts&play_token=XQH78cWZmK
+
+#EXTINF:-1 tvg-id="1379231" tvg-logo="http://103.176.90.118/picons/logos/UK/HUB-PREMIER1.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",SPT| HUB PREMIER 1 HD (LIVE)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1379231&extension=ts&play_token=kdoRJlJKg2
+
+#EXTINF:-1 tvg-id="90920" tvg-logo="http://103.176.90.118/picons/logos/logos/NBC-SPORTS.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",SPT| NBC SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=90920&extension=ts&play_token=zs6BQnpcLJ
+
+#EXTINF:-1 tvg-id="73380" tvg-logo="http://103.176.90.118/picons/logos/logos/SETANTA-SPORTS.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",SPT| SETANTA SPORTS HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=73380&extension=ts&play_token=IILbxNe8eh
+
+#EXTINF:-1 tvg-id="1032529" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/HUBPREMIER1.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",UK| HUB PREMIER 1 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1032529&extension=ts&play_token=1VgT5JoXNp
+
+#EXTINF:-1 tvg-id="1032520" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/HUBPREMIER10.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",UK| HUB PREMIER 10 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1032520&extension=ts&play_token=ciSW4Sgkv7
+
+#EXTINF:-1 tvg-id="1032525" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/HUBPREMIER5.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",UK| HUB PREMIER 5 FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1032525&extension=ts&play_token=fwmsznlEYE
+
+#EXTINF:-1 tvg-id="1458647" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/PREMIERSPORTS1.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",UK| PREMIER SPORTS 1 IRELAND HEVC FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1458647&extension=ts&play_token=Takf6xNUUq
+
+#EXTINF:-1 tvg-id="1458642" tvg-logo="http://103.176.90.154/picons/logos/UKNEW/PREMIERSPORTS1.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",UK| PREMIER SPORTS 1 IRELAND HEVC HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1458642&extension=ts&play_token=leRjWR1mFf
+
+#EXTINF:-1 tvg-id="1919519" tvg-logo="http://103.176.90.154/picons/logos/logos/1919519.png" group-title="22:00 26/12 | Tottenham Hotspur vs Bournemouth",VD| PREMIER LEAGUE TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3
+#EXTVLCOPT:http-cookie=mac=00:1A:79:54:7F:EE; stb_lang=en; timezone=GMT
+#EXTVLCOPT:http-header=Authorization: Bearer 373C4D06ABE202CEED04D2E1DDBA3531
+http://line.glantv.com:80/play/live.php?mac=00:1A:79:54:7F:EE&stream=1919519&extension=ts&play_token=8Q5Z6f7gAA
