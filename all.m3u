@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-24 22:59 ICT
-# Total   : 337
+# Updated : 2026-12-24 23:32 ICT
+# Total   : 338
 
 #EXTINF:-1 tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
@@ -1003,11 +1003,6 @@ https://lilive1.eu.cc/hls/maya-a97c5961afb0363f40231457.m3u8
 #EXTINF:-1 tvg-logo="https://img.thesports.com/football/team/acd13ba5d6eeda01d5c5a72b8213d9f2.png" group-title="BiaomTV",03:30 25/12 [ - ] Molynes United vs Chapelton [Jamaica Premier League] [HLS]
 https://lilive1.eu.cc/hls/maya-88bb9a90d6628463ae86c1c1.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmJffAZ4wxw_z1-q8Jt2Tq9Fna5Bvc-RKMqhIMSlN74Q&s=10" group-title="NemBienTV",15:00 24/12 Nữ Thành phố Hồ Chí Minh vs Nữ Vĩnh Long
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 1 - Chuỗi Thể thao và Giải trí
 http://tv.close.vn:8122/udp/225.1.1.2:30120
 
@@ -1368,3 +1363,13 @@ https://pull.digitalcdn.net/live/7c2f3f37b7cf44da83a27641588db353/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gheowwmoep/image/small" group-title="Phá Làng TV",19:15 26/12 Hồ Chí Minh vs Bình Phước (LÝ LẦY LỘI) [geo]
 https://pull.digitalcdn.net/live/6314da76c772462fa5eea1f7744a1f85/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/fiv9SEWg-OGqQfjL1.png" group-title="NemBienTV",21:00 24/12 Goztepe vs Corum [BLV Wanda]
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/zgMpSqZg-IazMqVnP.png" group-title="NemBienTV",23:00 24/12 Trabzonspor vs Sebat Spor Kulubu
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
