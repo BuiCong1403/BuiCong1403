@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-25 23:02 ICT
-# Total   : 336
+# Updated : 2026-12-25 23:37 ICT
+# Total   : 338
 
 #EXTINF:-1 tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
@@ -1411,3 +1411,13 @@ https://pull.digitalcdn.net/live/9c24ebc91a77474bb88d937cda084122/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="Phá Làng TV",22:00 26/12 Tottenham vs AFC Bournemouth (LÝ LONG) [geo]
 https://pull.digitalcdn.net/live/d5b924b74fb748a1bd5f352c93341df9/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/8rsL4UzS-4EmGROKq.png" group-title="NemBienTV",22:45 25/12 Al Nasr vs Fanja SC
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/69vVLyFG-hInMHhg7.png" group-title="NemBienTV",23:00 25/12 Kawkab Marrakech vs FUS Rabat
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
