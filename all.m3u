@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-25 23:37 ICT
-# Total   : 338
+# Updated : 2026-12-26 00:26 ICT
+# Total   : 336
 
 #EXTINF:-1 tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
@@ -1206,10 +1206,15 @@ https://station1-global.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/play
 #EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
 https://station1-global.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/364_shabab-al-ahli.jpg" group-title="PhaoHoaTV",22:35 25/12 Shabab Al-Ahli Dubai vs Al Wahda | Bóng đá | Pro League | BLV BLV Khô Mật | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/8rsL4UzS-4EmGROKq.png" group-title="NemBienTV",22:45 25/12 Al Nasr vs Fanja SC
+#EXTVLCOPT:http-referrer=https://nembientv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
+https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/69vVLyFG-hInMHhg7.png" group-title="NemBienTV",23:00 25/12 Kawkab Marrakech vs FUS Rabat
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/444_bali-united.jpg" group-title="PhaoHoaTV",15:30 26/12 Bali United vs Persebaya | Bóng đá | Liga 1 | BLV BLV Khô Cóc | Main
 #EXTVLCOPT:http-referrer=https://xoiche.live/
@@ -1281,16 +1286,6 @@ https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
 
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/7826_al-jazira.jpg" group-title="Khandai",19:50 25/12 Al Jazira vs Al Dhafra | Bóng đá | Pro League | BLV Khầy Lương Khô | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
-
-#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/364_shabab-al-ahli.jpg" group-title="Khandai",22:35 25/12 Shabab Al-Ahli Dubai vs Al Wahda | Bóng đá | Pro League | BLV BLV Khô Mật | Main
-#EXTVLCOPT:http-referrer=https://xoiche.live/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615
-
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/444_bali-united.jpg" group-title="Khandai",15:30 26/12 Bali United vs Persebaya | Bóng đá | Liga 1 | BLV BLV Khô Cóc | Main
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -1361,11 +1356,10 @@ https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-j
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv8z3repz/image/small" group-title="Phá Làng TV",22:00 25/12 Al-Minaa SC vs Al Jolan SC (LÝ LONG) [geo]
-https://pull.digitalcdn.net/live/bca50800981a47d9a5322c51615b9f7a/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphoevor8k0/image/small" group-title="Phá Làng TV",22:35 25/12 Shabab Al Ahli vs Al-Wahda FC (LÝ LẦY LỘI) [geo]
-https://pull.digitalcdn.net/live/a627f59ac51148c3bcf9c9d7d456848a/index.m3u8
+#EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/371_al-nassr.jpg" group-title="Khandai",23:00 27/12 Al Nassr vs Al Wasl | Bóng đá | AFC Champions League Elite | BLV Khầy Lương Khô | Main
+#EXTVLCOPT:http-referrer=https://xoiche.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615
 
 #EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OQvoiZCr-KMZ7hG6b.png" group-title="Phá Làng TV",11:05 26/12 Gunma Greenwings Women vs NEC Red Rockets Women (LÝ LIỀU LĨNH) [geo]
 https://pull.digitalcdn.net/live/4aa486075b3241e7a656d3aa0164c60e/index.m3u8
@@ -1412,12 +1406,8 @@ https://pull.digitalcdn.net/live/9c24ebc91a77474bb88d937cda084122/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh90gr1ge/image/small" group-title="Phá Làng TV",22:00 26/12 Tottenham vs AFC Bournemouth (LÝ LONG) [geo]
 https://pull.digitalcdn.net/live/d5b924b74fb748a1bd5f352c93341df9/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/8rsL4UzS-4EmGROKq.png" group-title="NemBienTV",22:45 25/12 Al Nasr vs Fanja SC
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyhvv7r1ge/image/small" group-title="Phá Làng TV",23:15 26/12 Avellino vs Juve Stabia (LÝ LÈO) [geo]
+https://pull.digitalcdn.net/live/ead9432f7fe443498d70248c2eaf8a2e/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/69vVLyFG-hInMHhg7.png" group-title="NemBienTV",23:00 25/12 Kawkab Marrakech vs FUS Rabat
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small" group-title="Phá Làng TV",00:30 27/12 Hull City vs Liverpool (LÝ LA LÀNG) [geo]
+https://pull.digitalcdn.net/live/e5ec2f5ecbbf4d66aeceb3b00ca3a150/index.m3u8
