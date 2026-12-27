@@ -1,5 +1,5 @@
 #EXTM3U
-# Updated : 2026-12-27 14:48 ICT
+# Updated : 2026-12-27 16:28 ICT
 # Total   : 322
 
 #EXTINF:-1 tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp" group-title="VTV",VTV1
@@ -920,11 +920,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwNDE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnQ
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="BiaomTV",02:00 28/12 [ - ] Crystal Palace vs Arsenal [Ngoại Hạng Anh] [HLS]
 https://cdnhls.xbdbotv.live/live/MTk3MjIwNDE6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOm42aHpvdHQ0MWE4eWlvYWNwcXRpYmV0Nw/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/rgS2eBYg-2yb2tbAr.png" group-title="NemBienTV",03:00 27/12 Newcastle vs Manchester City
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_dd4ffb42455ca15d/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 1 - Chuỗi Thể thao và Giải trí
 http://tv.close.vn:8122/udp/225.1.1.2:30120
 
@@ -1297,3 +1292,8 @@ https://pull.digitalcdn.net/live/4161ee6af21f4511a49ff9ce40af534e/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlh650ryk0/image/small" group-title="Phá Làng TV",15:00 28/12 Sydney FC vs Macarthur FC (LÝ LÈO) [geo]
 https://pull.digitalcdn.net/live/560593827e7a41d8959cbc0be08db3cc/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUO_H9CxSH-zekkNSJMQfHOeLNeliY-Icduiu3ks3iULfzOP5nFzDU6lDO&s=10" group-title="NemBienTV",15:00 27/12 Hà Tĩnh vs Đồng Nai
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
