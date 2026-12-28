@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-28 09:56 ICT
-# Total   : 273
+# Updated : 2026-12-28 15:09 ICT
+# Total   : 274
 
 #EXTINF:-1 tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
@@ -1089,3 +1089,7 @@ https://station1-global.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/play
 #EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
 https://station1-global.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/21PYlyyS-Qk9roWnB.png" group-title="NemBienTV",15:00 28/12 Sydney FC vs Macarthur FC
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
