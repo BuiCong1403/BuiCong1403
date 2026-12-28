@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-29 02:05 ICT
-# Total   : 301
+# Updated : 2026-12-29 02:33 ICT
+# Total   : 303
 
 #EXTINF:-1 tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
@@ -1015,6 +1015,21 @@ https://station1-global.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/play
 #EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
 https://station1-global.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/4MDGfmFa-SOWZPYLc.png" group-title="NemBienTV",00:30 29/12 Liberec vs Ceske Budejovice
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/WjUA77Br-UqNXRsOt.png" group-title="NemBienTV",01:00 29/12 Maritimo vs Braga
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OlcT5cjl-2gs7fTQ1.png" group-title="NemBienTV",01:45 29/12 Gil Vicente vs Arouca
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://apiv3.apifootball.com/badges/585_al-ahly.jpg" group-title="PhaoHoaTV",01:00 29/12 Al Ahly vs Al Ittihad | Bóng đá | Premier League | BLV Khầy Lương Khô | Main
 #EXTVLCOPT:http-referrer=https://xoiche.live/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
@@ -1155,7 +1170,9 @@ https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhy23md7o/image/small" group-title="Phá Làng TV",01:00 29/12 Maritimo vs Sporting Braga (LÝ LONG) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhy23md7o/image/small" group-title="Phá Làng TV",01:00 29/12 Maritimo - Sporting Braga (LÝ LONG) [HD1]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.digitalcdn.net/live/f9df48243e9548bc852fe1691e82bdde/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/n54qllh25jvqvy9/image/small" group-title="Phá Làng TV",15:45 29/12 Melbourne Victory vs Wellington Phoenix (LÝ LẠNH LÙNG) [geo]
@@ -1206,17 +1223,8 @@ https://pull.digitalcdn.net/live/d679f1eb0839424a8344367806bd0d43/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/jednm9whlperyox/image/small" group-title="Phá Làng TV",03:15 30/12 Southampton vs West Ham (LÝ LẦY LỘI) [geo]
 https://pull.digitalcdn.net/live/9ed445dc9e4a4b63a98afd71dc2680a8/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/4MDGfmFa-SOWZPYLc.png" group-title="NemBienTV",00:30 29/12 Liberec vs Ceske Budejovice
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/z8yomo4hjyoq0j6/image/small" group-title="Phá Làng TV",03:45 30/12 Benfica vs SCP (LÝ LIỀU LĨNH) [geo]
+https://pull.digitalcdn.net/live/4efa886603fa47bc997b9a028cbe3222/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/WjUA77Br-UqNXRsOt.png" group-title="NemBienTV",01:00 29/12 Maritimo vs Braga
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/OlcT5cjl-2gs7fTQ1.png" group-title="NemBienTV",01:45 29/12 Gil Vicente vs Arouca
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_7e7426add844a31a/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkh3vxvqg8n/image/small" group-title="Phá Làng TV",15:40 30/12 Brisbane Roar vs Perth Glory (LÝ LẠNH LÙNG) [geo]
+https://pull.digitalcdn.net/live/681be68ccbd942649bf36a368b345c63/index.m3u8
