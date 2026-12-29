@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-29 22:29 ICT
-# Total   : 380
+# Updated : 2026-12-29 23:51 ICT
+# Total   : 381
 
 #EXTINF:-1 tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
@@ -1511,10 +1511,9 @@ https://pull.digitalcdn.net/live/6ad99dd4ef42483cb12fab1044b41111/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.digitalcdn.net/live/ed9b58e4da0f42fca782b29efeaaaa6a/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/4wyrn4h850yq86p/image/small" group-title="Phá Làng TV",22:45 29/12 Al-Ain FC vs Ajman (LÝ LẦY LỘI) [geo]
-https://pull.digitalcdn.net/live/928c24b98a054398babcbdf2f8bb5441/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h2z17q0j6/image/small" group-title="Phá Làng TV",23:00 29/12 Al Wehdat vs Al Jazeera (LÝ LÈO) [geo]
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/8yomo4h2z17q0j6/image/small" group-title="Phá Làng TV",23:00 29/12 Al Wehdat - Al Jazeera (LÝ LÈO) [HD1]
+#EXTVLCOPT:http-referrer=https://phalang.live/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://pull.digitalcdn.net/live/f6090b62821949ac87b0e18946e280db/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nholnmd7o/image/small" group-title="Phá Làng TV",01:00 30/12 Wrexham vs Blackburn Rovers (LÝ LẠNH LÙNG) [geo]
@@ -1555,3 +1554,9 @@ https://pull.digitalcdn.net/live/031e5550a15849289cad84e201c54ae8/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphoevor8k0/image/small" group-title="Phá Làng TV",19:55 30/12 Shabab Al Ahli vs Ittihad Kalba FC (LÝ LÈO ) [geo]
 https://pull.digitalcdn.net/live/80a85429e86d4c54807f019bd645b382/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv8z3repz/image/small" group-title="Phá Làng TV",20:30 30/12 Al-Minaa SC vs Al Shorta (LÝ LẠNH LÙNG) [geo]
+https://pull.digitalcdn.net/live/032e6baddf4e478584a8e85b809486d7/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv2k2repz/image/small" group-title="Phá Làng TV",21:40 30/12 Al-Adalah vs Al Zulfi (LÝ LONG) [geo]
+https://pull.digitalcdn.net/live/acda7a0c9d1545d593b4b97a7b5319a9/index.m3u8
