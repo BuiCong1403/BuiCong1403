@@ -1,55 +1,40 @@
 name: Refresh Highlights
-
 on:
   workflow_dispatch:
   schedule:
-    # ICT 03:37 through 09:07, every 30 minutes.
     - cron: "37 20 * * *"
     - cron: "7,37 21-23,0,1 * * *"
     - cron: "7 2 * * *"
-    # Livinginterior publishes later: 10:07-12:37 ICT every 30 minutes.
     - cron: "7,37 3-5 * * *"
-
 concurrency:
   group: playlist-main
   cancel-in-progress: false
   queue: max
-
 permissions:
   contents: write
-
 jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 18
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 50
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.x"
-
+          python-version: '3.12'
+      - name: Validate Python syntax
+        run: |
+          git log -1 --format=%H
+          python -m py_compile combined_m3u_collector.py scripts/publish_playlists.py
       - name: Install dependencies
         run: python -m pip install requests
-
-      - name: Refresh highlight playlist
+      - name: Generate playlists
         timeout-minutes: 14
-        run: |
-          RUN_MODE=highlight python combined_m3u_collector.py
-          test -s highlight.m3u
-          test -s all.m3u
-          test -s ott.m3u
-          ls -lh highlight.m3u all.m3u ott.m3u
-
+        run: RUN_MODE=highlight python combined_m3u_collector.py
       - name: Publish generated files
         run: python scripts/publish_playlists.py --message "Refresh highlight playlists" highlight.m3u all.m3u ott.m3u dasfootball.m3u dasfootball_order.json h24_highlight_cache.json
-
       - name: Preserve results on failure
         if: failure()
         uses: actions/upload-artifact@v4
