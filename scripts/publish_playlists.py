@@ -1,95 +1,94 @@
-"""Publish generated files; never force-push or guess conflict winners."""
+"""Publish valid generated files independently, without force pushing."""
 import argparse
+import glob
+import json
 from pathlib import Path
-import subprocess
-import sys
-import time
 import re
+import subprocess
+import time
 
 
 def git(*args, check=True):
-    return subprocess.run(["git", *args], check=check, capture_output=True, text=True, encoding="utf-8")
+    return subprocess.run(['git', *args], check=check, capture_output=True, text=True, encoding='utf-8')
 
 
-def playlist_content(text):
-    # Keep the last content-change time when only the generated header changed.
-    return "\n".join(line for line in text.splitlines()
-                     if not re.match(r"^#\s*Updated\s*:", line, re.I))
-
-
-def validate_staged_playlists():
-    paths = git("diff", "--cached", "--name-only", "-z").stdout.split("\0")
-    unchanged = []
-    for name in filter(None, paths):
-        if Path(name).suffix.lower() != ".m3u" or not Path(name).exists():
-            continue
-        before = git("show", f"HEAD:{name}", check=False)
-        if before.returncode or not before.stdout.lstrip("\ufeff\r\n ").startswith("#EXTM3U"):
-            continue
-        after = Path(name).read_text(encoding="utf-8-sig")
-        if not after.lstrip().startswith("#EXTM3U") or (
-                "#EXTINF" in before.stdout and "#EXTINF" not in after):
-            git("restore", "--staged", "--", *filter(None, paths))
-            raise RuntimeError(f"Refusing empty/invalid playlist {name}; previous remote output preserved")
-        if playlist_content(before.stdout) == playlist_content(after):
-            unchanged.append(name)
-    for name in unchanged:
-        git("restore", "--source=HEAD", "--staged", "--worktree", "--", name)
-        print(f"Unchanged channel data: {name}; retaining previous update time.")
-
-
-def publish(message, paths):
-    for state in ("rebase-merge", "rebase-apply", "MERGE_HEAD"):
-        if Path(git("rev-parse", "--git-path", state).stdout.strip()).exists():
-            raise RuntimeError("Repository already has an unfinished merge/rebase")
-    git("config", "user.name", "github-actions[bot]")
-    git("config", "user.email", "github-actions[bot]@users.noreply.github.com")
-    if git("diff", "--cached", "--name-only").stdout.strip():
-        raise RuntimeError("Unexpected staged changes; refusing to publish")
-    git("add", "--", *paths)
-    validate_staged_playlists()
-    changed = git("diff", "--cached", "--quiet", check=False)
-    if changed.returncode == 0:
-        print("No generated changes.")
-        return
-    if changed.returncode != 1:
-        raise RuntimeError(changed.stderr)
-    # Do not rebase with unstaged tracked files, even when they are not published.
-    if git("diff", "--name-only").stdout.strip():
-        raise RuntimeError("Unstaged tracked changes remain; check workflow file list")
-    git("commit", "-m", message)
-    Path("publish-failed.patch").write_text(git("format-patch", "-1", "--stdout").stdout, encoding="utf-8")
-    for attempt in range(3):
-        result = git("push", "origin", "HEAD:main", check=False)
-        if result.returncode == 0:
-            Path("publish-failed.patch").unlink(missing_ok=True)
-            print("Published generated files.")
-            return
-        print(result.stderr, file=sys.stderr)
-        git("fetch", "origin", "+refs/heads/main:refs/remotes/origin/main")
-        for _ in range(3):
-            if git("merge-base", "HEAD", "origin/main", check=False).returncode == 0:
-                break
-            if git("rev-parse", "--is-shallow-repository").stdout.strip() != "true":
-                raise RuntimeError("No common history with main")
-            git("fetch", "--deepen=100", "origin", "main")
-        else:
-            raise RuntimeError("Common history not found after bounded deepening")
-        result = git("-c", "core.editor=true", "rebase", "origin/main", check=False)
-        if result.returncode:
-            git("rebase", "--abort")
-            raise RuntimeError("Rebase failed and was aborted. Download the failed-publication artifact.\n" + result.stderr)
-        time.sleep(attempt + 1)
-    raise RuntimeError("Push failed after three attempts; generated commit is preserved")
-
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--message", required=True)
-    parser.add_argument("paths", nargs="+")
-    args = parser.parse_args()
+def valid(path):
     try:
-        publish(args.message, args.paths)
-    except (RuntimeError, subprocess.CalledProcessError) as exc:
-        print(f"::error::{exc}", file=sys.stderr)
-        sys.exit(1)
+        text = path.read_text(encoding='utf-8-sig')
+        if path.suffix.lower() == '.m3u':
+            lines = text.strip().splitlines()
+            return bool(lines and lines[0].startswith('#EXTM3U') and any(x.startswith('#EXTINF') for x in lines) and any(x.strip() and not x.lstrip().startswith('#') for x in lines))
+        if path.suffix.lower() == '.json':
+            return bool(json.loads(text))
+        return False
+    except (OSError, UnicodeError, ValueError):
+        return False
+
+
+def content(text):
+    return '\n'.join(x for x in text.splitlines() if not re.match(r'^#\s*Updated\s*:', x, re.I))
+
+
+def publish(message, patterns):
+    if git('diff', '--cached', '--name-only').stdout.strip():
+        raise RuntimeError('Unexpected staged changes')
+    for state in ('rebase-merge', 'rebase-apply', 'MERGE_HEAD'):
+        if Path(git('rev-parse', '--git-path', state).stdout.strip()).exists():
+            raise RuntimeError('Unfinished merge/rebase')
+    tracked = set(git('ls-files', '-z').stdout.split('\0'))
+    names = set()
+    for pattern in patterns:
+        names.update(glob.glob(pattern))
+        names.update(x for x in tracked if x and Path(x).match(pattern))
+    for name in sorted(names):
+        path = Path(name)
+        if not valid(path):
+            print(f'::warning::Skipping missing or invalid output: {name}')
+            if name in tracked:
+                git('restore', '--source=HEAD', '--worktree', '--', name)
+            continue
+        before = git('show', f'HEAD:{name}', check=False)
+        if path.suffix == '.m3u' and before.returncode == 0 and content(before.stdout.lstrip('\ufeff')) == content(path.read_text(encoding='utf-8-sig')):
+            git('restore', '--source=HEAD', '--worktree', '--', name)
+            continue
+        git('add', '--', name)
+    if not git('diff', '--cached', '--name-only').stdout.strip():
+        print('No valid generated changes.')
+        return
+    if git('diff', '--name-only').stdout.strip():
+        raise RuntimeError('Unstaged tracked changes remain; refusing publication')
+    git('config', 'user.name', 'github-actions[bot]')
+    git('config', 'user.email', 'github-actions[bot]@users.noreply.github.com')
+    git('commit', '-m', message)
+    patch = Path('publish-failed.patch')
+    patch.write_text(git('format-patch', '-1', '--stdout').stdout, encoding='utf-8')
+    for attempt in range(3):
+        result = git('push', 'origin', 'HEAD:main', check=False)
+        if result.returncode == 0:
+            patch.unlink(missing_ok=True)
+            print('Published generated files.')
+            return
+        print(result.stderr)
+        git('fetch', 'origin', '+refs/heads/main:refs/remotes/origin/main')
+        for _ in range(3):
+            if git('merge-base', 'HEAD', 'origin/main', check=False).returncode == 0:
+                break
+            if git('rev-parse', '--is-shallow-repository').stdout.strip() != 'true':
+                raise RuntimeError('No common history')
+            git('fetch', '--deepen=100', 'origin', 'main')
+        else:
+            raise RuntimeError('No common history after deepening')
+        result = git('-c', 'core.editor=true', 'rebase', 'origin/main', check=False)
+        if result.returncode:
+            git('rebase', '--abort')
+            raise RuntimeError('Rebase conflict; publication aborted: ' + result.stderr)
+        time.sleep(attempt + 1)
+    raise RuntimeError('Push failed; generated patch preserved')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--message', required=True)
+    parser.add_argument('paths', nargs='+')
+    args = parser.parse_args()
+    publish(args.message, args.paths)
