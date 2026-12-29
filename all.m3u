@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2026-12-29 23:51 ICT
-# Total   : 381
+# Updated : 2026-12-30 01:03 ICT
+# Total   : 380
 
 #EXTINF:-1 tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
@@ -1071,16 +1071,6 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwMzA6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOnB
 #EXTINF:-1 tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/southampton-65" group-title="BiaomTV",03:15 30/12 [ - ] Southampton vs West Ham United [Hạng Nhất Anh] [HLS]
 https://cdnhls.xbdbotv.live/live/MTk3Mjg4ODM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OndqajR1MWdxbDFoNWdpYWwwM2lrNW41eQ/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/tlp9eHZA-rL2rkgzd.png" group-title="NemBienTV",15:45 29/12 Melbourne Victory vs Wellington Phoenix
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_399ef0b84db49e86/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/8bAPfUCa-SfuGhwLE.png" group-title="NemBienTV",17:00 29/12 GS Caltex W vs Hungkuk W
-#EXTVLCOPT:http-referrer=https://nembientv.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://play.saigon8386.live/live_8e01a20967a65b5d/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logos/images/a/af/Logo_FPT_Play_from_2017.png/revision/latest/scale-to-width-down/1256?cb=20231112070725&path-prefix=vi" group-title="Sự kiện FPT Play",FPT Play 1 - Chuỗi Thể thao và Giải trí
 http://tv.close.vn:8122/udp/225.1.1.2:30120
 
@@ -1560,3 +1550,8 @@ https://pull.digitalcdn.net/live/032e6baddf4e478584a8e85b809486d7/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgts.sportpulseapiz.com/football/team/k82rekhv2k2repz/image/small" group-title="Phá Làng TV",21:40 30/12 Al-Adalah vs Al Zulfi (LÝ LONG) [geo]
 https://pull.digitalcdn.net/live/acda7a0c9d1545d593b4b97a7b5319a9/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.flashscore.com/res/image/data/xh7dXaf5-OxoAKHbA.png" group-title="NemBienTV",01:00 30/12 Wrexham vs Blackburn
+#EXTVLCOPT:http-referrer=https://nembientv.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://play.saigon8386.live/live_43aaa13b986e5165/index.m3u8
