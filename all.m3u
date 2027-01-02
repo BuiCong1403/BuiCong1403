@@ -1,6 +1,6 @@
 #EXTM3U
-# Updated : 2027-01-02 07:49 ICT
-# Total   : 568
+# Updated : 2027-01-02 08:31 ICT
+# Total   : 569
 
 #EXTINF:-1 tvg-logo="https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20260905/2026090510/d978b81d5e-thumb-vtv1.webp" group-title="VTV",VTV1
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/playlist-pre_1080p.m3u8
@@ -2115,6 +2115,11 @@ https://station1-global.ebaclofen.org/live/6bfbcff301eeab17f05decb3a375e4cd/play
 
 #EXTINF:-1 tvg-logo="https://vscvn.com/favicon.ico" group-title="Vua Sân Cỏ TV",VSC9 playlist.m3u8
 https://station1-global.ebaclofen.org/live/8a7b8b122721ea247e03e41d88b65449/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="HL24h",Al Nassr - Al Hilal: Tiếc nuối cho Ronaldo (Saudi Pro League)
+#EXTVLCOPT:http-referrer=https://www.24h.com.vn/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://cdn.24h.com.vn/upload/1-2027/videoclip/2027-01-02/1798842304-alnassr-alhilal_720p.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="HL24h",MU 2 trận sạch lưới vẫn chưa yên tâm, nhắm 2 sao Real vá hàng thủ (Clip tin nóng Bóng đá 24H)
 #EXTVLCOPT:http-referrer=https://www.24h.com.vn/
